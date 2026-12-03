@@ -1,11 +1,11 @@
-# PAM 稀疏采样微血管重建：Codex 执行任务书 V8（S2-PatchGAN 幻觉抑制、跨倍率强先验蒸馏与轻量实时进阶）
+# PAM 稀疏采样微血管重建：Codex 执行任务书 V8.1（研究生毕业论文 ×8 全面制胜版：反超 FD-UNet ×8 与 SSS-PAM ×8）
 
-- **版本**：2026-12-03 / V8（以 Round 5 第 4 列 `SB_BestGeom_GAN005` 为新起跳点，结合 Round 7.1 蒸馏框架与全视野 `143.png` 逐像素诊断制定）
+- **版本**：2026-12-03 / V8.1（在 V8 基础上纳入 `SSS-PAM ×8` 主基线对照，并修复 `P26.5` 对比中发现的 NAFNet Stage-1 欠收敛 + Stage-2 小样本过拟合问题，目标直指毕业论文 ×8 全指标制胜）
 - **执行者**：服务器端 Codex（`momi@10.26.37.52`）
 - **Python 环境**：`/data1/tw/xishu/.venv/bin/python`
 - **硬件**：4 × RTX 3090 24 GiB（支持 BF16）
 - **新实验根目录**：`/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round8_S2GAN_Upgrade_20261203/`（如重名追加时间戳，绝不覆盖历史目录）
-- **预计总算力预算**：约 **3.0 – 4.5 GPU·小时**（4 卡并行约 **45 – 70 分钟**壁钟时间）
+- **预计总算力预算**：约 **4.5 – 6.0 GPU·小时**（4 卡并行约 **70 – 90 分钟**壁钟时间）
 
 ---
 
@@ -21,10 +21,12 @@
 2. **但当前第 4 列存在 3 个明确可攻克的硬短板（本轮 V8 的精准靶点）**：
    - **靶点 1（最致命：5% 无差别 PatchGAN 诱发假血管幻觉）**：Lab 假骨架飙至 `10.13`（纯 L1 为 `6.57`，+54.2%），Duke 飙至 `14.05`（+59.4%）；在全视野 `143.png` 上背景幻觉为 `FD-UNet` 的 **3.5 倍**，稀疏背景区出现肉眼可见的“蜘蛛网假分叉”。
    - **靶点 2（缺乏高采样率结构先验约束）**：5% 判别器仅看局部纹理真假、不管血管空间对错，在 ×8 极稀疏暗区容易自由发挥；而服务器上已有在 ×4 上既锐利（2px 对比度 `86.21%`）又低幻觉（假骨架 `3.34`）的冻结模型 **`R2_GAN_005`**，尚未被用作 ×8 的跨倍率强先验教师。
-   - **靶点 3（Lab 小样本泛化被 2.32M `FD-UNet ×8` 在 PSNR/SSIM 上反超）**：在全视野 `143.png` 逐像素 MSE 拆解中，同为规则 8×8 与纯 L1 损失，`2.32M` 的 `FD-UNet ×8`（`25.58 dB / 0.7609`）领先 `17.11M` 的 `NAFNet ×8`（`24.91 dB / 0.7432`）达 **`+0.67 dB`**，表明 17–18M 大模型在 Lab 仅 144 张微调图块上泛化弱于轻量级 `FD-UNet`。
+   - **靶点 3（核心新发现：Round 5–7 的 NAFNet 存在“Stage-1 欠收敛 + Stage-2 高 LR 小样本过拟合”，白丢了 ~0.70 dB PSNR / ~0.03 SSIM！）**：
+     - 核查历史 `P26.5` 报告（`B3FT`：充分预训练 NAFNet + 低 LR 1,000 步 Lab 适配）发现，即便在最难的规则 8×8 网格下，`B3FT` 在完全相同的 Lab 24 验证集上也能拿到 **`26.47 dB PSNR` 与 `0.7857 SSIM`**（**SSIM 直接反超 `FD-UNet ×8` 的 `0.7734` 达 `+0.0123`**，远超 **`SSS-PAM ×8`（722k IR-SDE）的 `24.65 dB / 0.7086`**！）；
+     - 相反，Round 5–7 中 17M `NAFNet` 的 Stage-1 仅跑 12k 步（`S2` 在 8k 步即停，欠收敛），Stage-2 又以偏高学习率 `5e-5` 在仅 144 张 Lab 图块上猛训 3,000 步导致跨视野过拟合，这才在 Lab 24 图和全视野 `143.png` 上被 2.32M `FD-UNet ×8` 反超 PSNR/SSIM。
 
-**因此，V8 的核心目标非常清晰：**
-在严格保持 **1,024 点（1.5625%）硬件预算** 与 **单阶段硬件友好 `S2 (64×16)` 固定交错采样** 的前提下，攻克“**高锐度 + 高双线分离 + 低假骨架 + 高 PSNR/SSIM + 实时速度**”五者兼得的帕累托新前沿，收敛出**唯一冻结的 ×8 最终整体模型**（供下一轮单独启封 ×8 封存盲测）。
+**因此，V8.1 的毕业论文冲刺目标非常明确：**
+在严格保持 **×8（1,024 点 = 1.5625%）硬件预算** 与 **单阶段硬件友好 `S2 (64×16)` 固定交错采样** 的前提下，同时攻克 **① 假血管幻觉抑制（门控 PatchGAN + ×4 锐利先验蒸馏）** 与 **② 充分收敛 + 低 LR 防过拟合（以及轻量 `FD-UNet-S2` 对比）**，力争在 **Lab 24 图、Duke 450 图与全视野 `143.png`** 上，实现 **PSNR、SSIM、MAE、细线保持率、双线分离率、2px 对比度、低假骨架与实时速度全面打赢 `FD-UNet ×8` 与 `SSS-PAM ×8`**，收敛出唯一冻结的 ×8 毕业论文主模型（随后再单独启封一次 ×8 封存盲测）。
 
 ---
 
@@ -35,6 +37,7 @@
 | S2 固定交错掩膜与 Delaunay 矩阵 | `/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round5_x8Sampling_20261201/masks/S2_Staggered_64x16.npy`<br>`.../masks/S2_Staggered_64x16_delaunay_csr.npz` | Phase A/B 全部组严格共用同一 1,024 点掩膜与插值矩阵（`mask_sha256: cd139783...`） |
 | S2 Stage-1 预训练起点（NAFNet `V2_Base`） | `.../PAM_VFNet_Round5_x8Sampling_20261201/runs/S2_Staggered_64x16_s12345/stage1/best.pt`（step 8000）<br>`.../runs/S2_Staggered_64x16_s23456/stage1/best.pt`（step 8000） | Phase A 全部 NAFNet 精修组的共同 Stage-2 起点，确保与 `S2_L1` 和 `SB_BestGeom_GAN005` 严格同起点配对 |
 | 已有 ×8 对照归档预测与权重 | `.../PAM_VFNet_Round5_x8Sampling_20261201/runs/S2_Staggered_64x16_s{seed}/`<br>`.../runs/SB_BestGeom_GAN005_s{seed}/`<br>`.../PAM_VFNet_Round6_CASPAM_20261202/runs/FD_UNet_x8_S0_s12345/`<br>`.../PAM_VFNet_Round7_1_Final_20261203/runs/V7_CAS_FineScout_Distill_s{seed}/` | 零训练复用作为主表与图表对照（不得修改原目录） |
+| **SSS-PAM (IR-SDE 722k) ×8 归档预测与权重** | `/data1/tw/xishu/PAM_Training/diagnostics/P26.1_B4_IRSDE722k_x8_20261123/P26.1_B4_predictions/B4_777.npz` & `B4_888.npz`<br>`/data1/tw/xishu/PAM_Training/runs/pam_ssspam_duke_x8_700k_ddp/checkpoints/step_700000.pt` | **必选主对照基线**：直接按官方 `scoring.py` 口径补算 `SSS-PAM ×8` 的完整微血管结构/假骨架指标（Lab 24 复用 `B4_777/888.npz`；Duke 450 与 `143.png` 如已有归档则复用，否则按 100 步+硬 DC 单次推理并计时） |
 | ×4 锐利强先验蒸馏教师（`R2_GAN_005`） | `/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round3_20261201/R2_x4_sharp/runs/R2_GAN_005_s12345/stage2/final.pt`<br>`.../R2_GAN_005_s23456/stage2/final.pt` | Phase A 跨倍率锐度+结构蒸馏教师（对应同种子，严格 `eval().requires_grad_(False)`） |
 | 官方评分、针刺审计与模型源码 | `/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round5_x8Sampling_20261201/source/`<br>`/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_1_Final_20261203/source/` | 复用 `scoring.py`、`fit_v5.py`、`round3_refine.py`、`round4_models.py`、`fine_v7.py` 及自动针刺筛查口径 |
 | 全视野整图测试原图（属 `lab/valid`） | `/data1/tw/xishu/PAM_Training/data/mouse_cortex_ssspam_v2_20261123/source_png/143.png` | `1000 × 979` 完整全视野对比（未触及测试集） |
@@ -67,6 +70,7 @@
 | **`R8_S2_GAN002`** | 12345, 23456 | S2 + `V2_Base` (17.11M) | 复合损失 + DC + **2% 标准 PatchGAN** | 检验单纯将 5% 调温和至 2% 的甜点收益 |
 | **`R8_S2_GatedGAN002`** | 12345, 23456 | S2 + `V2_Base` (17.11M) | 复合损失 + DC + **2% 空间门控 PatchGAN** + **背景静默约束** | **核心创新 1**：验证仅在信号支撑/血管邻域施加对抗锐化、背景区严控幻觉的净收益 |
 | **`R8_S2_GatedGAN002_X4Distill`** | 12345, 23456 | S2 + `V2_Base` (17.11M) | `R8_S2_GatedGAN002` + **×4 `R2_GAN_005` 跨倍率特征蒸馏（15% 梯度比）** | **核心创新 2**：验证用高采样率锐利低幻觉教师锁死微血管空间位置、彻底根治 GAN 假分叉的净收益 |
+| **`R8_S2_FullConv_LowLR_GatedGAN002_X4Distill`** | 先跑 `12345`；若 Lab PSNR ≥ `26.50 dB` 且 SSIM ≥ `0.775`，自动放行 `23456` | S2 + `V2_Base` (17.11M) | **修复欠收敛与过拟合版**：Stage-1 从 `S2` 8k 断点续训至 **24,000 步**（余弦退火，完整 Duke 450 选最优）→ Stage-2 采用 **`P26.5` 验证有效的低学习率防过拟合微调（`lr=1e-5`，1,200 步，EMA 0.995）** + 复合损失 + `2%` 空间门控 PatchGAN + ×4 锐利蒸馏 | **核心创新 3（冲刺 PSNR/SSIM + 结构全胜）**：彻底消除 Round 5 欠收敛与 Lab 过拟合，正面在 **PSNR、SSIM、细线保持、双线分离、低假骨架** 全面反超 `FD-UNet ×8` 与 `SSS-PAM ×8`！ |
 
 #### 4.1 复合损失与空间门控 PatchGAN（`R8_S2_GatedGAN002`）精确数学实现
 1. **基础确定性复合损失 `L_comp`**：严格沿用 Round 5 `SB_BestGeom_GAN005` 中的 `VesselFidelityLoss(w_grad=0.25, w_fft=0.08, w_valley=0.15)`（以主 L1 为基准，确保与第 4 列完全同口径）。
@@ -118,10 +122,13 @@
 - **统一端到端壁钟时延（`digital_latency.csv`）**：在空闲单张 RTX 3090 上对全部对照与新模型按同一 host-resident 256×256 口径（包含 CPU→GPU、Delaunay/归一化卷积、前向、硬 DC、CUDA 同步、回传）连续测 45 次（warm=12）取中位数与 P95。
 
 #### 5.3 冻结选型硬门槛与排序规则（写进 `protocol_frozen.json`，开训前锁死）
-选出唯一推荐的 **`×8 最终整体模型`**，需满足以下**安全硬门槛**（在 Lab 与 Duke 双种子均值上）：
+选出唯一推荐的 **`×8 毕业论文最终整体模型`**，需满足以下**安全与超越硬门槛**（在 Lab 与 Duke 双种子均值上）：
 1. **幻觉安全门槛**：相对第 4 列原版 `SB_BestGeom_GAN005 (5% GAN)`，Lab 与 Duke 的无参考假骨架必须均**下降 ≥ 15%**（目标：Lab `< 8.5`，最好 `< 7.8`；Duke `< 11.5`），且自动针刺疑似区数量不得高于 `SB_BestGeom_GAN005`（外部单图必须为 `0`）；
-2. **分辨力保留门槛**：相对 `S2 纯 L1`，Lab 双线分离率必须**提升 ≥ +8.0 pp**（即 `≥ 34.7%`），Lab 2px 对比度/HQ 必须**提升 ≥ +5.0 pp**；
-3. **综合排序规则**：在通过上述门槛的候选组中，按 Lab 与 Duke 等权（0.5 / 0.5）、两种子均值后的 **6 项指标平均名次**排序：`[intact_retained, pair_separated, contrast_2_ratio, psnr, ssim, -unsupported_skeleton_per_1k]`；若同分则优先推理更快、结构更简单者。
+2. **全面超越两大已发表 SOTA（`FD-UNet ×8` 与 `SSS-PAM ×8`）检验**：
+   - 相对 `SSS-PAM ×8`：PSNR、SSIM、细线保持、双线分离、假骨架、推理速度（快 ≥ 50×）须**全面占优**；
+   - 相对 `FD-UNet ×8`：双线分离提升 **≥ +25 pp**（即 `≥ 30%`，目标 `38%–45%`），细线保持提升 **≥ +6 pp**，2px 对比度提升 **≥ +8 pp**，且 **Lab 与 Duke 的 PSNR / SSIM 力争同步反超 `FD-UNet ×8`**（在 `PLAIN_SUMMARY.md` 中显式列出逐项胜负清单）；
+3. **分辨力保留门槛**：相对 `S2 纯 L1`，Lab 双线分离率必须**提升 ≥ +8.0 pp**（即 `≥ 34.7%`），Lab 2px 对比度/HQ 必须**提升 ≥ +5.0 pp**；
+4. **综合排序规则**：在通过安全与分辨门槛的候选组中，按 Lab 与 Duke 等权（0.5 / 0.5）、两种子均值后的 **6 项指标平均名次**排序：`[intact_retained, pair_separated, contrast_2_ratio, psnr, ssim, -unsupported_skeleton_per_1k]`；若同分则优先推理更快、结构更简单者。
    - 若没有任何新组同时通过硬门槛，则按实测数据如实报告帕累托前沿，绝不强行粉饰或调参过拟合。
 
 ---
@@ -129,13 +136,13 @@
 ## 五、交付物清单（全部输出至实验根目录）
 
 1. **`protocol_frozen.json` & `grad_check.json` & `execution_log.md`**：开训前冻结协议、所有复核 SHA-256、0-step 梯度标定日志与各 GPU 耗时明细。
-2. **`TABLE1_r8_x8_summary.md` & `.csv` & `_per_seed.csv` & `_per_field.csv`**：覆盖 `FD-UNet ×8`、`规则 ×8`、`S2 纯 L1`、`SB_BestGeom_GAN005 (5% GAN)`、`V7.1 CAS 冻结` 及全部 R8 新组的完整全指标总表。
+2. **`TABLE1_r8_x8_summary.md` & `.csv` & `_per_seed.csv` & `_per_field.csv`**：覆盖 **`双线性 ×8`、`FD-UNet ×8`、`SSS-PAM (IR-SDE 722k) ×8`**、`规则 ×8`、`S2 纯 L1`、`SB_BestGeom_GAN005 (5% GAN)`、`V7.1 CAS 冻结` 及全部 R8 新组的完整全指标总表。
 3. **`full_fov_143_summary.csv` & `needle_audit_summary.csv` & `external_metrics.csv` & `digital_latency.csv`**。
 4. **`frozen_recommendation.json` & `selection.json`**：冻结推荐权重路径与 SHA-256，显式标注 `"blind_test_run": false, "test_pixels_read": false`。
 5. **三张出版级高清图（PNG + PDF，通过字体/排版/碰撞质检）**：
-   - **`fig1_r8_pareto_tradeoff.png/.pdf`**：横轴为“假骨架/千像素（越左越安全）”或“单图耗时（ms）”，纵轴为“双线分离率 / 2px 对比度 / PSNR”，清晰画出 `S2` 下 `0% → 1% → 2% → 2% Gated → 2% Gated + ×4 Distill → 5%` 以及 `FD-UNet ×8`、`V7.1 CAS`、`R8_FDUNet_S2` 的帕累托前沿！
-   - **`fig2_r8_main_comparison_clean.png/.pdf`（干净非消融主对比图！）**：仅放外部基线（`双线性 ×8`、`FD-UNet ×8`）vs **`R8 最终冻结模型`** vs `HQ`（6 张冻结验证展示图，全图 + 96×96 ROI + 误差图），**彻底不混杂内部中间消融项**，可直接放进论文主图。
-   - **`fig3_r8_full_fov_143_compare.png/.pdf`**：全视野 `1000 × 979` 大图（`143.png`）对比 `FD-UNet ×8`、`第 4 列原版 5% GAN`、`V7.1 CAS`、`R8 最终冻结模型` 与 `HQ`（含 ROI 1/2/3 放大与误差图，直观展示“保住锐度同时干掉背景蜘蛛网假血管”的效果）。
+   - **`fig1_r8_pareto_tradeoff.png/.pdf`**：横轴为“假骨架/千像素（越左越安全）”或“单图耗时（ms）”，纵轴为“双线分离率 / 2px 对比度 / PSNR”，清晰画出 `S2` 下 `0% → 1% → 2% → 2% Gated → 2% Gated + ×4 Distill → FullConv+LowLR → 5%` 以及 `FD-UNet ×8`、`SSS-PAM ×8`、`V7.1 CAS`、`R8_FDUNet_S2` 的帕累托前沿！
+   - **`fig2_r8_main_comparison_clean.png/.pdf`（毕业论文干净非消融主对比图！）**：仅放外部已发表基线（`双线性 ×8`、`FD-UNet ×8`、`SSS-PAM ×8`）vs **`R8 最终冻结模型`** vs `HQ`（6 张冻结验证展示图，全图 + 96×96 ROI + 误差图），**彻底不混杂内部中间消融项**，可直接作为论文主图。
+   - **`fig3_r8_full_fov_143_compare.png/.pdf`**：全视野 `1000 × 979` 大图（`143.png`）对比 `FD-UNet ×8`、`SSS-PAM ×8`、`第 4 列原版 5% GAN`、`R8 最终冻结模型` 与 `HQ`（含 ROI 1/2/3 放大与误差图，直观展示“PSNR/SSIM 与微血管结构全面双杀且背景干净无假血管”）。
 6. **`PLAIN_SUMMARY.md`**：直白、诚实的中文总结报告（逐条回答：空间门控到底砍掉了多少假骨架？×4 锐利教师蒸馏有没有效？轻量 `FD-UNet + S2` 能否在 PSNR 与速度上双杀？最终是否建议放行至 ×8 一次性封存盲测？）。
 
 ---
