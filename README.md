@@ -21,16 +21,13 @@
 xishu-research-docs/
 ├── README.md                                              # 本文件（科研总览与同步说明）
 ├── docs/
-│   └── 2026-12-03_PAM_VFNet_研究进展汇总与下一步规划.md     # 完整阶段统计、代码审计与下一步研究路线
-├── server_snapshots/                                      # 服务器各轮原始轻量化报告/CSV/JSON 快照
-│   ├── Round7_1_Final_20261203/                           # 最新 V7.1 收官实验完整表格与冻结协议
-│   ├── Round7_FineSup_20261202/                           # V7 FineScout / FineSup / 蒸馏消融
-│   ├── Round6_CASPAM_20261202/                            # V6 首代 CAS-PAM 探索
-│   ├── Round5_x8Sampling_20261201/                        # ×8 固定非规则采样几何（S2 胜出）
-│   ├── Round4_20261201/                                   # ×4 横向基线对比与 ×8 失败分析
-│   ├── Round3_20261201_BlindTest/                         # ×4 封存盲测报告
-│   ├── Round3_20261201/                                   # ×4 深层保留与 PatchGAN 权衡
-│   └── Round2_20261201/                                   # ×2/×4/×8 倍率边界与结构/损失解耦消融
+│   ├── 2026-12-03_PAM_VFNet_研究进展汇总与下一步规划.md     # 完整阶段统计、代码审计与下一步研究路线
+│   ├── 2026-12-03_FD-UNet对比深度诊断与破局思考.md         # 针对干净GT与全域下FD-UNet对比的深度诊断与破局方案
+│   └── 历史研究分支图谱与接续索引.md                       # 2026-09至12全分支时间轴与历史文档快速入口
+├── server_snapshots/                                      # Round 2–7.1 核心报告、表格 CSV 与冻结协议快照
+├── history_archive/                                       # 服务器 /data1/tw/xishu 全量去重历史训练与分支文档（750份）
+│   ├── PAM_Training/                                      # experiments / handoff / runs / diagnostics / predictions
+│   └── PAM_NAFNet_DCR/                                    # 独立工程化 B0 + DCR 审计与恢复文档
 └── scripts/
     ├── sync_from_server.py                                # 从服务器拉取最新 Markdown/CSV/JSON 报告（不含密码）
     └── sync_to_github.ps1                                 # 一键拉取并同步推送至 GitHub 私有仓库

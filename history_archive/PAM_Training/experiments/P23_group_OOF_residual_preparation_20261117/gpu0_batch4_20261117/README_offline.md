@@ -1,0 +1,3 @@
+# P23 GPU0 batch4加速续跑
+
+此目录为当前执行。GPU0单卡batch4、累积1，有效globalbatch4。每折FIT图像经SHA和观测核验后缓存uint8至内存，固定页内存异步传输；仍为原FP16 autocast/FP32 L1、TF32关闭、确定性cuDNN。首次恢复前段完整状态，所有更新保留，无回退；12k节点沿用原四卡状态，后续已含单卡累积阶段，再从完整保存点改为nativebatch4。低层规约有舍入差异，不承诺轨迹逐位一致，量化核验见speed_benchmark_result.json。后续四折同样batch4。完成OOF与CPU审计后停止，不训练ResidualPrior。独立session，不依赖本地SSH。SIGTERM/SIGINT在当前成功更新后保存完整状态并退出，禁止SIGKILL。

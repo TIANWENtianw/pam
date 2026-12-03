@@ -1,0 +1,5 @@
+# 测量算子与原始观测
+
+已对 R4C Train 4,296、Validation 936 共 5232 张冻结 patch 验证字节哈希与逐像素一致性。两个 R4C 划分均来自历史 S4 的 Train 池，审计按原 R4C manifest 分开记录。数据流水线 `/data1/tw/xishu/PAM_Training/handoff/reports/S4_sampling_comparison/scripts/generate_frozen_gt_stride4.py:59–78` 从 uint8 GT 做 phase `(0,0)`，行列 stride=4 的抽取，保存 64×64 独立 `observed4`，再 repeat4 得到 256×256 LQ4。无裁切、padding 或插值用于测量本身。观测文件来自 `/data1/tw/xishu/PAM_Training/handoff/reports/S4_sampling_comparison/generated_stride4_phase00/manifest.csv`，索引按样本 ID 关联同一 GT 和 LQ4。观测全部满足 `GT[::4,::4] == observed4` 且 `repeat4(observed4) == LQ4`，每张 4,096 个观测。仅在进入浮点目标时做 uint8/255，测量来自冻结图像域模拟采样。
+
+原生成器 SHA256 `cb715ca9c2852449d90d6f65e321ce63df26ac0fbbbe4e1d61558014a0c82caf`。原观测 manifest SHA256 `cdc691c8a12bd690e94ba787a2ba1eb0514a5e820962e56bf55665855b33e408`。冻结 M4 路径和 SHA256 `{'/data1/tw/xishu/PAM_Training/experiments/P23_group_OOF_residual_preparation_20261117/gpu0_batch4_20261117/manifests/mask4.npy': 'ab723f966eefd5853133f808cb02a265583a4138cf6c634238f8e8228b766ed3'}`，掩模和抽取索引逐像素等价。训练或校准用可微切片作为 A，目标读取原 `observed4`，按每样本 4,096 个测量值平均。逐样本记录见 `R4C_F0_measurement_pairs.csv`。

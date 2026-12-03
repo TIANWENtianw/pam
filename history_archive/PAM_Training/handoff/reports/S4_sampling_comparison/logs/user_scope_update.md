@@ -1,0 +1,1 @@
+User update: generate new stride4 phase00 data from all frozen 6852 P0 GT patches, then evaluate. Legacy 4500-file audit archived unchanged. New generated PNGs are dataset files, not visualizations. No model training authorized.

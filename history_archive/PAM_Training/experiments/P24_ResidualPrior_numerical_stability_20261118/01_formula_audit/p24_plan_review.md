@@ -1,0 +1,11 @@
+# P24方案审核与执行边界
+
+方案方向可接受：先解析可验证的Gaussian，再真实PAM、最后考虑pilot。执行前将“数值正确”分成实现符合离散矩递推和恢复目标分布精度两个门槛；2%恢复门槛与6SE Monte Carlo容差在protocol.json运行前封存。Euler弱误差一阶、强误差通常半阶；本线性加性噪声情形以精确离散矩递推直接量化误差，不用阶数口号替代测量。
+
+需要明确的四点：①GT条件oracle并非Gaussian边际score；②旧20步checkpoint以fullTrain B0 50k in-sample为条件，改用OOF12k/ValidationB会引入分布变化，不能视作相同训练条件下的模型表现；③细化T到800仅是合成测试，不可直接让原T100 checkpoint接收t800；④全Train OOF尺度必须由封存数组统计，不能用rank0的std代替总体。
+
+资源与存储：仅GPU0，CPU数据统计限2线程并nice10；不干预GPU1–3，不复制大checkpoint，不保存每步完整图像。仅保存数值轨迹、统计、源码快照和报告。
+
+原100步Gaussian恢复门槛失败后，新PAM learned/zero/oracle推理和ValidationB诊断停止。最小修正仅在合成数据独立分支验证。旧PAM轨迹仅只读复算并明确标为历史50k in-sample，不替代OOF12k或ValidationB新诊断。
+
+最小候选的Gaussian通过不解除原链门槛：旧checkpoint的分数转换、分数训练目标与分数在分数时间点的定义没有获准修改，原数值路径也未被替换。后续须先冻结一致的score/时间约定，重新通过相应解析测试，再安排真实PAM三路对照。无新optimizer update，无P25启动。

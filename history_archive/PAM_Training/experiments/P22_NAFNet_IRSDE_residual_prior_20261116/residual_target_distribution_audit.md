@@ -1,0 +1,5 @@
+# Residual-target distribution audit
+
+Target r0=GT−B0 in unchanged Raw/255 coordinates; signed values are retained. Train audit4296 samples/157groups is explicitly IN-SAMPLE, not OOF/unbiased residual supervision. Validation936/39 comes from groups not used for B0. Macro Train MAE=0.011888984412694741, Validation MAE=0.02309125912512101; ratio=1.9422398350917829. Cohort content also differs, so this gap cannot alone identify memorization causally. No gap-based threshold or residual normalization was selected.
+
+Exact signed moments/quantiles and GT-gradient/distance/low-support conditional absolute residuals are in04_analysis/residual_distribution_per_sample.csv. P21's213 flagged cases are cross-indexed; this describes error geography, not proof that a residual generative prior can recover them. Both in-sample bias and a future fold-model vs final-B0 shift remain unresolved for formal residual training. The discarded smoke uses in-sample residuals solely to exercise code; it is not a statistical validation or P2.3 authorization.

@@ -1,0 +1,10 @@
+# Validation基础预测策略比较
+
+三种策略全部计算，未静默选择。A复用P22全Train B0；B对source_group按预先冻结SHA路由到一个fold模型；C平均五fold预测。逐节点数值和置信区间见residual_distribution_bootstrap.json与分布报告。
+
+优先推荐B进入研究者评审：OOF训练条件和部署条件都由单个4/5数据量模型产生。它不保证不同内容组的残差边际分布相同，须结合梯度/距离分层。A训练样本规模更大，C平均降低基模型随机/折差异，却均改变相对于单模型OOF目标的条件分布。不能把五fold全部模型给Train平均，因为其中4个见过该样本，会造成泄漏。若正式选择C，需要额外设计不泄漏的匹配ensemble交叉拟合，本阶段不执行。
+
+Val策略推理成本：A单模型（已有预测复用），B单个路由模型但要存五套权重，C五次模型forward加均值。各fold实际训练/推理时间见job_timings.json。没有自动选择checkpoint、alpha或策略，等待明确确认。
+
+
+执行方式变更：用户授权仅GPU0，单卡batch4、梯度累积1、有效global batch4，逻辑四路采样和RNG保留。fold00复用原四卡12k完整状态，先单卡累积续跑后从完整状态切换batch4，其后及fold01–04均使用单卡batch4；原22,099步中未持久化部分没有充当恢复点。模型、AdamW和学习率配方相同，但梯度规约顺序变化，不承诺与四卡后续轨迹逐位一致。详见migration_protocol.json和各折gpu0_restore_audit.json。

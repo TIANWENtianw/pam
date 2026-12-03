@@ -1,0 +1,8 @@
+# P23准备阶段决策
+
+OOF与分布审计：P23_OOF_COMPLETE。ResidualPrior正式训练评审：P23_BLOCKED。P22 closeout保留P22_PARTIAL，数值尺度WARN_NOT_PASSED。
+
+独立B0五折及三节点数据准备已完成，没有正式ResidualPrior训练。尺度稳定性与Validation策略尚需研究者明确处理；本阶段不更改SDE、不调lambda、不新增损失、不加入门控，不启动正式外层Fold2–5/F1/8x8训练。所有证据保留，停在这里。
+
+
+执行方式变更：用户授权仅GPU0，单卡batch4、梯度累积1、有效global batch4，逻辑四路采样和RNG保留。fold00复用原四卡12k完整状态，先单卡累积续跑后从完整状态切换batch4，其后及fold01–04均使用单卡batch4；原22,099步中未持久化部分没有充当恢复点。模型、AdamW和学习率配方相同，但梯度规约顺序变化，不承诺与四卡后续轨迹逐位一致。详见migration_protocol.json和各折gpu0_restore_audit.json。

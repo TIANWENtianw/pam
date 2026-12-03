@@ -1,0 +1,13 @@
+# 时间网格与checkpoint兼容性审核
+
+原模型训练time为均匀整数index1..100，实际SinusoidalPosEmb接收shape B，并通过sin/cos实数运算构造B×64嵌入。数学上接受非整数不等于历史权重在非整数时间已学会正确score，也不等于归一化积分时钟与整数index语义一致。
+
+新主适配器使用tau累计theta时钟，训练和采样都传入100tau/H；训练tau支持整个正区间。扰动的B×1×1×1时间张量必须在网络嵌入前变成B。本轮对新适配器修正了这一shape接口，保留初次测试脚本/日志后完整重跑；没有改变种子、容差、候选或恢复门槛。
+
+比较的SDE为K=1原A1、原100段各自细分K=4/8/16/32；ODE独立比较K=1/16/32。theta和sigma在原每段保持不变，每子步dt=原dt/K，总物理时间与OU定义不变。网络函数评估次数为100K；本轮这些调用是合成解析epsilon evaluator，PAM调用为0。K=16的代价是原100步的16倍。
+
+原A1直接调用真实p22_residual.a1，分步观察器只记录；细分调用真实IRSDE.reverse_sde_step_mean/dispersion，ODE调用真实reverse_ode_step。全时间均值/协方差与独立矩递推比较，不能只看终点。
+
+原T始终为100，从未将T=800或非整数时间喂给旧checkpoint。新checkpoint命名空间为P24_1_routeA_EPS_DSM_CLOCK_v1_NEW_WEIGHTS_REQUIRED；旧20update权重为HISTORICAL_INCOMPATIBLE_WITH_NEW_DEFINITION。未加载其模型权重，只做文件SHA核对；本阶段不训练新checkpoint。
+
+网络时间支持一致性在本轮只通过定义和嵌入primitive验证；真实PAM权重的学习质量与推理稳定性未验证。CPU代码适配器不是已完成GPU训练工程，新PAM整网集成和设备广播仍需在获准的后续阶段单独检查。
