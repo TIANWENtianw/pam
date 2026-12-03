@@ -40,13 +40,8 @@ xishu-research-docs/
 
 ## 日常一键同步到私人 GitHub 仓库
 
-### 1. 首次绑定私有仓库（仅执行一次）
-在 GitHub（账号 `TIANWENtianw`）创建一个 **Private** 空仓库（例如 `pam-xishu-research-docs`，不要勾选初始化 README），然后在本目录执行：
-
-```powershell
-git remote add origin git@github.com:TIANWENtianw/pam-xishu-research-docs.git
-git push -u origin main
-```
+### 1. 已绑定私有仓库
+本仓库已通过本地 SSH Key 绑定至私人仓库 `git@github.com:TIANWENtianw/pam.git`（分支 `main`）。
 
 ### 2. 后续随时同步服务器最新科研文档到 GitHub
 ```powershell
