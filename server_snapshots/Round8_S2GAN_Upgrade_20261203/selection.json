@@ -1,0 +1,119 @@
+{
+  "at": "2026-12-03T17:43:32+0800",
+  "eligibility": [
+    {
+      "arm": "R8_S2_CompDC",
+      "status": "HOLD",
+      "skeleton_relative_reduction": {
+        "lab": 0.3452963825640538,
+        "duke": 0.3753771629112599
+      },
+      "needle_delta": {
+        "lab": -59,
+        "duke": -11217
+      },
+      "lab_pair_gain": 0.05613168724279832,
+      "lab_contrast_gain": 0.0042679781715074805,
+      "lab_pair_favorable_fields_both_seeds": [
+        "field_09",
+        "field_11",
+        "field_14"
+      ]
+    },
+    {
+      "arm": "R8_S2_GAN001",
+      "status": "HOLD",
+      "skeleton_relative_reduction": {
+        "lab": 0.3046061700812853,
+        "duke": 0.3482451826419094
+      },
+      "needle_delta": {
+        "lab": -63,
+        "duke": -10326
+      },
+      "lab_pair_gain": 0.050864197530864186,
+      "lab_contrast_gain": 0.00969306224336225,
+      "lab_pair_favorable_fields_both_seeds": [
+        "field_09",
+        "field_11"
+      ]
+    },
+    {
+      "arm": "R8_S2_GAN002",
+      "status": "HOLD",
+      "skeleton_relative_reduction": {
+        "lab": 0.26952512240338433,
+        "duke": 0.3267735041736308
+      },
+      "needle_delta": {
+        "lab": -58,
+        "duke": -9746
+      },
+      "lab_pair_gain": 0.061851851851851825,
+      "lab_contrast_gain": 0.015930822584778015,
+      "lab_pair_favorable_fields_both_seeds": [
+        "field_09",
+        "field_11",
+        "field_14"
+      ]
+    },
+    {
+      "arm": "R8_S2_GatedGAN002",
+      "status": "HOLD",
+      "skeleton_relative_reduction": {
+        "lab": 0.30246708180824255,
+        "duke": 0.3563536878242557
+      },
+      "needle_delta": {
+        "lab": -53,
+        "duke": -11568
+      },
+      "lab_pair_gain": 0.02631687242798353,
+      "lab_contrast_gain": 0.0104355018896361,
+      "lab_pair_favorable_fields_both_seeds": [
+        "field_11"
+      ]
+    },
+    {
+      "arm": "R8_S2_GatedGAN002_X4Distill",
+      "status": "HOLD",
+      "skeleton_relative_reduction": {
+        "lab": 0.32970480581832007,
+        "duke": 0.3548492681097253
+      },
+      "needle_delta": {
+        "lab": -45,
+        "duke": -11612
+      },
+      "lab_pair_gain": 0.009773662551440299,
+      "lab_contrast_gain": 0.009942869655787945,
+      "lab_pair_favorable_fields_both_seeds": [
+        "field_11"
+      ]
+    },
+    {
+      "arm": "R8_FDUNet_S2_L1",
+      "status": "NO_DOUBLE_SEED",
+      "independent_generalization": false
+    },
+    {
+      "arm": "R8_FDUNet_S2_GatedGAN002",
+      "status": "NO_DOUBLE_SEED",
+      "independent_generalization": false
+    }
+  ],
+  "rank_scores": {},
+  "tied_first": [],
+  "tie_break": "fixed Lab input measured end-to-end wall time, then parameter count",
+  "validation_only": true,
+  "test_pixels_read": false,
+  "external_pixels_read": false,
+  "status": "HOLD_NO_CANDIDATE",
+  "candidate": null,
+  "weights": [],
+  "blind_test_run": false,
+  "external_audit": [],
+  "external_used_for_selection": false,
+  "external_pixels_read_after_freeze": true,
+  "external_pass": false
+}

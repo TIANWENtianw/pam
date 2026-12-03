@@ -25,7 +25,8 @@ xishu-research-docs/
 │   ├── 2026-12-03_FD-UNet对比深度诊断与破局思考.md         # 针对干净GT与全域下FD-UNet对比的深度诊断与破局方案
 │   ├── 2026-12-03_6张展示图_FD-UNet_PatchGAN_CAS_x8对比分析.md # 6张验证图上FD-UNet/PatchGAN/CAS同口径对比
 │   ├── 2026-12-03_全视野大图143_x8整图对比分析.md           # 原始1000x979全视野大图143.png的6模型整图对比
-│   ├── PAM_VFNet_Codex执行任务书_V8_S2PatchGAN进阶_20261203.md # 下一轮V8 Codex实操任务书（S2门控GAN+蒸馏+轻量实时）
+│   ├── PAM_VFNet_Codex执行任务书_V8_S2PatchGAN进阶_20261203.md # V8.1 Codex实操任务书
+│   ├── 2026-12-03_Round8_结果深度解读与毕业论文最优收敛方案.md # Round 8 帕累托解读与 CAS-FDUNet 终局收敛方案
 │   └── 历史研究分支图谱与接续索引.md                       # 2026-09至12全分支时间轴与历史文档快速入口
 ├── server_snapshots/                                      # Round 2–7.1 核心报告、表格 CSV 与冻结协议快照
 ├── history_archive/                                       # 服务器 /data1/tw/xishu 全量去重历史训练与分支文档（750份）

@@ -1,0 +1,31 @@
+{
+  "status": "NUMERIC_PASS",
+  "at": "2026-12-03T17:47:01+0800",
+  "input_hashes": 55,
+  "source_hashes": 23,
+  "generation_updates": 48000,
+  "discriminator_updates": 27000,
+  "gpu_hours": 2.3109104639850555,
+  "observed_max_abs": 0.0,
+  "selection": "HOLD_NO_CANDIDATE",
+  "blind_test_run": false,
+  "test_pixels_read": false,
+  "protocol_version": {
+    "document_updated_after_freeze": true,
+    "updated_document": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round8_S2GAN_Upgrade_20261203/protocol/PAM_VFNet_Codex执行任务书_V8_S2PatchGAN进阶_20261203.md",
+    "updated_sha256": "d2b545ac91ec5f35185b93530d3e32a95a3cec4f910fa0223cf65c3967e36005",
+    "archived_exact_original": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round8_S2GAN_Upgrade_20261203/protocol/V8_approved_original.md",
+    "frozen_sha256": "6fdc024a51f36a243b49f7aca04111472434cf6c94c89a3b8b3557362d6b45c7",
+    "recovery_source_commit": "fa1d9e7fcd02fa5ff8c11e521a6b6c08b01c5e8e",
+    "first_verification_failure": "Expected frozen document was edited in place during training.",
+    "scope": "All executed decisions are from protocol_frozen.json. Subsequent SSS-PAM and FullConv additions are outside this run.",
+    "approved_source_files_intact": true
+  },
+  "rendered_layout_audit": "PASS",
+  "pdf_font_and_collision_audit": "PASS",
+  "presentation_checks": {
+    "alignment": "PASS",
+    "text_and_collision": "PASS",
+    "scientific_labeling": "FD-UNet-inspired; no V8 winner column where no candidate passed"
+  }
+}
