@@ -1,0 +1,41 @@
+{
+  "winner": "V7_CAS_FineScout_Distill",
+  "at": "2026-12-03T14:06:35+0800",
+  "rank_means": {
+    "V7_CAS_FineScout_L1": 1.8,
+    "V7_CAS_FineScout_Distill": 1.2
+  },
+  "ranks": {
+    "V7_CAS_FineScout_L1": {
+      "lab/intact_retained": 1.0,
+      "lab/pair_separated": 1.0,
+      "lab/psnr": 2.0,
+      "lab/ssim": 2.0,
+      "lab/unsupported_skeleton_per_1k": 2.0,
+      "duke/intact_retained": 2.0,
+      "duke/pair_separated": 2.0,
+      "duke/psnr": 2.0,
+      "duke/ssim": 2.0,
+      "duke/unsupported_skeleton_per_1k": 2.0
+    },
+    "V7_CAS_FineScout_Distill": {
+      "lab/intact_retained": 2.0,
+      "lab/pair_separated": 2.0,
+      "lab/psnr": 1.0,
+      "lab/ssim": 1.0,
+      "lab/unsupported_skeleton_per_1k": 1.0,
+      "duke/intact_retained": 1.0,
+      "duke/pair_separated": 1.0,
+      "duke/psnr": 1.0,
+      "duke/ssim": 1.0,
+      "duke/unsupported_skeleton_per_1k": 1.0
+    }
+  },
+  "seeds": [
+    12345,
+    23456
+  ],
+  "test_pixels_read": false,
+  "external_used": false,
+  "protocol_sha256": "39d386c5957f33b4b52fe0ba3c2d2657635de39bcd35e5e71ca92bae959b61c4"
+}

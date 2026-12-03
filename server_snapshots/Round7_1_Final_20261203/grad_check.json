@@ -1,0 +1,285 @@
+{
+  "status": "pass",
+  "preflight": {
+    "V7_CAS_FineScout_Distill_s12345_duke": {
+      "at": "2026-12-03T12:56:35+0800",
+      "stage": "duke",
+      "seed": 12345,
+      "n_train_patches": 2,
+      "feature_shapes": [
+        [
+          16,
+          16
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+      "gradient_norms": {
+        "pixel": 0.07928291708230972,
+        "distill": 0.510551929473877
+      },
+      "coefficients": {
+        "distill": 0.031057728902919107
+      },
+      "weighted_ratio_to_pixel": {
+        "distill": 0.2
+      },
+      "optimizer_steps_in_check": 0,
+      "pixel_weighting": "uniform",
+      "distill_spatial_weight": "1 + M_thin"
+    },
+    "V7_CAS_FineScout_Distill_s12345_lab_ft": {
+      "at": "2026-12-03T12:56:37+0800",
+      "stage": "lab_ft",
+      "seed": 12345,
+      "n_train_patches": 2,
+      "feature_shapes": [
+        [
+          16,
+          16
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+      "gradient_norms": {
+        "pixel": 0.04376833885908127,
+        "distill": 0.5882867574691772
+      },
+      "coefficients": {
+        "distill": 0.01487993340097392
+      },
+      "weighted_ratio_to_pixel": {
+        "distill": 0.2
+      },
+      "optimizer_steps_in_check": 0,
+      "pixel_weighting": "uniform",
+      "distill_spatial_weight": "1 + M_thin"
+    },
+    "V7_CAS_FineScout_Distill_s23456_duke": {
+      "at": "2026-12-03T12:56:46+0800",
+      "stage": "duke",
+      "seed": 23456,
+      "n_train_patches": 2,
+      "feature_shapes": [
+        [
+          16,
+          16
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+      "gradient_norms": {
+        "pixel": 0.4243929982185364,
+        "distill": 0.8250948786735535
+      },
+      "coefficients": {
+        "distill": 0.10287132042336826
+      },
+      "weighted_ratio_to_pixel": {
+        "distill": 0.2
+      },
+      "optimizer_steps_in_check": 0,
+      "pixel_weighting": "uniform",
+      "distill_spatial_weight": "1 + M_thin"
+    },
+    "V7_CAS_FineScout_Distill_s23456_lab_ft": {
+      "at": "2026-12-03T12:56:47+0800",
+      "stage": "lab_ft",
+      "seed": 23456,
+      "n_train_patches": 2,
+      "feature_shapes": [
+        [
+          16,
+          16
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+      "gradient_norms": {
+        "pixel": 0.23055392503738403,
+        "distill": 0.7390681505203247
+      },
+      "coefficients": {
+        "distill": 0.06239043716741619
+      },
+      "weighted_ratio_to_pixel": {
+        "distill": 0.2
+      },
+      "optimizer_steps_in_check": 0,
+      "pixel_weighting": "uniform",
+      "distill_spatial_weight": "1 + M_thin"
+    }
+  },
+  "training_calibration": {
+    "V7_CAS_FineScout_Distill_s12345": [
+      {
+        "at": "2026-12-03T12:57:05+0800",
+        "stage": "duke",
+        "seed": 12345,
+        "n_train_patches": 2,
+        "feature_shapes": [
+          [
+            16,
+            16
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ],
+        "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+        "gradient_norms": {
+          "pixel": 0.07928291708230972,
+          "distill": 0.510551929473877
+        },
+        "coefficients": {
+          "distill": 0.031057728902919107
+        },
+        "weighted_ratio_to_pixel": {
+          "distill": 0.2
+        },
+        "optimizer_steps_in_check": 0,
+        "pixel_weighting": "uniform",
+        "distill_spatial_weight": "1 + M_thin"
+      },
+      {
+        "at": "2026-12-03T13:47:21+0800",
+        "stage": "lab_ft",
+        "seed": 12345,
+        "n_train_patches": 2,
+        "feature_shapes": [
+          [
+            16,
+            16
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ],
+        "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+        "gradient_norms": {
+          "pixel": 0.004074447322636843,
+          "distill": 0.3157201111316681
+        },
+        "coefficients": {
+          "distill": 0.002581050227071302
+        },
+        "weighted_ratio_to_pixel": {
+          "distill": 0.2
+        },
+        "optimizer_steps_in_check": 0,
+        "pixel_weighting": "uniform",
+        "distill_spatial_weight": "1 + M_thin"
+      }
+    ],
+    "V7_CAS_FineScout_Distill_s23456": [
+      {
+        "at": "2026-12-03T12:57:04+0800",
+        "stage": "duke",
+        "seed": 23456,
+        "n_train_patches": 2,
+        "feature_shapes": [
+          [
+            16,
+            16
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ],
+        "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+        "gradient_norms": {
+          "pixel": 0.4243929982185364,
+          "distill": 0.8250948786735535
+        },
+        "coefficients": {
+          "distill": 0.10287132042336826
+        },
+        "weighted_ratio_to_pixel": {
+          "distill": 0.2
+        },
+        "optimizer_steps_in_check": 0,
+        "pixel_weighting": "uniform",
+        "distill_spatial_weight": "1 + M_thin"
+      },
+      {
+        "at": "2026-12-03T13:50:24+0800",
+        "stage": "lab_ft",
+        "seed": 23456,
+        "n_train_patches": 2,
+        "feature_shapes": [
+          [
+            16,
+            16
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            256,
+            256
+          ]
+        ],
+        "gradient_parameter_scope": "intro.weight and encoder 0 first convolution.weight",
+        "gradient_norms": {
+          "pixel": 0.013188283890485764,
+          "distill": 0.21411554515361786
+        },
+        "coefficients": {
+          "distill": 0.012318847639972885
+        },
+        "weighted_ratio_to_pixel": {
+          "distill": 0.20000000000000004
+        },
+        "optimizer_steps_in_check": 0,
+        "pixel_weighting": "uniform",
+        "distill_spatial_weight": "1 + M_thin"
+      }
+    ]
+  },
+  "no_topology_loss": true,
+  "test_pixels_read": false
+}

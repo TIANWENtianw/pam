@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-02T22:13:02+0800",
+  "shape": [
+    256,
+    256
+  ],
+  "file_sha256": "312c168a4063d501b2b19e43493f9ebbf17d0092969d9e5c90fc36fd75e3b26f",
+  "uint8_pixels_sha256": "0da0f21cab3d802092093aca9afd35df5de477637e4ceb3935c1383e84eef9f1",
+  "nearest_train_thumbnail_correlations": [
+    [
+      0.37035736441612244,
+      "duke",
+      "train_se35554580354_0001.png"
+    ],
+    [
+      0.3695068061351776,
+      "duke",
+      "train_sff9d86a4042c_0010.png"
+    ],
+    [
+      0.3694865107536316,
+      "duke",
+      "train_s8df2faccc1a0_0007.png"
+    ],
+    [
+      0.36647796630859375,
+      "duke",
+      "train_se35554580354_0010.png"
+    ],
+    [
+      0.3650290369987488,
+      "duke",
+      "train_s8f739ada2eae_0014.png"
+    ],
+    [
+      0.3618966341018677,
+      "duke",
+      "train_se35554580354_0000.png"
+    ],
+    [
+      0.36103591322898865,
+      "duke",
+      "train_s9a498a38ebb3_0014.png"
+    ],
+    [
+      0.3512080907821655,
+      "duke",
+      "train_s91fbd226bc37_0000.png"
+    ]
+  ],
+  "training_images_examined": 4194,
+  "cross_split_rule": "32x32 block-mean cosine after zero mean and unit variance over D4 transforms; flag >=0.98",
+  "test_pixels_read": false,
+  "workspace_reference": "sss_pam_reference_pair/GT/59.png",
+  "reference_pixel_match": true,
+  "paper_panel_identity": "not confirmed from the cropped display screenshot"
+}

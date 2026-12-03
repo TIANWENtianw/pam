@@ -1,0 +1,33 @@
+# Model checkpoints, numpy archives, datasets, and large binaries
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.h5
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Images / figures (keep docs repo lightweight; add exceptions explicitly if needed)
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+
+# Secrets and local environment files
+.env
+.env.*
+*.key
+*.pem
+*password*
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

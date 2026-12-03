@@ -1,0 +1,108 @@
+{
+  "at": "2026-12-03T12:56:21+0800",
+  "fit": [
+    "duke/train",
+    "lab/train"
+  ],
+  "eval": [
+    "lab/valid",
+    "duke/valid"
+  ],
+  "test_pixels_read": false,
+  "document_sha256": "bf04898ad74f438091e176e45783835f7bc722568cca646db4d83fcd75cb56ca",
+  "references": {
+    "PAM_VFNet_Round5_x8Sampling_20261201": "69ac69bb4d845b9c13e6d27bf2eba0004ed10a554d74f1102a4337ef6fc112d1",
+    "PAM_VFNet_Round6_CASPAM_20261202": "5ef706d91dcb3e5850b3f41ff20e06b939d140950bf2339b7c2cbe6bc6215d5f",
+    "PAM_VFNet_Round7_FineSup_20261202": "f14c977330b66d1d35f9ec326b3681a4a8cffa6fa1db4ed95dc098f007d871fd"
+  },
+  "official_scoring_sha256": "46267a1cc9fff766784da5ffc29cfce120e9b34eecb6b0185422ca9ff5f29951",
+  "reused_l1_s12345_sha256": "8e77431b4eb922c717b7173eb3075ab084d501183cca4d90b13fa2374b1d6b6d",
+  "scout_hashes": {
+    "12345": "845cb77debfd84cadff4b8718f911329a044c646ff9a655e39dbca8a4823642d",
+    "23456": "d7a691424bb32d09c37fd89916f165fda4ae9f131b4909301756cda5816289b4"
+  },
+  "teachers": {
+    "12345": {
+      "best.pt": "ed1e95ba06de08908e7fc5e09eeb819b95b51d17d967de6965fff14cd9b9c10d",
+      "final.pt": "46883ef0f436b230cb48d15449eb85da5084a64b9986a60c5cbd0b81460e88fb"
+    },
+    "23456": {
+      "best.pt": "61d4d4f320e8c6fc0fc569119e2967593cd390b62e608b1c197b637b932e6a05",
+      "final.pt": "dd43788185a9d3cc1cefbbac3d720e413e9499c86aa424be4d279f3b679052b2"
+    }
+  },
+  "teacher_shapes": [
+    [
+      16,
+      16
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "distill_gradient_target": 0.2,
+  "distill_gradient_bounds": [
+    0.15,
+    0.25
+  ],
+  "pixel": "uniform L1",
+  "auxiliary": "cosine plus normalized feature L1; only Distill; W=1+M_thin",
+  "train_steps": [
+    12000,
+    3000
+  ],
+  "ema": [
+    0.999,
+    0.995
+  ],
+  "cuda_dtype": "BF16",
+  "point_budget": 1024,
+  "selection": {
+    "domains": [
+      "lab",
+      "duke"
+    ],
+    "domain_weight": [
+      0.5,
+      0.5
+    ],
+    "metric_order": [
+      "intact_retained",
+      "pair_separated",
+      "psnr",
+      "ssim",
+      "-unsupported_skeleton_per_1k"
+    ],
+    "method": "Equal average rank across metrics and domains after averaging the two seeds; tie by lab PSNR, then lab intact retention, then L1",
+    "external_used": false
+  },
+  "artifact_audit": {
+    "prediction_min": 0.6,
+    "hq_positive_error_min": 0.15,
+    "local_highpass_error_min": 0.1,
+    "gaussian_sigma": 1.3,
+    "small_area_max": 8,
+    "thin_component_width_max": 2,
+    "component_length_max": 9,
+    "method": "8-connected positive-error components; report count before plots without hiding or modifying cases"
+  },
+  "cases": {
+    "duke": [
+      "valid_s3b971dd88dfc_0000.png",
+      "valid_s82ca6dffb5c7_0005.png",
+      "valid_s77de150ee39a_0009.png"
+    ],
+    "lab": [
+      "valid_m92_y0372_x0542_d40.png",
+      "valid_m143_y0558_x0482_d40.png",
+      "valid_m111_y0310_x0370_d40.png"
+    ]
+  },
+  "external_sha256": "312c168a4063d501b2b19e43493f9ebbf17d0092969d9e5c90fc36fd75e3b26f",
+  "external_scope": "frozen after fit, not selection"
+}

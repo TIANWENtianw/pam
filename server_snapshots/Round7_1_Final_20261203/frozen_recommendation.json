@@ -1,0 +1,21 @@
+{
+  "winner": "V7_CAS_FineScout_Distill",
+  "at": "2026-12-03T14:06:35+0800",
+  "calibration": "frozen validation winner",
+  "point_budget": 1024,
+  "blind_test_run": false,
+  "weights": {
+    "12345": {
+      "generator": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_1_Final_20261203/runs/V7_CAS_FineScout_Distill_s12345/stage2/final.pt",
+      "generator_sha256": "96c977b936d6b91f7914af72d49cbfd835a9a9a7e4c3ad4e05a2828fe676aa50",
+      "scout": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_FineSup_20261202/runs/FineScoutNet_512_s12345/stage2/final.pt",
+      "scout_sha256": "845cb77debfd84cadff4b8718f911329a044c646ff9a655e39dbca8a4823642d"
+    },
+    "23456": {
+      "generator": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_1_Final_20261203/runs/V7_CAS_FineScout_Distill_s23456/stage2/final.pt",
+      "generator_sha256": "4accecfc07c3c8418fdcd5c8ada0fdea3c6629a9fcbf75a5612d7cc1305948d4",
+      "scout": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_FineSup_20261202/runs/FineScoutNet_512_s23456/stage2/final.pt",
+      "scout_sha256": "d7a691424bb32d09c37fd89916f165fda4ae9f131b4909301756cda5816289b4"
+    }
+  }
+}
