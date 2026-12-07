@@ -1,0 +1,99 @@
+{
+  "at": "2026-12-04T13:45:47+0800",
+  "status": "FROZEN_RECOMMENDATION",
+  "winner": "V11_PAM_VFNet_BgQuiet_GAN005",
+  "rank_mean": {
+    "V11_NAFNet_MDSA_GAN005": 2.357142857142857,
+    "V11_PAM_VFNet_Full_GAN005": 2.0,
+    "V11_PAM_VFNet_BgQuiet_GAN005": 1.6428571428571428
+  },
+  "weights": [
+    {
+      "seed": 12345,
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round11_FairFD_NAFNet5GAN_20261204/runs/V11_PAM_VFNet_BgQuiet_GAN005_s12345/stage2/final.pt",
+      "sha256": "a02ff7837261bd141708922986a459d1bad3d002bdec3a84244b99b83362df7a"
+    },
+    {
+      "seed": 23456,
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round11_FairFD_NAFNet5GAN_20261204/runs/V11_PAM_VFNet_BgQuiet_GAN005_s23456/stage2/final.pt",
+      "sha256": "fde7d3a042b0992d8c597a96bdceca5c0a3d6fe7905ef6bb74fb6d4d11ce998e"
+    }
+  ],
+  "primary_weight": {
+    "seed": 12345,
+    "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round11_FairFD_NAFNet5GAN_20261204/runs/V11_PAM_VFNet_BgQuiet_GAN005_s12345/stage2/final.pt",
+    "sha256": "a02ff7837261bd141708922986a459d1bad3d002bdec3a84244b99b83362df7a"
+  },
+  "protocol_sha256": "7a23b4a74627724b5f5ca5e1ccbc93c18b3430d63ec45d8b5bca5e2acc2493c1",
+  "external_used_for_selection": false,
+  "test_pixels_read": false,
+  "blind_test_run": false,
+  "external_audit": [
+    {
+      "group": "V11_PAM_VFNet_BgQuiet_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "dc": true,
+      "psnr": 26.766377254149525,
+      "ssim": 0.8384510817388273,
+      "missing_mae": 0.02589351497590542,
+      "strong_grad_mae": 0.04894213378429413,
+      "hf_mae": 0.008615229278802872,
+      "hf_corr": 0.6731293401472869,
+      "hf_contrast_ratio": 0.7025031447410583,
+      "bg_halluc": 0.0010436903685331345,
+      "obs_max_err": 0.0,
+      "position_hit": 0.9166666666666666,
+      "direction_hit": 0.9166666666666666,
+      "angle_mean_deg": 6.377706832850844,
+      "unsupported_skeleton_per_1k": 7.188424556213017,
+      "pair_separated": null,
+      "pair_continuity": null,
+      "pair_merged": null,
+      "three_separated": null,
+      "contrast_2_ratio": 0.9322927594184875,
+      "contrast_4_ratio": 0.9025587439537048,
+      "contrast_abs_error": 0.04514496773481369,
+      "highpass_ratio": 0.9734273552894592,
+      "intact_retained": 0.0,
+      "weak_contrast_2_ratio": 0.9322927594184875,
+      "interior_mae": 0.02548893168568611,
+      "mask_strong_grad_mae": 0.049521248787641525,
+      "needle_count": 0,
+      "needle_peak_excess": 0.0
+    },
+    {
+      "group": "V11_PAM_VFNet_BgQuiet_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "dc": true,
+      "psnr": 26.48243704620534,
+      "ssim": 0.8385553039749204,
+      "missing_mae": 0.026331253349781036,
+      "strong_grad_mae": 0.04761416092514992,
+      "hf_mae": 0.008687229827046394,
+      "hf_corr": 0.6766040462886566,
+      "hf_contrast_ratio": 0.7236229777336121,
+      "bg_halluc": 0.0011282773921266198,
+      "obs_max_err": 0.0,
+      "position_hit": 1.0,
+      "direction_hit": 1.0,
+      "angle_mean_deg": 5.2002603973924755,
+      "unsupported_skeleton_per_1k": 5.9171597633136095,
+      "pair_separated": null,
+      "pair_continuity": null,
+      "pair_merged": null,
+      "three_separated": null,
+      "contrast_2_ratio": 1.0299081802368164,
+      "contrast_4_ratio": 0.9702178239822388,
+      "contrast_abs_error": 0.0476522371172905,
+      "highpass_ratio": 1.008179783821106,
+      "intact_retained": 0.0,
+      "weak_contrast_2_ratio": 1.0299081802368164,
+      "interior_mae": 0.025919826701283455,
+      "mask_strong_grad_mae": 0.04820473864674568,
+      "needle_count": 0,
+      "needle_peak_excess": 0.0
+    }
+  ]
+}
