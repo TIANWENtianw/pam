@@ -227,7 +227,7 @@ with warnings.catch_warnings():
         ['双线性插值 ×8', 'FD-UNet (2020) ×8', 'IR-SDE (722k) ×8 + 硬DC', 'PAM-VFNet ×8 (本文)', 'HQ (参考真值)']
     )
 
-    # Figure 4: x8 Lab SOTA (Lab #4, #5, #10)
+    # Figure 4: x8 Lab SOTA (Lab #8, #18, #20)
     l_hq  = load_x8_hq('lab')
     l_lin = load_x8_stack('lab', 'r12_pred', 'Bilinear_x8')
     l_fd  = load_x8_stack('lab', 'r12_pred', 'V11_FDUNet_Orig2020_x8')
@@ -235,9 +235,9 @@ with warnings.catch_warnings():
     l_abc = load_x8_stack('lab', 'r16', 'A+B+C')
 
     rows_fig4 = [
-        {'title': 'Lab #4\n(视场 01)',  'imgs': [l_lin[4],  l_fd[4],  l_ir[4],  l_abc[4],  l_hq[4]]},
-        {'title': 'Lab #5\n(视场 01)',  'imgs': [l_lin[5],  l_fd[5],  l_ir[5],  l_abc[5],  l_hq[5]]},
-        {'title': 'Lab #10\n(视场 03)', 'imgs': [l_lin[10], l_fd[10], l_ir[10], l_abc[10], l_hq[10]]},
+        {'title': 'Lab #8\n(视场 03)',  'imgs': [l_lin[8],  l_fd[8],  l_ir[8],  l_abc[8],  l_hq[8]]},
+        {'title': 'Lab #18\n(视场 04)', 'imgs': [l_lin[18], l_fd[18], l_ir[18], l_abc[18], l_hq[18]]},
+        {'title': 'Lab #20\n(视场 04)', 'imgs': [l_lin[20], l_fd[20], l_ir[20], l_abc[20], l_hq[20]]},
     ]
     render_sota_plate(
         'Fig4_X8_Lab_SOTA_Comparison',
