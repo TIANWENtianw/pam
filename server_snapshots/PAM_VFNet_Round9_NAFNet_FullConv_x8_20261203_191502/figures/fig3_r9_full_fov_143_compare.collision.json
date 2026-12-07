@@ -1,0 +1,23 @@
+{
+  "pdf": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round9_NAFNet_FullConv_x8_20261203_191502/figures/fig3_r9_full_fov_143_compare.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 11,
+  "text_trace_count": 11,
+  "stroke_path_count": 3,
+  "filled_region_count": 26,
+  "image_region_count": 25,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

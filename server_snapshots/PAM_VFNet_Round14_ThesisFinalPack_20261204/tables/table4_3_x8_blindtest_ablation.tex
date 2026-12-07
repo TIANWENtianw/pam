@@ -1,0 +1,75 @@
+% Requires \usepackage{booktabs,graphicx}.
+\begin{table*}[t]
+\centering
+\caption{Stride-8 stepwise ablation and frozen variant comparisons}
+\label{tab:table4-3-x8-blindtest-ablation}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Method & n & PSNR (dB) & SSIM & Thin retained (\%) & Pair sep. (\%) & Direction hit (\%) & Delta ref. & $\Delta$ PSNR & $\Delta$ pair sep. (pp) \\
+\midrule
+\multicolumn{10}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Abl-0 S0 NAFNet L1 & 2 & 25.59 $\pm$ 0.05 & 0.7317 $\pm$ 0.0018 & 24.26 $\pm$ 0.28 & 21.12 $\pm$ 7.89 & 41.08 $\pm$ 0.13 & -- & -- & -- \\
+Abl-1 S2 NAFNet L1 & 2 & 25.72 $\pm$ 0.05 & 0.7330 $\pm$ 0.0003 & 30.14 $\pm$ 2.12 & 23.00 $\pm$ 0.77 & 38.14 $\pm$ 2.87 & Abl-0 & +0.134 & +1.87 \\
+Abl-2 S2 composite + DC & 2 & 25.72 $\pm$ 0.01 & 0.7328 $\pm$ 0.0007 & 30.27 $\pm$ 1.49 & 20.84 $\pm$ 0.35 & 39.52 $\pm$ 1.84 & Abl-1 & -0.002 & -2.16 \\
+Abl-3 Earlier S2 5\% GAN & 2 & 25.11 $\pm$ 0.10 & 0.7036 $\pm$ 0.0058 & 32.30 $\pm$ 2.26 & 26.40 $\pm$ 7.26 & 49.00 $\pm$ 0.80 & Abl-2 & -0.615 & +5.56 \\
+Abl-4 S2 + MDSA & 2 & 25.21 $\pm$ 0.10 & 0.7127 $\pm$ 0.0010 & \underline{34.83 $\pm$ 1.90} & 27.24 $\pm$ 3.29 & \underline{49.70 $\pm$ 0.84} & Abl-3 & +0.101 & +0.84 \\
+Abl-5 S2 + SkipGate & 2 & 25.22 $\pm$ 0.07 & 0.7127 $\pm$ 0.0009 & 34.63 $\pm$ 2.75 & \underline{28.23 $\pm$ 3.53} & \textbf{50.31 $\pm$ 0.74} & Abl-4 & +0.017 & +0.99 \\
+Abl-6 V11 S2 BgQuiet & 2 & 25.21 $\pm$ 0.11 & 0.7134 $\pm$ 0.0009 & 34.73 $\pm$ 1.39 & 26.79 $\pm$ 3.01 & 49.25 $\pm$ 0.37 & Abl-5 & -0.010 & -1.44 \\
+R9 S2 (2\% GAN) & 2 & \textbf{26.44 $\pm$ 0.07} & \textbf{0.7579 $\pm$ 0.0013} & 30.72 $\pm$ 1.84 & 18.09 $\pm$ 0.77 & 41.89 $\pm$ 0.21 & Abl-3 & +1.338 & -8.31 \\
+V12 S0 & 2 & 25.08 $\pm$ 0.06 & 0.7126 $\pm$ 0.0001 & 32.65 $\pm$ 0.55 & \textbf{33.68 $\pm$ 3.31} & 49.06 $\pm$ 0.12 & Abl-0 & -0.505 & +12.56 \\
+V7.1 CAS & 2 & \underline{26.03 $\pm$ 0.02} & \underline{0.7341 $\pm$ 0.0003} & \textbf{35.04 $\pm$ 1.30} & 24.10 $\pm$ 2.18 & 39.37 $\pm$ 1.84 & Abl-6 & +0.820 & -2.68 \\
+\midrule
+\multicolumn{10}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Abl-0 S0 NAFNet L1 & 2 & 25.18 $\pm$ 0.02 & 0.6989 $\pm$ 0.0007 & 29.55 $\pm$ 0.23 & 21.06 $\pm$ 0.08 & 40.70 $\pm$ 0.67 & -- & -- & -- \\
+Abl-1 S2 NAFNet L1 & 2 & 25.60 $\pm$ 0.00 & 0.7151 $\pm$ 0.0002 & 36.74 $\pm$ 0.29 & 36.23 $\pm$ 0.61 & 48.14 $\pm$ 0.37 & Abl-0 & +0.418 & +15.17 \\
+Abl-2 S2 composite + DC & 2 & \underline{25.62 $\pm$ 0.00} & \underline{0.7152 $\pm$ 0.0003} & 36.46 $\pm$ 0.21 & 36.02 $\pm$ 0.60 & 47.64 $\pm$ 0.08 & Abl-1 & +0.015 & -0.21 \\
+Abl-3 Earlier S2 5\% GAN & 2 & 24.76 $\pm$ 0.04 & 0.6841 $\pm$ 0.0017 & 44.78 $\pm$ 0.57 & \textbf{50.29 $\pm$ 3.56} & 60.02 $\pm$ 0.84 & Abl-2 & -0.855 & +14.27 \\
+Abl-4 S2 + MDSA & 2 & 24.56 $\pm$ 0.00 & 0.6827 $\pm$ 0.0014 & \underline{45.05 $\pm$ 0.18} & \underline{49.42 $\pm$ 1.64} & \textbf{60.09 $\pm$ 0.45} & Abl-3 & -0.197 & -0.87 \\
+Abl-5 S2 + SkipGate & 2 & 24.58 $\pm$ 0.01 & 0.6829 $\pm$ 0.0017 & 44.96 $\pm$ 0.16 & 49.15 $\pm$ 1.68 & 59.93 $\pm$ 0.46 & Abl-4 & +0.017 & -0.27 \\
+Abl-6 V11 S2 BgQuiet & 2 & 24.57 $\pm$ 0.03 & 0.6835 $\pm$ 0.0008 & \textbf{45.06 $\pm$ 0.07} & 49.35 $\pm$ 1.61 & \underline{60.06 $\pm$ 0.33} & Abl-5 & -0.010 & +0.20 \\
+R9 S2 (2\% GAN) & 2 & 25.53 $\pm$ 0.00 & \textbf{0.7170 $\pm$ 0.0003} & 41.21 $\pm$ 0.00 & 38.24 $\pm$ 0.18 & 52.84 $\pm$ 0.30 & Abl-3 & +0.766 & -12.05 \\
+V12 S0 & 2 & 24.11 $\pm$ 0.00\textsuperscript{S0\_Regular\_8x8$-\star\star\star$} & 0.6581 $\pm$ 0.0020\textsuperscript{S0\_Regular\_8x8$-\star\star\star$} & 37.28 $\pm$ 0.31\textsuperscript{S0\_Regular\_8x8$+\star\star\star$} & 41.48 $\pm$ 1.82\textsuperscript{S0\_Regular\_8x8$+\star\star\star$} & 54.53 $\pm$ 0.74\textsuperscript{S0\_Regular\_8x8$+\star\star\star$} & Abl-0 & -1.072 & +20.42 \\
+V7.1 CAS & 2 & \textbf{26.04 $\pm$ 0.00} & 0.6938 $\pm$ 0.0001 & 44.69 $\pm$ 0.23 & 36.63 $\pm$ 0.44 & 49.38 $\pm$ 0.32 & Abl-6 & +1.469 & -12.73 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & n & Interior MAE & Pair merge (\%) & 2-px contrast (\% HQ) & Unsupported / 1k & Background HF & Obs. max error \\
+\midrule
+\multicolumn{8}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Abl-0 S0 NAFNet L1 & 2 & 0.03143 $\pm$ 0.00035 & 45.48 $\pm$ 0.28 & 24.04 $\pm$ 0.69 & 7.39 $\pm$ 0.02 & 0.00084 $\pm$ 0.00001 & \textbf{0.000000} \\
+Abl-1 S2 NAFNet L1 & 2 & 0.03134 $\pm$ 0.00020 & 38.48 $\pm$ 4.55 & 27.06 $\pm$ 0.26 & 6.85 $\pm$ 0.01 & 0.00084 $\pm$ 0.00002 & \textbf{0.000000} \\
+Abl-2 S2 composite + DC & 2 & \underline{0.03133 $\pm$ 0.00009} & 42.11 $\pm$ 1.17 & 27.52 $\pm$ 0.35 & 6.99 $\pm$ 0.02 & 0.00083 $\pm$ 0.00002 & \textbf{0.000000} \\
+Abl-3 Earlier S2 5\% GAN & 2 & 0.03453 $\pm$ 0.00056 & \textbf{23.82 $\pm$ 3.25} & 39.37 $\pm$ 0.91 & 10.22 $\pm$ 0.36 & 0.00185 $\pm$ 0.00017 & \textbf{0.000000} \\
+Abl-4 S2 + MDSA & 2 & 0.03393 $\pm$ 0.00006 & 27.95 $\pm$ 3.74 & \underline{39.65 $\pm$ 0.16} & 10.15 $\pm$ 0.15 & 0.00173 $\pm$ 0.00011 & \textbf{0.000000} \\
+Abl-5 S2 + SkipGate & 2 & 0.03389 $\pm$ 0.00001 & \underline{27.70 $\pm$ 4.02} & 39.63 $\pm$ 0.18 & 10.13 $\pm$ 0.23 & 0.00174 $\pm$ 0.00009 & \textbf{0.000000} \\
+Abl-6 V11 S2 BgQuiet & 2 & 0.03391 $\pm$ 0.00009 & 29.39 $\pm$ 4.70 & \textbf{39.67 $\pm$ 0.15} & 10.07 $\pm$ 0.19 & 0.00172 $\pm$ 0.00011 & \textbf{0.000000} \\
+R9 S2 (2\% GAN) & 2 & \textbf{0.02911 $\pm$ 0.00018} & 48.99 $\pm$ 6.64 & 28.15 $\pm$ 0.40 & \textbf{5.90 $\pm$ 0.06} & \textbf{0.00068 $\pm$ 0.00005} & \textbf{0.000000} \\
+V12 S0 & 2 & 0.03407 $\pm$ 0.00021 & 29.30 $\pm$ 2.46 & 35.95 $\pm$ 0.59 & 10.26 $\pm$ 0.10 & 0.00163 $\pm$ 0.00005 & \textbf{0.000000} \\
+V7.1 CAS & 2 & 0.03208 $\pm$ 0.00002 & 38.45 $\pm$ 2.18 & 26.16 $\pm$ 0.25 & \underline{6.15 $\pm$ 0.17} & \underline{0.00070 $\pm$ 0.00003} & \textbf{0.000000} \\
+\midrule
+\multicolumn{8}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Abl-0 S0 NAFNet L1 & 2 & 0.03326 $\pm$ 0.00005 & 35.58 $\pm$ 0.64 & 21.84 $\pm$ 0.10 & 4.02 $\pm$ 0.08 & \underline{0.00065 $\pm$ 0.00001} & \textbf{0.000000} \\
+Abl-1 S2 NAFNet L1 & 2 & \textbf{0.03201 $\pm$ 0.00001} & 32.73 $\pm$ 0.25 & 27.05 $\pm$ 0.02 & 3.97 $\pm$ 0.04 & 0.00071 $\pm$ 0.00001 & \textbf{0.000000} \\
+Abl-2 S2 composite + DC & 2 & \underline{0.03202 $\pm$ 0.00001} & 32.95 $\pm$ 0.30 & 26.70 $\pm$ 0.10 & \underline{3.89 $\pm$ 0.03} & 0.00068 $\pm$ 0.00002 & \textbf{0.000000} \\
+Abl-3 Earlier S2 5\% GAN & 2 & 0.03686 $\pm$ 0.00000 & 22.93 $\pm$ 2.54 & 41.36 $\pm$ 1.13 & 9.17 $\pm$ 0.41 & 0.00207 $\pm$ 0.00006 & \textbf{0.000000} \\
+Abl-4 S2 + MDSA & 2 & 0.03730 $\pm$ 0.00010 & 22.01 $\pm$ 0.96 & \underline{42.01 $\pm$ 0.86} & 9.15 $\pm$ 0.26 & 0.00207 $\pm$ 0.00002 & \textbf{0.000000} \\
+Abl-5 S2 + SkipGate & 2 & 0.03722 $\pm$ 0.00002 & 22.13 $\pm$ 1.02 & 41.87 $\pm$ 0.98 & 9.08 $\pm$ 0.34 & 0.00206 $\pm$ 0.00001 & \textbf{0.000000} \\
+Abl-6 V11 S2 BgQuiet & 2 & 0.03727 $\pm$ 0.00024 & \underline{21.97 $\pm$ 1.18} & \textbf{42.06 $\pm$ 0.73} & 9.13 $\pm$ 0.17 & 0.00203 $\pm$ 0.00003 & \textbf{0.000000} \\
+R9 S2 (2\% GAN) & 2 & 0.03250 $\pm$ 0.00001 & 32.76 $\pm$ 0.29 & 30.77 $\pm$ 0.62 & 4.91 $\pm$ 0.03 & 0.00084 $\pm$ 0.00003 & \textbf{0.000000} \\
+V12 S0 & 2 & 0.03944 $\pm$ 0.00002 & \textbf{21.08 $\pm$ 1.25} & 36.69 $\pm$ 0.66\textsuperscript{S0\_Regular\_8x8$+\star\star\star$} & 10.00 $\pm$ 0.58\textsuperscript{S0\_Regular\_8x8$-\star\star\star$} & 0.00211 $\pm$ 0.00015 & \textbf{0.000000} \\
+V7.1 CAS & 2 & 0.03209 $\pm$ 0.00004 & 28.62 $\pm$ 0.30 & 30.76 $\pm$ 0.18 & \textbf{3.35 $\pm$ 0.02} & \textbf{0.00061 $\pm$ 0.00001} & \textbf{0.000000} \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Bold and underline mark the first and second distinct values where defined. Values with multiple comparable checkpoints or streams show mean $\pm$ sample SD. Stars denote the table-specific source-level Holm results. Blank support is shown with a dash.
+F and I denote FD-UNet and IR-SDE. G and C denote G0 and Composite. V1 and V2 denote the matching Vanilla controls in Round 13.
+\end{minipage}
+\end{table*}

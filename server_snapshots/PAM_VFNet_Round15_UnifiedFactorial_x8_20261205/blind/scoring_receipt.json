@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "at": "2026-12-05T19:38:12+0800",
+  "n_cases": {
+    "lab": 24,
+    "duke": 500
+  },
+  "records": 7860,
+  "duke_sources": 35,
+  "contrast_family": 56,
+  "training_updates": 0,
+  "fallback_prediction_alias": false,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

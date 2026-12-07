@@ -1,0 +1,743 @@
+{
+  "at": "2026-12-05T00:29:56+0800",
+  "protocol_sha256": "fb82d56c84a7c817e8a0e9e3da1789a342c6ae444c9cc8bc47a694c61c935958",
+  "frozen_cases_and_geometry": {
+    "fig4_1a_x4_lab_sota": [
+      {
+        "domain": "lab",
+        "index": 5,
+        "id": "test_m11_y0496_x0059_d40.png",
+        "source": "field_01",
+        "stride": 4,
+        "roi": [
+          20,
+          123,
+          96
+        ],
+        "display_cap": 0.6313725709915161,
+        "error_cap": 0.14996678960323362,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 4,
+        "id": "test_m11_y0434_x0416_d40.png",
+        "source": "field_01",
+        "stride": 4,
+        "roi": [
+          74,
+          78,
+          96
+        ],
+        "display_cap": 0.7019608020782471,
+        "error_cap": 0.13718312585353856,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 10,
+        "id": "test_m31_y0186_x0356_d40.png",
+        "source": "field_03",
+        "stride": 4,
+        "roi": [
+          114,
+          150,
+          96
+        ],
+        "display_cap": 1.0,
+        "error_cap": 0.12187809956073771,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 19,
+        "id": "test_m42_y0372_x0119_d40.png",
+        "source": "field_04",
+        "stride": 4,
+        "roi": [
+          37,
+          149,
+          96
+        ],
+        "display_cap": 0.6941176652908325,
+        "error_cap": 0.0817241545021535,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_1b_x4_duke_sota": [
+      {
+        "domain": "duke",
+        "index": 411,
+        "id": "test_sbb6251ccea3f_0011.png",
+        "source": "sbb6251ccea3f",
+        "stride": 4,
+        "roi": [
+          18,
+          142,
+          96
+        ],
+        "display_cap": 0.7254902124404907,
+        "error_cap": 0.2659561123847964,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 179,
+        "id": "test_s42fbb286eeb1_0010.png",
+        "source": "s42fbb286eeb1",
+        "stride": 4,
+        "roi": [
+          137,
+          101,
+          96
+        ],
+        "display_cap": 0.8274509906768799,
+        "error_cap": 0.27710618543624876,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 93,
+        "id": "test_s23ed7193b4f1_0008.png",
+        "source": "s23ed7193b4f1",
+        "stride": 4,
+        "roi": [
+          95,
+          41,
+          96
+        ],
+        "display_cap": 0.9333333373069763,
+        "error_cap": 0.42841905152797755,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 350,
+        "id": "test_s824784ae514f_0007.png",
+        "source": "s824784ae514f",
+        "stride": 4,
+        "roi": [
+          77,
+          45,
+          96
+        ],
+        "display_cap": 0.6078431606292725,
+        "error_cap": 0.15383090019226103,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_2a_x8_duke_sota": [
+      {
+        "domain": "duke",
+        "index": 179,
+        "id": "test_s42fbb286eeb1_0010.png",
+        "source": "s42fbb286eeb1",
+        "stride": 8,
+        "roi": [
+          137,
+          101,
+          96
+        ],
+        "display_cap": 0.8274509906768799,
+        "error_cap": 0.6998831140995025,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 88,
+        "id": "test_s23ed7193b4f1_0003.png",
+        "source": "s23ed7193b4f1",
+        "stride": 8,
+        "roi": [
+          70,
+          8,
+          96
+        ],
+        "display_cap": 0.7764706015586853,
+        "error_cap": 0.6575323569774626,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 5,
+        "id": "test_s01acf7684713_0005.png",
+        "source": "s01acf7684713",
+        "stride": 8,
+        "roi": [
+          9,
+          126,
+          96
+        ],
+        "display_cap": 0.7098039388656616,
+        "error_cap": 0.41891449213027954,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 319,
+        "id": "test_s753260250d34_0005.png",
+        "source": "s753260250d34",
+        "stride": 8,
+        "roi": [
+          42,
+          141,
+          96
+        ],
+        "display_cap": 0.9254902005195618,
+        "error_cap": 0.7295319879055022,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_2b_x8_lab_sota": [
+      {
+        "domain": "lab",
+        "index": 18,
+        "id": "test_m42_y0124_x0356_d40.png",
+        "source": "field_04",
+        "stride": 8,
+        "roi": [
+          103,
+          134,
+          64
+        ],
+        "display_cap": 1.0,
+        "error_cap": 0.2994180489778518,
+        "columns": [
+          "Bilinear_x8",
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "R9_S2_FC_GAN002",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 10,
+        "id": "test_m31_y0186_x0356_d40.png",
+        "source": "field_03",
+        "stride": 8,
+        "roi": [
+          143,
+          178,
+          64
+        ],
+        "display_cap": 1.0,
+        "error_cap": 0.3829563703536973,
+        "columns": [
+          "Bilinear_x8",
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "R9_S2_FC_GAN002",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 4,
+        "id": "test_m11_y0434_x0416_d40.png",
+        "source": "field_01",
+        "stride": 8,
+        "roi": [
+          83,
+          96,
+          64
+        ],
+        "display_cap": 0.7019608020782471,
+        "error_cap": 0.3824386856555919,
+        "columns": [
+          "Bilinear_x8",
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "R9_S2_FC_GAN002",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 11,
+        "id": "test_m31_y0310_x0000_d40.png",
+        "source": "field_03",
+        "stride": 8,
+        "roi": [
+          8,
+          180,
+          64
+        ],
+        "display_cap": 0.7372549176216125,
+        "error_cap": 0.34734647643566086,
+        "columns": [
+          "Bilinear_x8",
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "R9_S2_FC_GAN002",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_3a_x8_ablation_duke": [
+      {
+        "domain": "duke",
+        "index": 179,
+        "id": "test_s42fbb286eeb1_0010.png",
+        "source": "s42fbb286eeb1",
+        "stride": 8,
+        "roi": [
+          137,
+          101,
+          96
+        ],
+        "display_cap": 0.8274509906768799,
+        "error_cap": 0.6947305388450623,
+        "columns": [
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "R9_S2_FC_GAN002",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 88,
+        "id": "test_s23ed7193b4f1_0003.png",
+        "source": "s23ed7193b4f1",
+        "stride": 8,
+        "roi": [
+          70,
+          8,
+          96
+        ],
+        "display_cap": 0.7764706015586853,
+        "error_cap": 0.6127100074291232,
+        "columns": [
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "R9_S2_FC_GAN002",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 5,
+        "id": "test_s01acf7684713_0005.png",
+        "source": "s01acf7684713",
+        "stride": 8,
+        "roi": [
+          9,
+          126,
+          96
+        ],
+        "display_cap": 0.7098039388656616,
+        "error_cap": 0.41835031580925,
+        "columns": [
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "R9_S2_FC_GAN002",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_3b_x8_ablation_lab": [
+      {
+        "domain": "lab",
+        "index": 4,
+        "id": "test_m11_y0434_x0416_d40.png",
+        "source": "field_01",
+        "stride": 8,
+        "roi": [
+          74,
+          78,
+          96
+        ],
+        "display_cap": 0.7019608020782471,
+        "error_cap": 0.38782683467865037,
+        "columns": [
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "R9_S2_FC_GAN002",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 5,
+        "id": "test_m11_y0496_x0059_d40.png",
+        "source": "field_01",
+        "stride": 8,
+        "roi": [
+          20,
+          123,
+          96
+        ],
+        "display_cap": 0.6313725709915161,
+        "error_cap": 0.35830440998077423,
+        "columns": [
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "R9_S2_FC_GAN002",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 10,
+        "id": "test_m31_y0186_x0356_d40.png",
+        "source": "field_03",
+        "stride": 8,
+        "roi": [
+          114,
+          150,
+          96
+        ],
+        "display_cap": 1.0,
+        "error_cap": 0.3854529016017916,
+        "columns": [
+          "S0_Regular_8x8",
+          "S2_Staggered_64x16",
+          "R9_S2_FC_GAN002",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_1c_x4_lineprofile": [
+      {
+        "domain": "lab",
+        "index": 5,
+        "id": "test_m11_y0496_x0059_d40.png",
+        "source": "field_01",
+        "stride": 4,
+        "roi": [
+          20,
+          123,
+          96
+        ],
+        "display_cap": 0.6313725709915161,
+        "error_cap": 0.14996678960323362,
+        "profile": [
+          1,
+          78,
+          8,
+          88
+        ],
+        "normalization": 0.7647058963775635,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 4,
+        "id": "test_m11_y0434_x0416_d40.png",
+        "source": "field_01",
+        "stride": 4,
+        "roi": [
+          74,
+          78,
+          96
+        ],
+        "display_cap": 0.7019608020782471,
+        "error_cap": 0.13718312585353856,
+        "profile": [
+          1,
+          24,
+          8,
+          88
+        ],
+        "normalization": 0.6392157077789307,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 411,
+        "id": "test_sbb6251ccea3f_0011.png",
+        "source": "sbb6251ccea3f",
+        "stride": 4,
+        "roi": [
+          18,
+          142,
+          96
+        ],
+        "display_cap": 0.7254902124404907,
+        "error_cap": 0.2659561123847964,
+        "profile": [
+          0,
+          27,
+          8,
+          88
+        ],
+        "normalization": 0.7686274647712708,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 179,
+        "id": "test_s42fbb286eeb1_0010.png",
+        "source": "s42fbb286eeb1",
+        "stride": 4,
+        "roi": [
+          137,
+          101,
+          96
+        ],
+        "display_cap": 0.8274509906768799,
+        "error_cap": 0.27710618543624876,
+        "profile": [
+          1,
+          45,
+          8,
+          88
+        ],
+        "normalization": 0.8666666746139526,
+        "columns": [
+          "FD_Orig2020_x4",
+          "IR_SDE_100k_x4_dc",
+          "G0",
+          "R2_Comp",
+          "R2_GAN_005",
+          "HQ"
+        ]
+      }
+    ],
+    "fig4_2c_x8_lineprofile": [
+      {
+        "domain": "duke",
+        "index": 179,
+        "id": "test_s42fbb286eeb1_0010.png",
+        "source": "s42fbb286eeb1",
+        "stride": 8,
+        "roi": [
+          137,
+          101,
+          96
+        ],
+        "display_cap": 0.8274509906768799,
+        "error_cap": 0.7070377199649813,
+        "profile": [
+          1,
+          45,
+          8,
+          88
+        ],
+        "normalization": 0.8666666746139526,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "duke",
+        "index": 88,
+        "id": "test_s23ed7193b4f1_0003.png",
+        "source": "s23ed7193b4f1",
+        "stride": 8,
+        "roi": [
+          70,
+          8,
+          96
+        ],
+        "display_cap": 0.7764706015586853,
+        "error_cap": 0.6743403813838963,
+        "profile": [
+          1,
+          27,
+          8,
+          88
+        ],
+        "normalization": 0.7921568751335144,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 4,
+        "id": "test_m11_y0434_x0416_d40.png",
+        "source": "field_01",
+        "stride": 8,
+        "roi": [
+          74,
+          78,
+          96
+        ],
+        "display_cap": 0.7019608020782471,
+        "error_cap": 0.41220705890655623,
+        "profile": [
+          1,
+          24,
+          8,
+          88
+        ],
+        "normalization": 0.6392157077789307,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      },
+      {
+        "domain": "lab",
+        "index": 5,
+        "id": "test_m11_y0496_x0059_d40.png",
+        "source": "field_01",
+        "stride": 8,
+        "roi": [
+          20,
+          123,
+          96
+        ],
+        "display_cap": 0.6313725709915161,
+        "error_cap": 0.357031877994539,
+        "profile": [
+          1,
+          78,
+          8,
+          88
+        ],
+        "normalization": 0.7647058963775635,
+        "columns": [
+          "V11_FDUNet_Orig2020_x8",
+          "IR_SDE_722k_x8_DC",
+          "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+          "V11_PAM_VFNet_BgQuiet_GAN005",
+          "HQ"
+        ]
+      }
+    ]
+  },
+  "example_note": "Examples were preassigned for V14 using earlier visual review. Within those samples, ROI and profile coordinates use HQ only.",
+  "intensity": "same 0–99.6th percentile of HQ for every reconstruction in a case; error scale shared across case",
+  "seed": 12345,
+  "draw": 777,
+  "index_origin": 0
+}

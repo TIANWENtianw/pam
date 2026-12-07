@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-04T14:42:06+0800",
+  "status": "complete",
+  "manifest_sha256": "615fb41f4644f503e52a243b6cbdf1b871b1815545ec9f2b7afd04563cd80669",
+  "domains": {
+    "lab": {
+      "n": 24,
+      "n_sources": 3,
+      "field_sizes": {
+        "field_01": 8,
+        "field_03": 8,
+        "field_04": 8
+      },
+      "archive": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/blind/lab_hq_once.npz",
+      "sha256": "55840b36f66054f80acd1a858de4e4bb22afbeb26671023ddf567fa96bdb7be0"
+    },
+    "duke": {
+      "n": 500,
+      "n_sources": 35,
+      "field_sizes": {
+        "s01acf7684713": 15,
+        "s0506e001bb86": 14,
+        "s1987ae10e640": 14,
+        "s1c5f8dee7a72": 14,
+        "s1ea644513c18": 14,
+        "s1ff262df7e2f": 14,
+        "s23ed7193b4f1": 14,
+        "s287d470c4fcd": 14,
+        "s28c522a98d4b": 14,
+        "s2a64163efb70": 14,
+        "s3be523afe462": 14,
+        "s3fba0469cd97": 14,
+        "s42fbb286eeb1": 15,
+        "s53557638071f": 15,
+        "s55870da6383d": 14,
+        "s63a059cd6533": 14,
+        "s63d8cba2a7dd": 14,
+        "s64077b7bd997": 14,
+        "s6da089032598": 15,
+        "s72521736e9bf": 15,
+        "s747af85799a3": 14,
+        "s74f624307a13": 15,
+        "s753260250d34": 15,
+        "s79dc68bc4dad": 14,
+        "s824784ae514f": 15,
+        "s8f6a37c76640": 14,
+        "s943fa5e0cf82": 14,
+        "sb953e5a9a294": 14,
+        "sbb6251ccea3f": 14,
+        "scbfbc1661fba": 14,
+        "scf1a8fde0be2": 15,
+        "sd1f51dddaa2b": 14,
+        "se5af77e46c7e": 14,
+        "sef3f0de50941": 15,
+        "sf2a923e0082a": 14
+      },
+      "archive": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/blind/duke_hq_once.npz",
+      "sha256": "edc1e659c915ed31b58e35c4227f27a6e4359628f98b7f6035122b4d08f230e1"
+    }
+  },
+  "gallery_sha256": "b680cdb24fe9a08b561016bb5660d34930363c63925f20667d86ec99c755cf66",
+  "original_png_decodes_per_file": 1,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

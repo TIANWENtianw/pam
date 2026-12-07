@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "training_updates": 0,
+  "at": "2026-12-05T00:27:53+0800",
+  "scope": "same single lab validation image as V12; warm-up and measurement reuse the frozen state",
+  "rows": 9,
+  "physical_gpu": 0,
+  "source_split": "valid"
+}

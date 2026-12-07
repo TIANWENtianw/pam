@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "at": "2026-12-05T00:20:42+0800",
+  "physical_gpu": 2,
+  "training_updates": 0,
+  "protocol_sha256": "fb82d56c84a7c817e8a0e9e3da1789a342c6ae444c9cc8bc47a694c61c935958",
+  "files": {
+    "lab_deterministic.npz": "4b099dd2fb8126a34670e1819092f9eaad30c1bc5eba0a8535c9bc3ee1593fae",
+    "duke_deterministic.npz": "f715fed7c5e3ee02cf7020c93daa8b37cdea64db5569e72ed1a9e51dacf9a8c4",
+    "lab_ir_777.npz": "05f6e975632a8f29080336c555c5c055ad8301a5066fc4a0b3d7e40fc44cd5c0",
+    "lab_ir_888.npz": "60bea15750b68d790d65966e9518762e67f9106b804da62886ba69e138cbefbd",
+    "duke_ir_777.npz": "3dbaa7f5a42be0ea7dd25aba2a6c8ea697b11d3043ca5cce09931ffe9b5cf0cb"
+  },
+  "inference_seconds": {
+    "lab_777": 26.58879756834358,
+    "lab_888": 26.89543909393251,
+    "duke_777": 605.587704305537
+  },
+  "cohort_counts": {
+    "lab": 6,
+    "duke": 125
+  },
+  "duke_777_seconds": 605.587704305537
+}

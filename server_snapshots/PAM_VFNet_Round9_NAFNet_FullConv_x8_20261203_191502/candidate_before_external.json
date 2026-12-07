@@ -1,0 +1,375 @@
+{
+  "at": "2026-12-03T20:43:42+0800",
+  "candidate": null,
+  "display_group": "R9_S2_FC_GAN002",
+  "status": "HOLD_NO_CANDIDATE",
+  "eligibility": {
+    "R9_S2_FC_L1": {
+      "lab": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": true
+        },
+        "skeleton_relative_reduction": 0.5133336502352996,
+        "ir_signed_deltas": {
+          "pair_separated": 0.029135802469135802,
+          "intact_retained": 0.07293724122540635,
+          "contrast_2_ratio": 0.03469002696995935,
+          "psnr": 2.0253137906982595,
+          "ssim": 0.08548288375313073,
+          "unsupported_skeleton_per_1k": 3.5696537536982236
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.2524074074074074,
+          "intact_retained": 0.28436428181704887,
+          "contrast_2_ratio": 0.23903088442360362,
+          "psnr": 26.67823204669968,
+          "ssim": 0.7793204097645596,
+          "unsupported_skeleton_per_1k": 4.930003390039448
+        }
+      },
+      "duke": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": false
+        },
+        "skeleton_relative_reduction": 0.37502130176961623,
+        "ir_signed_deltas": {
+          "pair_separated": -0.05412038383218898,
+          "intact_retained": 0.08278850480195155,
+          "contrast_2_ratio": 0.04098862244271567,
+          "psnr": 1.9614098578597243,
+          "ssim": 0.11341409301827621,
+          "unsupported_skeleton_per_1k": 7.815505517796922
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.2839476136601099,
+          "intact_retained": 0.25889255463961364,
+          "contrast_2_ratio": 0.1986125760024875,
+          "psnr": 22.728874257272388,
+          "ssim": 0.6342252205973355,
+          "unsupported_skeleton_per_1k": 8.782817129882112
+        }
+      }
+    },
+    "R9_S2_FC_CompDC": {
+      "lab": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": true
+        },
+        "skeleton_relative_reduction": 0.5141892855445167,
+        "ir_signed_deltas": {
+          "pair_separated": 0.024197530864197486,
+          "intact_retained": 0.07179212862196044,
+          "contrast_2_ratio": 0.03419994811216992,
+          "psnr": 2.0374806216335877,
+          "ssim": 0.08554712083944971,
+          "unsupported_skeleton_per_1k": 3.5783214681952655
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.2474691358024691,
+          "intact_retained": 0.28321916921360296,
+          "contrast_2_ratio": 0.2385408055658142,
+          "psnr": 26.69039887763501,
+          "ssim": 0.7793846468508786,
+          "unsupported_skeleton_per_1k": 4.921335675542406
+        }
+      },
+      "duke": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": false
+        },
+        "skeleton_relative_reduction": 0.37887223220691113,
+        "ir_signed_deltas": {
+          "pair_separated": -0.05776279297449555,
+          "intact_retained": 0.08258945193190964,
+          "contrast_2_ratio": 0.03853078206640409,
+          "psnr": 1.9761268776046101,
+          "ssim": 0.11319153552709749,
+          "unsupported_skeleton_per_1k": 7.8696225907570465
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.28030520451780333,
+          "intact_retained": 0.25869350176957173,
+          "contrast_2_ratio": 0.1961547356261759,
+          "psnr": 22.743591277017273,
+          "ssim": 0.6340026631061568,
+          "unsupported_skeleton_per_1k": 8.728700056921987
+        }
+      }
+    },
+    "R9_S2_FC_GAN002": {
+      "lab": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": true
+        },
+        "skeleton_relative_reduction": 0.4261063839901126,
+        "ir_signed_deltas": {
+          "pair_separated": 0.06111111111111109,
+          "intact_retained": 0.11293116210900417,
+          "contrast_2_ratio": 0.058453908034910795,
+          "psnr": 1.8852203924851167,
+          "ssim": 0.08426081795092832,
+          "unsupported_skeleton_per_1k": 2.686028414694279
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.2843827160493827,
+          "intact_retained": 0.3243582027006467,
+          "contrast_2_ratio": 0.26279476548855507,
+          "psnr": 26.538138648486537,
+          "ssim": 0.7780983439623572,
+          "unsupported_skeleton_per_1k": 5.813628729043392
+        }
+      },
+      "duke": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": false
+        },
+        "skeleton_relative_reduction": 0.31737571293817357,
+        "ir_signed_deltas": {
+          "pair_separated": -0.04100758275879218,
+          "intact_retained": 0.10784985489702642,
+          "contrast_2_ratio": 0.06059483088575124,
+          "psnr": 1.8437158249147707,
+          "ssim": 0.11373774158221739,
+          "unsupported_skeleton_per_1k": 7.005412843463398
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.2970604147335067,
+          "intact_retained": 0.2839539047346885,
+          "contrast_2_ratio": 0.21821878444552306,
+          "psnr": 22.611180224327434,
+          "ssim": 0.6345488691612767,
+          "unsupported_skeleton_per_1k": 9.592909804215635
+        }
+      }
+    },
+    "R9_S2_FC_GAN0035": {
+      "lab": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": true
+        },
+        "skeleton_relative_reduction": 0.37182107714978363,
+        "ir_signed_deltas": {
+          "pair_separated": 0.10530864197530862,
+          "intact_retained": 0.12745112556934113,
+          "contrast_2_ratio": 0.07855396360779798,
+          "psnr": 1.6868640150549012,
+          "ssim": 0.0804537525044835,
+          "unsupported_skeleton_per_1k": 2.136110083826429
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.32858024691358023,
+          "intact_retained": 0.33887816616098365,
+          "contrast_2_ratio": 0.28289482106144226,
+          "psnr": 26.339782271056322,
+          "ssim": 0.7742912785159124,
+          "unsupported_skeleton_per_1k": 6.363547059911243
+        }
+      },
+      "duke": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": true,
+          "ir_all_six": false
+        },
+        "skeleton_relative_reduction": 0.2838099350316554,
+        "ir_signed_deltas": {
+          "pair_separated": -0.027200641797405334,
+          "intact_retained": 0.11971742626944465,
+          "contrast_2_ratio": 0.07912099722508115,
+          "psnr": 1.665678704013967,
+          "ssim": 0.11043710936914197,
+          "unsupported_skeleton_per_1k": 6.533713423931319
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.31086735569489354,
+          "intact_retained": 0.29582147610710674,
+          "contrast_2_ratio": 0.23674495078485297,
+          "psnr": 22.43314310342663,
+          "ssim": 0.6312482369482013,
+          "unsupported_skeleton_per_1k": 10.064609223747714
+        }
+      }
+    },
+    "R9_S2_FC_GAN005": {
+      "lab": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": true
+        },
+        "skeleton_relative_reduction": 0.3131149878784998,
+        "ir_signed_deltas": {
+          "pair_separated": 0.11419753086419751,
+          "intact_retained": 0.13619498080814113,
+          "contrast_2_ratio": 0.09569615234310425,
+          "psnr": 1.483940208322906,
+          "ssim": 0.075994358578098,
+          "unsupported_skeleton_per_1k": 1.541408561390532
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.3374691358024691,
+          "intact_retained": 0.34762202139978365,
+          "contrast_2_ratio": 0.3000370097967485,
+          "psnr": 26.136858464324327,
+          "ssim": 0.7698318845895269,
+          "unsupported_skeleton_per_1k": 6.95824858234714
+        }
+      },
+      "duke": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": true,
+          "ir_all_six": false
+        },
+        "skeleton_relative_reduction": 0.2420614984141627,
+        "ir_signed_deltas": {
+          "pair_separated": -0.012610927226108348,
+          "intact_retained": 0.12686060307517016,
+          "contrast_2_ratio": 0.09529857824551519,
+          "psnr": 1.478142153900425,
+          "ssim": 0.1058308061691785,
+          "unsupported_skeleton_per_1k": 5.947023213035925
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.32545707026619053,
+          "intact_retained": 0.30296465291283226,
+          "contrast_2_ratio": 0.252922531805287,
+          "psnr": 22.24560655331309,
+          "ssim": 0.6266419337482378,
+          "unsupported_skeleton_per_1k": 10.651299434643109
+        }
+      }
+    },
+    "R9_S2_FC_GAN0035_X4Distill": {
+      "lab": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": false,
+          "ir_all_six": true
+        },
+        "skeleton_relative_reduction": 0.37543375956647806,
+        "ir_signed_deltas": {
+          "pair_separated": 0.10135802469135805,
+          "intact_retained": 0.12631712405116757,
+          "contrast_2_ratio": 0.07888944276298082,
+          "psnr": 1.683075013227473,
+          "ssim": 0.08035991573475287,
+          "unsupported_skeleton_per_1k": 2.1727071005917153
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.32462962962962966,
+          "intact_retained": 0.3377441646428101,
+          "contrast_2_ratio": 0.2832303002166251,
+          "psnr": 26.335993269228894,
+          "ssim": 0.7741974417461818,
+          "unsupported_skeleton_per_1k": 6.326950043145956
+        }
+      },
+      "duke": {
+        "checks": {
+          "hard_dc": true,
+          "psnr": true,
+          "skeleton": true,
+          "pair": true,
+          "ir_all_six": false
+        },
+        "skeleton_relative_reduction": 0.28472643222108496,
+        "ir_signed_deltas": {
+          "pair_separated": -0.026617663848104323,
+          "intact_retained": 0.11869884211277809,
+          "contrast_2_ratio": 0.07884140693492514,
+          "psnr": 1.6683768013355795,
+          "ssim": 0.11050666218070049,
+          "unsupported_skeleton_per_1k": 6.54659294644561
+        },
+        "observed_error": 0.0,
+        "metrics": {
+          "pair_separated": 0.31145033364419455,
+          "intact_retained": 0.2948028919504402,
+          "contrast_2_ratio": 0.23646536049469696,
+          "psnr": 22.435841200748243,
+          "ssim": 0.6313177897597598,
+          "unsupported_skeleton_per_1k": 10.051729701233423
+        }
+      }
+    }
+  },
+  "eligible": [],
+  "rank_scores": {
+    "R9_S2_FC_L1": 3.5,
+    "R9_S2_FC_CompDC": 3.6666666666666665,
+    "R9_S2_FC_GAN002": 3.3333333333333335,
+    "R9_S2_FC_GAN0035": 3.5,
+    "R9_S2_FC_GAN005": 3.5,
+    "R9_S2_FC_GAN0035_X4Distill": 3.5
+  },
+  "pareto_fronts": {
+    "lab": [
+      "R9_S2_FC_L1",
+      "R9_S2_FC_CompDC",
+      "R9_S2_FC_GAN002",
+      "R9_S2_FC_GAN0035",
+      "R9_S2_FC_GAN005",
+      "R9_S2_FC_GAN0035_X4Distill"
+    ],
+    "duke": [
+      "R9_S2_FC_L1",
+      "R9_S2_FC_CompDC",
+      "R9_S2_FC_GAN002",
+      "R9_S2_FC_GAN005",
+      "R9_S2_FC_GAN0035_X4Distill"
+    ]
+  },
+  "protocol_sha256": "664ab5b18323a709a1d0abe32a47a3a1bc741392c5c9763dfb4e2f42bd639204",
+  "external_used_for_selection": false,
+  "test_pixels_read": false,
+  "blind_test_run": false,
+  "weights": []
+}

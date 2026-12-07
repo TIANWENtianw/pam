@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "at": "2026-12-06T15:50:26+0800",
+  "seed": 12345,
+  "counts": {
+    "s0": 1024,
+    "s2": 1024,
+    "m1": 768,
+    "m2": 256,
+    "union": 1024,
+    "overlap": 0
+  },
+  "counterfactual_bitwise": true,
+  "identity_by_precision": {
+    "fp32": 0.0,
+    "bf16": 0.0
+  },
+  "identity_max_abs": 0.0,
+  "grad_l2": [
+    0.0006870190263725817,
+    0.00196775677613914,
+    0.004858334548771381,
+    0.00993479322642088
+  ],
+  "initial_backbone_sha256": "74eeabcd937e76f05e308bc2dcb4e77e4d224a3b5183401efae149900381657c",
+  "train_updates": 0,
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

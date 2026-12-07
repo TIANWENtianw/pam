@@ -1,0 +1,98 @@
+{
+  "status": "blocked_external_gate",
+  "at": "2026-12-05T23:52:17+0800",
+  "selected_family": null,
+  "winning_groups": null,
+  "reason": "neither family meets the prespecified external gate",
+  "families": [
+    {
+      "family": "S2-CAS",
+      "groups": [
+        "F0_Base_S0",
+        "F1a_B_S2CAS",
+        "F2_C_S0_DistillMDSA",
+        "F3a_BC_S2CAS_DistillMDSA"
+      ],
+      "hard_pass": false,
+      "strict_count": 40,
+      "total": 48,
+      "psnr_ssim_all_strict": false,
+      "composite": 1.5888369606584365,
+      "domains": [
+        {
+          "domain": "lab",
+          "main_psnr": 26.066034385172244,
+          "against_baseline_psnr": {
+            "V11_FDUNet_Orig2020_x8": -0.18806829137337644,
+            "IR_SDE_722k_x8_DC": 1.4131161291708239
+          },
+          "unsupported_skeleton_per_1k": 6.287463788214991,
+          "skeleton_limit": 10.0,
+          "hard_pass": false,
+          "psnr_norm": 0.6738178231248405,
+          "composite": 1.5408534557067977
+        },
+        {
+          "domain": "duke",
+          "main_psnr": 22.657455475333812,
+          "against_baseline_psnr": {
+            "V11_FDUNet_Orig2020_x8": 0.4886536507281001,
+            "IR_SDE_722k_x8_DC": 1.8899910759211487
+          },
+          "unsupported_skeleton_per_1k": 8.90466043081195,
+          "skeleton_limit": 10.0,
+          "hard_pass": true,
+          "psnr_norm": 0.7884224851391931,
+          "composite": 1.6368204656100755
+        }
+      ]
+    },
+    {
+      "family": "S2",
+      "groups": [
+        "F0_Base_S0",
+        "F1b_B_S2",
+        "F2_C_S0_DistillMDSA",
+        "F3b_BC_S2_DistillMDSA"
+      ],
+      "hard_pass": false,
+      "strict_count": 44,
+      "total": 48,
+      "psnr_ssim_all_strict": false,
+      "composite": 1.8427656907817123,
+      "domains": [
+        {
+          "domain": "lab",
+          "main_psnr": 26.187203503962692,
+          "against_baseline_psnr": {
+            "V11_FDUNet_Orig2020_x8": -0.06689917258292866,
+            "IR_SDE_722k_x8_DC": 1.5342852479612716
+          },
+          "unsupported_skeleton_per_1k": 5.92438285872781,
+          "skeleton_limit": 10.0,
+          "hard_pass": false,
+          "psnr_norm": 1.0,
+          "composite": 1.8949043027275227
+        },
+        {
+          "domain": "duke",
+          "main_psnr": 22.737709265576214,
+          "against_baseline_psnr": {
+            "V11_FDUNet_Orig2020_x8": 0.5689074409705022,
+            "IR_SDE_722k_x8_DC": 1.9702448661635508
+          },
+          "unsupported_skeleton_per_1k": 8.872849519173961,
+          "skeleton_limit": 10.0,
+          "hard_pass": true,
+          "psnr_norm": 1.0,
+          "composite": 1.790627078835902
+        }
+      ]
+    }
+  ],
+  "development_scores_sha256": "ce12474dfcbda64a3030f1ad8b365f918195b689644530b583892282cc679506",
+  "inequality_scores_sha256": "c933853b7f98416314738af4286228707ce8b3239bef3e707fb4e079fa18abac",
+  "protocol_sha256": "68231242e3df3ea17e4250288b70051350d307d488c7dc1557dac6a302bb9be7",
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

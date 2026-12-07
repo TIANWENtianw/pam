@@ -1,0 +1,23 @@
+{
+  "pdf": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round14_ThesisFinalPack_20261204/figures_en/fig4_1a_x4_lab_sota_gray.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 27,
+  "text_trace_count": 27,
+  "stroke_path_count": 80,
+  "filled_region_count": 25,
+  "image_region_count": 72,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

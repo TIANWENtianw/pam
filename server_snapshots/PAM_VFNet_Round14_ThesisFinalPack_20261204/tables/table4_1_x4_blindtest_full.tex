@@ -1,0 +1,88 @@
+% Requires \usepackage{booktabs,graphicx}.
+\begin{table*}[t]
+\centering
+\caption{Stride-4 sealed-test comparisons with original-topology FD-UNet and native IR-SDE}
+\label{tab:table4-1-x4-blindtest-full}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & n & PSNR (dB) & SSIM & Interior MAE & Latency median (ms) & Latency P95 (ms) \\
+\midrule
+\multicolumn{7}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x4 & 1 & 31.96 & 0.8936 & 0.01613 & \textbf{3.21} & \textbf{3.24} \\
+2020 FD-UNet x4 & 1 & 33.25 & 0.9214 & 0.01464 & \underline{21.20} & \underline{21.28} \\
+IR-SDE 100k x4 raw & 2 & 31.98 $\pm$ 0.00 & 0.8690 $\pm$ 0.0001 & 0.01669 $\pm$ 0.00002 & -- & -- \\
+IR-SDE 100k x4 + DC & 2 & 31.99 $\pm$ 0.00 & 0.8695 $\pm$ 0.0001 & 0.01647 $\pm$ 0.00002 & 4820.15 & 6172.29 \\
+G0 (NAFNet L1) & 2 & \textbf{35.04 $\pm$ 0.01} & \textbf{0.9259 $\pm$ 0.0001} & \textbf{0.01130 $\pm$ 0.00005} & 55.68 & 64.23 \\
+Composite + DC & 2 & \underline{34.98 $\pm$ 0.01} & \underline{0.9253 $\pm$ 0.0000} & \underline{0.01136 $\pm$ 0.00005} & 63.69 & 63.96 \\
+Ours x4 (5\% GAN) & 2 & 34.71 $\pm$ 0.08 & 0.9221 $\pm$ 0.0005 & 0.01184 $\pm$ 0.00009 & 55.55 & 63.78 \\
+\midrule
+\multicolumn{7}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x4 & 1 & 29.69 & 0.8567 & 0.02027 & \textbf{3.21} & \textbf{3.24} \\
+2020 FD-UNet x4 & 1 & 30.64 & 0.8889 & 0.01788 & \underline{21.20} & \underline{21.28} \\
+IR-SDE 100k x4 raw & 1 & 29.19 & 0.8430 & 0.02123 & -- & -- \\
+IR-SDE 100k x4 + DC & 1 & 29.20 & 0.8436 & 0.02101 & 4820.15 & 6172.29 \\
+G0 (NAFNet L1) & 2 & \underline{31.27 $\pm$ 0.00} & \underline{0.8976 $\pm$ 0.0001} & \underline{0.01579 $\pm$ 0.00000} & 55.68 & 64.23 \\
+Composite + DC & 2 & \textbf{31.27 $\pm$ 0.01} & \textbf{0.8977 $\pm$ 0.0000}\textsuperscript{G$+\star\star\star$} & \textbf{0.01578 $\pm$ 0.00001} & 63.69 & 63.96 \\
+Ours x4 (5\% GAN) & 2 & 30.56 $\pm$ 0.20\textsuperscript{I$+\star\star\star$}\textsuperscript{G$-\star\star\star$}\textsuperscript{C$-\star\star\star$} & 0.8850 $\pm$ 0.0041\textsuperscript{F$-\star\star\star$}\textsuperscript{I$+\star\star\star$}\textsuperscript{G$-\star\star\star$}\textsuperscript{C$-\star\star\star$} & 0.01759 $\pm$ 0.00056\textsuperscript{F$+\star$}\textsuperscript{I$+\star\star\star$}\textsuperscript{G$-\star\star\star$}\textsuperscript{C$-\star\star\star$} & 55.55 & 63.78 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & n & Thin retained (\%) & Pair sep. (\%) & Triple sep. (\%) & Pair merge (\%) & Direction hit (\%) \\
+\midrule
+\multicolumn{7}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x4 & 1 & \textbf{100.00} & 75.72 & -- & 23.82 & 64.63 \\
+2020 FD-UNet x4 & 1 & 84.56 & 94.11 & -- & 5.89 & 77.62 \\
+IR-SDE 100k x4 raw & 2 & 82.32 $\pm$ 0.24 & 89.57 $\pm$ 0.71 & -- & 7.22 $\pm$ 0.80 & 77.67 $\pm$ 0.61 \\
+IR-SDE 100k x4 + DC & 2 & 82.68 $\pm$ 1.22 & 89.57 $\pm$ 0.71 & -- & 6.81 $\pm$ 1.38 & 77.47 $\pm$ 0.84 \\
+G0 (NAFNet L1) & 2 & 91.03 $\pm$ 0.33 & \underline{94.45 $\pm$ 0.39} & -- & \underline{5.55 $\pm$ 0.39} & \underline{80.22 $\pm$ 1.33} \\
+Composite + DC & 2 & \underline{92.32 $\pm$ 1.82} & 92.69 $\pm$ 1.23 & -- & 7.00 $\pm$ 0.79 & 80.01 $\pm$ 1.07 \\
+Ours x4 (5\% GAN) & 2 & 91.43 $\pm$ 0.05 & \textbf{94.97 $\pm$ 0.68} & -- & \textbf{4.72 $\pm$ 1.11} & \textbf{81.77 $\pm$ 0.04} \\
+\midrule
+\multicolumn{7}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x4 & 1 & \textbf{100.00} & 63.13 & 21.15 & 26.54 & 65.45 \\
+2020 FD-UNet x4 & 1 & 85.41 & 72.18 & 33.24 & 17.50 & 78.13 \\
+IR-SDE 100k x4 raw & 1 & 78.16 & 80.26 & \underline{48.86} & \underline{10.81} & 78.03 \\
+IR-SDE 100k x4 + DC & 1 & 78.52 & \underline{80.27} & 48.56 & 10.87 & 78.13 \\
+G0 (NAFNet L1) & 2 & 89.76 $\pm$ 0.22 & 74.87 $\pm$ 0.21 & 37.30 $\pm$ 0.94 & 16.26 $\pm$ 0.10 & 80.34 $\pm$ 0.03 \\
+Composite + DC & 2 & \underline{89.76 $\pm$ 0.03} & 74.88 $\pm$ 0.02 & 38.77 $\pm$ 1.30 & 16.14 $\pm$ 0.05 & \underline{80.52 $\pm$ 0.24} \\
+Ours x4 (5\% GAN) & 2 & 86.13 $\pm$ 1.35\textsuperscript{I$+\star\star\star$}\textsuperscript{G$-\star\star\star$}\textsuperscript{C$-\star\star\star$} & \textbf{80.95 $\pm$ 1.69}\textsuperscript{F$+\star\star\star$}\textsuperscript{G$+\star\star\star$}\textsuperscript{C$+\star\star\star$} & \textbf{57.68 $\pm$ 5.85}\textsuperscript{F$+\star\star$}\textsuperscript{G$+\star\star\star$}\textsuperscript{C$+\star\star\star$} & \textbf{10.58 $\pm$ 1.45}\textsuperscript{F$+\star\star\star$}\textsuperscript{G$+\star\star\star$}\textsuperscript{C$+\star\star\star$} & \textbf{82.89 $\pm$ 0.10}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$}\textsuperscript{G$+\star\star\star$}\textsuperscript{C$+\star\star\star$} \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & n & 2-px contrast (\% HQ) & Unsupported / 1k & Background HF & Obs. max error & Params (M) \\
+\midrule
+\multicolumn{7}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x4 & 1 & 40.14 & 2.92 & \textbf{0.00075} & \textbf{0.000000} & \textbf{0.00} \\
+2020 FD-UNet x4 & 1 & 65.01 & \textbf{2.19} & \underline{0.00100} & 0.081878 & \underline{7.37} \\
+IR-SDE 100k x4 raw & 2 & 66.55 $\pm$ 0.29 & 5.09 $\pm$ 0.15 & 0.00274 $\pm$ 0.00001 & \underline{0.021465} & 76.60 \\
+IR-SDE 100k x4 + DC & 2 & 66.56 $\pm$ 0.31 & 5.08 $\pm$ 0.12 & 0.00274 $\pm$ 0.00001 & \textbf{0.000000} & 76.60 \\
+G0 (NAFNet L1) & 2 & 74.48 $\pm$ 0.03 & \underline{2.68 $\pm$ 0.00} & 0.00103 $\pm$ 0.00000 & 0.025269 & 17.11 \\
+Composite + DC & 2 & \underline{74.82 $\pm$ 0.16} & 2.70 $\pm$ 0.01 & 0.00105 $\pm$ 0.00000 & \textbf{0.000000} & 17.11 \\
+Ours x4 (5\% GAN) & 2 & \textbf{86.21 $\pm$ 0.11} & 3.34 $\pm$ 0.07 & 0.00137 $\pm$ 0.00004 & \textbf{0.000000} & 17.11 \\
+\midrule
+\multicolumn{7}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x4 & 1 & 34.92 & 2.04 & \textbf{0.00063} & \textbf{0.000000} & \textbf{0.00} \\
+2020 FD-UNet x4 & 1 & 55.79 & \textbf{1.81} & \underline{0.00092} & 0.116896 & \underline{7.37} \\
+IR-SDE 100k x4 raw & 1 & 57.74 & 4.20 & 0.00265 & \underline{0.025263} & 76.60 \\
+IR-SDE 100k x4 + DC & 1 & 57.74 & 4.20 & 0.00264 & \textbf{0.000000} & 76.60 \\
+G0 (NAFNet L1) & 2 & 58.27 $\pm$ 0.08 & \underline{2.00 $\pm$ 0.00} & 0.00095 $\pm$ 0.00001 & 0.056152 & 17.11 \\
+Composite + DC & 2 & \underline{58.33 $\pm$ 0.04} & 2.02 $\pm$ 0.01 & 0.00093 $\pm$ 0.00001\textsuperscript{G$+\star\star\star$} & \textbf{0.000000} & 17.11 \\
+Ours x4 (5\% GAN) & 2 & \textbf{72.34 $\pm$ 3.90}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$}\textsuperscript{G$+\star\star\star$}\textsuperscript{C$+\star\star\star$} & 3.40 $\pm$ 0.31\textsuperscript{F$-\star\star\star$}\textsuperscript{I$+\star\star\star$}\textsuperscript{G$-\star\star\star$}\textsuperscript{C$-\star\star\star$} & 0.00146 $\pm$ 0.00000\textsuperscript{F$-\star\star\star$}\textsuperscript{I$+\star\star\star$}\textsuperscript{G$-\star\star\star$}\textsuperscript{C$-\star\star\star$} & \textbf{0.000000} & 17.11 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Bold and underline mark the first and second distinct values where defined. Values with multiple comparable checkpoints or streams show mean $\pm$ sample SD. Stars denote the table-specific source-level Holm results. Blank support is shown with a dash.
+F and I denote FD-UNet and IR-SDE. G and C denote G0 and Composite. V1 and V2 denote the matching Vanilla controls in Round 13.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,135 @@
+{
+  "status": "complete",
+  "at": "2026-12-04T14:30:58+0800",
+  "rows": [
+    {
+      "group": "Bilinear_x8",
+      "seed": 0,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_FDUNet_Orig2020_x8",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.19719666242599487
+    },
+    {
+      "group": "V11_FDUNet_Orig2020_x8",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.12116271257400513
+    },
+    {
+      "group": "S0_Regular_8x8",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "S0_Regular_8x8",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "S2_Staggered_64x16",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "S2_Staggered_64x16",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "R8_S2_CompDC",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "R8_S2_CompDC",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "SB_BestGeom_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "SB_BestGeom_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_NAFNet_MDSA_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_NAFNet_MDSA_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_PAM_VFNet_Full_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_PAM_VFNet_Full_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_PAM_VFNet_BgQuiet_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V11_PAM_VFNet_BgQuiet_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "R9_S2_FC_GAN002",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "R9_S2_FC_GAN002",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V7_CAS_FineScout_Distill",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.0
+    },
+    {
+      "group": "V7_CAS_FineScout_Distill",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.0
+    }
+  ],
+  "ir_100_step": true,
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

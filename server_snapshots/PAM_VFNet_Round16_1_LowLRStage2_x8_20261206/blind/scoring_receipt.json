@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "samples": {
+    "lab": 24,
+    "duke": 500
+  },
+  "rows": 6812,
+  "duke_sources": 35,
+  "tests": 49,
+  "train_updates": 0,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

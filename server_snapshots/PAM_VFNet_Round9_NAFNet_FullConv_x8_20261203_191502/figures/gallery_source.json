@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "domain": "duke",
+      "id": "valid_s3b971dd88dfc_0000.png",
+      "roi": [
+        61,
+        92,
+        96
+      ],
+      "hq_vmax": 0.48235294222831726,
+      "error_vmax": 0.3251729904413221
+    },
+    {
+      "domain": "duke",
+      "id": "valid_s82ca6dffb5c7_0005.png",
+      "roi": [
+        50,
+        10,
+        96
+      ],
+      "hq_vmax": 0.6117647290229797,
+      "error_vmax": 0.4223039277791977
+    },
+    {
+      "domain": "duke",
+      "id": "valid_s77de150ee39a_0009.png",
+      "roi": [
+        95,
+        8,
+        96
+      ],
+      "hq_vmax": 0.686274528503418,
+      "error_vmax": 0.43186163902282715
+    },
+    {
+      "domain": "lab",
+      "id": "valid_m92_y0372_x0542_d40.png",
+      "roi": [
+        9,
+        101,
+        96
+      ],
+      "hq_vmax": 0.5921568870544434,
+      "error_vmax": 0.31426269519329036
+    },
+    {
+      "domain": "lab",
+      "id": "valid_m143_y0558_x0482_d40.png",
+      "roi": [
+        10,
+        151,
+        96
+      ],
+      "hq_vmax": 0.8588235378265381,
+      "error_vmax": 0.28703028213977744
+    },
+    {
+      "domain": "lab",
+      "id": "valid_m111_y0310_x0370_d40.png",
+      "roi": [
+        8,
+        40,
+        96
+      ],
+      "hq_vmax": 0.6896470773220085,
+      "error_vmax": 0.3498933520317048
+    }
+  ],
+  "display_group": "R9_S2_FC_GAN002"
+}

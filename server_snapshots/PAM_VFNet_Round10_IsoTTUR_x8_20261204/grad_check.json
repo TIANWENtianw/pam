@@ -1,0 +1,1425 @@
+{
+  "status": "pass",
+  "preflight": [
+    {
+      "group": "R10_S0_TTUR_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:37:44+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10072905960411507,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018532283760198914,
+      "adversarial_rms_l2": 0.0009199075139306581,
+      "editable_ratio": 0.04968200659531528,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018049906939268112,
+          "adversarial_l2": 0.0009285378037020564,
+          "editable_composite_l2": 0.001803797553293407,
+          "editable_adversarial_l2": 0.0009225762914866209
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018545369384810328,
+          "adversarial_l2": 0.0009292874019593,
+          "editable_composite_l2": 0.0018533196998760104,
+          "editable_adversarial_l2": 0.0009232501615770161
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.001879960298538208,
+          "adversarial_l2": 0.0009133587591350079,
+          "editable_composite_l2": 0.0018787159351632,
+          "editable_adversarial_l2": 0.0009061908349394798
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018898647977039218,
+          "adversarial_l2": 0.0009137142333202064,
+          "editable_composite_l2": 0.001888640457764268,
+          "editable_adversarial_l2": 0.0009068254730664194
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018245902610942721,
+          "adversarial_l2": 0.0009214855963364244,
+          "editable_composite_l2": 0.0018234867602586746,
+          "editable_adversarial_l2": 0.0009143766365014017
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018906231271103024,
+          "adversarial_l2": 0.0009095114655792713,
+          "editable_composite_l2": 0.0018893994856625795,
+          "editable_adversarial_l2": 0.0009034625836648047
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.001867184997536242,
+          "adversarial_l2": 0.0009154042927548289,
+          "editable_composite_l2": 0.0018659550696611404,
+          "editable_adversarial_l2": 0.0009095133282244205
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.001811778056435287,
+          "adversarial_l2": 0.0009277237695641816,
+          "editable_composite_l2": 0.0018106669886037707,
+          "editable_adversarial_l2": 0.0009213016601279378
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "a5168f68fb576fa9aefb78467acce79a4043b9d425700e8595bd8fcf5fa7d613"
+    },
+    {
+      "group": "R10_S0_TTUR_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:37:52+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10859302561362093,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018553597591293971,
+      "adversarial_rms_l2": 0.0008542720624300746,
+      "editable_ratio": 0.04986425314637246,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.001876262715086341,
+          "adversarial_l2": 0.0008479157113470137,
+          "editable_composite_l2": 0.0018750755116343498,
+          "editable_adversarial_l2": 0.0008451994508504868
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018747724825516343,
+          "adversarial_l2": 0.000852986762765795,
+          "editable_composite_l2": 0.0018735785270109773,
+          "editable_adversarial_l2": 0.0008501463453285396
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018551896791905165,
+          "adversarial_l2": 0.0008530854247510433,
+          "editable_composite_l2": 0.0018540123710408807,
+          "editable_adversarial_l2": 0.000850146112497896
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018541922327131033,
+          "adversarial_l2": 0.0008553897496312857,
+          "editable_composite_l2": 0.0018530207453295588,
+          "editable_adversarial_l2": 0.0008525104494765401
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017895835917443037,
+          "adversarial_l2": 0.0008579759742133319,
+          "editable_composite_l2": 0.0017884460976347327,
+          "editable_adversarial_l2": 0.0008554259547963738
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018684592796489596,
+          "adversarial_l2": 0.0008506058366037905,
+          "editable_composite_l2": 0.0018672762671485543,
+          "editable_adversarial_l2": 0.000847922929096967
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018561368342489004,
+          "adversarial_l2": 0.0008597951382398605,
+          "editable_composite_l2": 0.0018550163367763162,
+          "editable_adversarial_l2": 0.000856522296089679
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018668138654902577,
+          "adversarial_l2": 0.0008563594310544431,
+          "editable_composite_l2": 0.0018656352767720819,
+          "editable_adversarial_l2": 0.0008533955551683903
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "a7357c67185df79de8ada1ba75e409a296ba70be02645c3eef471c4a40655e91"
+    },
+    {
+      "group": "R10_S1_TTUR_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:37:43+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10013480007077327,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.001855854976896397,
+      "adversarial_rms_l2": 0.0009266783254097057,
+      "editable_ratio": 0.04961453847170752,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.001806186162866652,
+          "adversarial_l2": 0.0009330547763966024,
+          "editable_composite_l2": 0.001804993487894535,
+          "editable_adversarial_l2": 0.0009253806783817708
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.001858013798482716,
+          "adversarial_l2": 0.000929918373003602,
+          "editable_composite_l2": 0.0018567666411399841,
+          "editable_adversarial_l2": 0.0009221844375133514
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018807857995852828,
+          "adversarial_l2": 0.0009246431873179972,
+          "editable_composite_l2": 0.0018795281648635864,
+          "editable_adversarial_l2": 0.0009169571567326784
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018892043735831976,
+          "adversarial_l2": 0.0009256443008780479,
+          "editable_composite_l2": 0.0018879314884543419,
+          "editable_adversarial_l2": 0.0009179223561659455
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018290139269083738,
+          "adversarial_l2": 0.0009312405018135905,
+          "editable_composite_l2": 0.0018279157811775804,
+          "editable_adversarial_l2": 0.0009234967292286456
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018934126710519195,
+          "adversarial_l2": 0.0009150048135779798,
+          "editable_composite_l2": 0.0018921715673059225,
+          "editable_adversarial_l2": 0.0009071316453628242
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018717143684625626,
+          "adversarial_l2": 0.0009207692346535623,
+          "editable_composite_l2": 0.0018704462563619018,
+          "editable_adversarial_l2": 0.0009130233665928245
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.001816312549635768,
+          "adversarial_l2": 0.000932995870243758,
+          "editable_composite_l2": 0.001815189840272069,
+          "editable_adversarial_l2": 0.0009252107702195644
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "ed81cd6ad0505f0b383770a7b538f80d2360eeec71d05a1280ab0f1c612efbf1"
+    },
+    {
+      "group": "R10_S1_TTUR_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:37:52+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.11041570357305414,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.001860124455302875,
+      "adversarial_rms_l2": 0.0008423278551461498,
+      "editable_ratio": 0.04975224647015458,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.001878144103102386,
+          "adversarial_l2": 0.0008354111923836172,
+          "editable_composite_l2": 0.001876956783235073,
+          "editable_adversarial_l2": 0.0008305665105581284
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018793439958244562,
+          "adversarial_l2": 0.0008422709652222693,
+          "editable_composite_l2": 0.0018781472463160753,
+          "editable_adversarial_l2": 0.000837557076010853
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018600188195705414,
+          "adversarial_l2": 0.0008405098342336714,
+          "editable_composite_l2": 0.001858858042396605,
+          "editable_adversarial_l2": 0.0008357141632586718
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018610385013744235,
+          "adversarial_l2": 0.000843654852360487,
+          "editable_composite_l2": 0.0018598756287246943,
+          "editable_adversarial_l2": 0.000838971755001694
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017967737512663007,
+          "adversarial_l2": 0.0008462549303658307,
+          "editable_composite_l2": 0.0017956560477614403,
+          "editable_adversarial_l2": 0.0008416214841417968
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.001871252665296197,
+          "adversarial_l2": 0.000837413826957345,
+          "editable_composite_l2": 0.0018700396176427603,
+          "editable_adversarial_l2": 0.0008327261311933398
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018619466572999954,
+          "adversarial_l2": 0.0008491390035487711,
+          "editable_composite_l2": 0.0018608466489240527,
+          "editable_adversarial_l2": 0.0008445108542218804
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018711447482928634,
+          "adversarial_l2": 0.0008438843651674688,
+          "editable_composite_l2": 0.0018699527718126774,
+          "editable_adversarial_l2": 0.0008392727468162775
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "175425d0b17fd2f7f4ff28c0d5a06875887f1fe7828d0bf6bc404bd676b331fd"
+    },
+    {
+      "group": "R10_CAS_TTUR_GAN0035",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:37:44+0800",
+      "target_ratio": 0.035,
+      "lambda_adv": 0.07143082640524478,
+      "achieved_ratio": 0.034999999999999996,
+      "composite_rms_l2": 0.0018468748119076148,
+      "adversarial_rms_l2": 0.000904940089171645,
+      "editable_ratio": 0.03453566027999482,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018024167511612177,
+          "adversarial_l2": 0.0009079232695512474,
+          "editable_composite_l2": 0.0018012442160397768,
+          "editable_adversarial_l2": 0.0008948249160312116
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018535481067374349,
+          "adversarial_l2": 0.0009092538384720683,
+          "editable_composite_l2": 0.0018524150364100933,
+          "editable_adversarial_l2": 0.0008965625893324614
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.001870353240519762,
+          "adversarial_l2": 0.000905579247046262,
+          "editable_composite_l2": 0.0018691320437937975,
+          "editable_adversarial_l2": 0.0008932395139709115
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.00187697634100914,
+          "adversarial_l2": 0.0009038134594447911,
+          "editable_composite_l2": 0.0018757464131340384,
+          "editable_adversarial_l2": 0.0008919031824916601
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018169517861679196,
+          "adversarial_l2": 0.0009088151855394244,
+          "editable_composite_l2": 0.0018158643506467342,
+          "editable_adversarial_l2": 0.0008962027495726943
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018818024545907974,
+          "adversarial_l2": 0.0008917675586417317,
+          "editable_composite_l2": 0.0018806398147717118,
+          "editable_adversarial_l2": 0.0008792262524366379
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.001862595439888537,
+          "adversarial_l2": 0.0008989474736154079,
+          "editable_composite_l2": 0.0018614099826663733,
+          "editable_adversarial_l2": 0.0008861999958753586
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018083717441186309,
+          "adversarial_l2": 0.0009132424602285028,
+          "editable_composite_l2": 0.0018072495004162192,
+          "editable_adversarial_l2": 0.0009006328764371574
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "d9a437181a676434b604070c6447a48655afffc3023e4feb9f75990a19650647"
+    },
+    {
+      "group": "R10_CAS_TTUR_GAN0035",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:37:53+0800",
+      "target_ratio": 0.035,
+      "lambda_adv": 0.07669124290944475,
+      "achieved_ratio": 0.035,
+      "composite_rms_l2": 0.0018489230393276997,
+      "adversarial_rms_l2": 0.0008438030721823129,
+      "editable_ratio": 0.03486259697742123,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018679247004911304,
+          "adversarial_l2": 0.0008427209686487913,
+          "editable_composite_l2": 0.001866796868853271,
+          "editable_adversarial_l2": 0.0008389900322072208
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018647955730557442,
+          "adversarial_l2": 0.000838965643197298,
+          "editable_composite_l2": 0.0018636558670550585,
+          "editable_adversarial_l2": 0.0008352706208825111
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018494249088689685,
+          "adversarial_l2": 0.0008450034074485302,
+          "editable_composite_l2": 0.0018482654122635722,
+          "editable_adversarial_l2": 0.0008411634480580688
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018518081633374095,
+          "adversarial_l2": 0.0008444346603937447,
+          "editable_composite_l2": 0.0018506908090785146,
+          "editable_adversarial_l2": 0.0008404921391047537
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017905341228470206,
+          "adversarial_l2": 0.0008491174085065722,
+          "editable_composite_l2": 0.001789407804608345,
+          "editable_adversarial_l2": 0.0008452048641629517
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018631072016432881,
+          "adversarial_l2": 0.0008422421524301171,
+          "editable_composite_l2": 0.0018619362963363528,
+          "editable_adversarial_l2": 0.0008384340908378363
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018420217093080282,
+          "adversarial_l2": 0.0008431372698396444,
+          "editable_composite_l2": 0.001840911223553121,
+          "editable_adversarial_l2": 0.0008392828749492764
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018605738878250122,
+          "adversarial_l2": 0.0008447684231214225,
+          "editable_composite_l2": 0.0018594312714412808,
+          "editable_adversarial_l2": 0.0008409181609749794
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "fc6d046516e0362fb4f51452399599d0c9ad56b06ab3b40fcb656c466ec5f605"
+    },
+    {
+      "group": "R10_CAS_TTUR_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:37:44+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10204403608888796,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018468748119076148,
+      "adversarial_rms_l2": 0.0009049401036523337,
+      "editable_ratio": 0.04933665675337343,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018024167511612177,
+          "adversarial_l2": 0.0009079232695512474,
+          "editable_composite_l2": 0.0018012442160397768,
+          "editable_adversarial_l2": 0.0008948249160312116
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018535481067374349,
+          "adversarial_l2": 0.0009092538966797292,
+          "editable_composite_l2": 0.0018524150364100933,
+          "editable_adversarial_l2": 0.0008965625893324614
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.001870353240519762,
+          "adversarial_l2": 0.000905579247046262,
+          "editable_composite_l2": 0.0018691320437937975,
+          "editable_adversarial_l2": 0.0008932395139709115
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.00187697634100914,
+          "adversarial_l2": 0.0009038134594447911,
+          "editable_composite_l2": 0.0018757464131340384,
+          "editable_adversarial_l2": 0.0008919031824916601
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018169517861679196,
+          "adversarial_l2": 0.0009088151855394244,
+          "editable_composite_l2": 0.0018158643506467342,
+          "editable_adversarial_l2": 0.0008962027495726943
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018818024545907974,
+          "adversarial_l2": 0.0008917676168493927,
+          "editable_composite_l2": 0.0018806398147717118,
+          "editable_adversarial_l2": 0.0008792262524366379
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.001862595439888537,
+          "adversarial_l2": 0.0008989474736154079,
+          "editable_composite_l2": 0.0018614099826663733,
+          "editable_adversarial_l2": 0.0008861999958753586
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018083717441186309,
+          "adversarial_l2": 0.0009132424602285028,
+          "editable_composite_l2": 0.0018072495004162192,
+          "editable_adversarial_l2": 0.0009006328764371574
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "d9a437181a676434b604070c6447a48655afffc3023e4feb9f75990a19650647"
+    },
+    {
+      "group": "R10_CAS_TTUR_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:37:53+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10955892033080963,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018489230393276997,
+      "adversarial_rms_l2": 0.0008438030576355336,
+      "editable_ratio": 0.04980371168940611,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018679247004911304,
+          "adversarial_l2": 0.0008427209686487913,
+          "editable_composite_l2": 0.001866796868853271,
+          "editable_adversarial_l2": 0.0008389900322072208
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018647955730557442,
+          "adversarial_l2": 0.000838965643197298,
+          "editable_composite_l2": 0.0018636558670550585,
+          "editable_adversarial_l2": 0.0008352706208825111
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018494249088689685,
+          "adversarial_l2": 0.0008450034074485302,
+          "editable_composite_l2": 0.0018482654122635722,
+          "editable_adversarial_l2": 0.0008411635062657297
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018518081633374095,
+          "adversarial_l2": 0.0008444346603937447,
+          "editable_composite_l2": 0.0018506908090785146,
+          "editable_adversarial_l2": 0.0008404921391047537
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017905341228470206,
+          "adversarial_l2": 0.0008491174085065722,
+          "editable_composite_l2": 0.001789407804608345,
+          "editable_adversarial_l2": 0.0008452048641629517
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018631072016432881,
+          "adversarial_l2": 0.0008422420942224562,
+          "editable_composite_l2": 0.0018619362963363528,
+          "editable_adversarial_l2": 0.0008384340908378363
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018420217093080282,
+          "adversarial_l2": 0.0008431372698396444,
+          "editable_composite_l2": 0.001840911223553121,
+          "editable_adversarial_l2": 0.0008392829331569374
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018605738878250122,
+          "adversarial_l2": 0.0008447683649137616,
+          "editable_composite_l2": 0.0018594312714412808,
+          "editable_adversarial_l2": 0.0008409181609749794
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "origin_sha256": "fc6d046516e0362fb4f51452399599d0c9ad56b06ab3b40fcb656c466ec5f605"
+    }
+  ],
+  "actual_step_zero": {
+    "R10_S0_TTUR_GAN005_s12345": {
+      "group": "R10_S0_TTUR_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:38:09+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.1007290604089497,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018532283760198914,
+      "adversarial_rms_l2": 0.0009199075065805109,
+      "editable_ratio": 0.04968200699527921,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018049906939268112,
+          "adversarial_l2": 0.0009285378037020564,
+          "editable_composite_l2": 0.001803797553293407,
+          "editable_adversarial_l2": 0.0009225762914866209
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018545369384810328,
+          "adversarial_l2": 0.0009292873437516391,
+          "editable_composite_l2": 0.0018533196998760104,
+          "editable_adversarial_l2": 0.0009232501615770161
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.001879960298538208,
+          "adversarial_l2": 0.0009133587591350079,
+          "editable_composite_l2": 0.0018787159351632,
+          "editable_adversarial_l2": 0.0009061908349394798
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018898647977039218,
+          "adversarial_l2": 0.0009137142333202064,
+          "editable_composite_l2": 0.001888640457764268,
+          "editable_adversarial_l2": 0.0009068254730664194
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018245902610942721,
+          "adversarial_l2": 0.0009214855963364244,
+          "editable_composite_l2": 0.0018234867602586746,
+          "editable_adversarial_l2": 0.0009143765782937407
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018906231271103024,
+          "adversarial_l2": 0.0009095114655792713,
+          "editable_composite_l2": 0.0018893994856625795,
+          "editable_adversarial_l2": 0.0009034625836648047
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.001867184997536242,
+          "adversarial_l2": 0.0009154042927548289,
+          "editable_composite_l2": 0.0018659550696611404,
+          "editable_adversarial_l2": 0.0009095133282244205
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.001811778056435287,
+          "adversarial_l2": 0.0009277237695641816,
+          "editable_composite_l2": 0.0018106669886037707,
+          "editable_adversarial_l2": 0.0009213017183355987
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_S0_TTUR_GAN005_s23456": {
+      "group": "R10_S0_TTUR_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:38:09+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10859302561362093,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018553597591293971,
+      "adversarial_rms_l2": 0.0008542720624300746,
+      "editable_ratio": 0.049864253571862485,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.001876262715086341,
+          "adversarial_l2": 0.0008479157113470137,
+          "editable_composite_l2": 0.0018750755116343498,
+          "editable_adversarial_l2": 0.0008451994508504868
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018747724825516343,
+          "adversarial_l2": 0.000852986762765795,
+          "editable_composite_l2": 0.0018735785270109773,
+          "editable_adversarial_l2": 0.0008501463453285396
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018551896791905165,
+          "adversarial_l2": 0.0008530854247510433,
+          "editable_composite_l2": 0.0018540123710408807,
+          "editable_adversarial_l2": 0.0008501461707055569
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018541922327131033,
+          "adversarial_l2": 0.0008553897496312857,
+          "editable_composite_l2": 0.0018530207453295588,
+          "editable_adversarial_l2": 0.0008525104494765401
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017895835917443037,
+          "adversarial_l2": 0.0008579759742133319,
+          "editable_composite_l2": 0.0017884460976347327,
+          "editable_adversarial_l2": 0.0008554259547963738
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018684592796489596,
+          "adversarial_l2": 0.0008506058366037905,
+          "editable_composite_l2": 0.0018672762671485543,
+          "editable_adversarial_l2": 0.000847922929096967
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018561368342489004,
+          "adversarial_l2": 0.0008597951382398605,
+          "editable_composite_l2": 0.0018550163367763162,
+          "editable_adversarial_l2": 0.000856522296089679
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018668138654902577,
+          "adversarial_l2": 0.0008563594310544431,
+          "editable_composite_l2": 0.0018656352767720819,
+          "editable_adversarial_l2": 0.0008533955551683903
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_S1_TTUR_GAN005_s12345": {
+      "group": "R10_S1_TTUR_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:38:08+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10013480007077327,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.001855854976896397,
+      "adversarial_rms_l2": 0.0009266783254097057,
+      "editable_ratio": 0.04961453847170752,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.001806186162866652,
+          "adversarial_l2": 0.0009330547763966024,
+          "editable_composite_l2": 0.001804993487894535,
+          "editable_adversarial_l2": 0.0009253806783817708
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.001858013798482716,
+          "adversarial_l2": 0.000929918373003602,
+          "editable_composite_l2": 0.0018567666411399841,
+          "editable_adversarial_l2": 0.0009221844375133514
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018807857995852828,
+          "adversarial_l2": 0.0009246431873179972,
+          "editable_composite_l2": 0.0018795281648635864,
+          "editable_adversarial_l2": 0.0009169571567326784
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018892043735831976,
+          "adversarial_l2": 0.0009256443008780479,
+          "editable_composite_l2": 0.0018879314884543419,
+          "editable_adversarial_l2": 0.0009179223561659455
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018290139269083738,
+          "adversarial_l2": 0.0009312405018135905,
+          "editable_composite_l2": 0.0018279157811775804,
+          "editable_adversarial_l2": 0.0009234967292286456
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018934126710519195,
+          "adversarial_l2": 0.0009150048135779798,
+          "editable_composite_l2": 0.0018921715673059225,
+          "editable_adversarial_l2": 0.0009071316453628242
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018717143684625626,
+          "adversarial_l2": 0.0009207692346535623,
+          "editable_composite_l2": 0.0018704462563619018,
+          "editable_adversarial_l2": 0.0009130233665928245
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.001816312549635768,
+          "adversarial_l2": 0.000932995870243758,
+          "editable_composite_l2": 0.001815189840272069,
+          "editable_adversarial_l2": 0.0009252107702195644
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_S1_TTUR_GAN005_s23456": {
+      "group": "R10_S1_TTUR_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": false,
+      "discriminator_base": "fixed-mask Delaunay interpolation",
+      "at": "2026-12-04T01:38:08+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.11041570452675133,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.001860124455302875,
+      "adversarial_rms_l2": 0.0008423278478706837,
+      "editable_ratio": 0.0497522468998813,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.001878144103102386,
+          "adversarial_l2": 0.0008354111923836172,
+          "editable_composite_l2": 0.001876956783235073,
+          "editable_adversarial_l2": 0.0008305665105581284
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018793439958244562,
+          "adversarial_l2": 0.0008422709070146084,
+          "editable_composite_l2": 0.0018781472463160753,
+          "editable_adversarial_l2": 0.000837557076010853
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018600188195705414,
+          "adversarial_l2": 0.0008405098342336714,
+          "editable_composite_l2": 0.001858858042396605,
+          "editable_adversarial_l2": 0.0008357141632586718
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018610385013744235,
+          "adversarial_l2": 0.000843654852360487,
+          "editable_composite_l2": 0.0018598756287246943,
+          "editable_adversarial_l2": 0.000838971755001694
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017967737512663007,
+          "adversarial_l2": 0.0008462549303658307,
+          "editable_composite_l2": 0.0017956560477614403,
+          "editable_adversarial_l2": 0.0008416214841417968
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.001871252665296197,
+          "adversarial_l2": 0.000837413826957345,
+          "editable_composite_l2": 0.0018700396176427603,
+          "editable_adversarial_l2": 0.0008327261311933398
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018619466572999954,
+          "adversarial_l2": 0.0008491390035487711,
+          "editable_composite_l2": 0.0018608466489240527,
+          "editable_adversarial_l2": 0.0008445108542218804
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018711447482928634,
+          "adversarial_l2": 0.0008438843651674688,
+          "editable_composite_l2": 0.0018699527718126774,
+          "editable_adversarial_l2": 0.0008392727468162775
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_CAS_TTUR_GAN0035_s12345": {
+      "group": "R10_CAS_TTUR_GAN0035",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:48:11+0800",
+      "target_ratio": 0.035,
+      "lambda_adv": 0.07143082640524478,
+      "achieved_ratio": 0.034999999999999996,
+      "composite_rms_l2": 0.0018468748119076148,
+      "adversarial_rms_l2": 0.000904940089171645,
+      "editable_ratio": 0.03453566000035536,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018024167511612177,
+          "adversarial_l2": 0.0009079232695512474,
+          "editable_composite_l2": 0.0018012442160397768,
+          "editable_adversarial_l2": 0.0008948249160312116
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018535481067374349,
+          "adversarial_l2": 0.0009092538384720683,
+          "editable_composite_l2": 0.0018524150364100933,
+          "editable_adversarial_l2": 0.0008965625893324614
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.001870353240519762,
+          "adversarial_l2": 0.000905579247046262,
+          "editable_composite_l2": 0.0018691320437937975,
+          "editable_adversarial_l2": 0.0008932395139709115
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.00187697634100914,
+          "adversarial_l2": 0.0009038134594447911,
+          "editable_composite_l2": 0.0018757464131340384,
+          "editable_adversarial_l2": 0.0008919031824916601
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018169517861679196,
+          "adversarial_l2": 0.0009088151855394244,
+          "editable_composite_l2": 0.0018158643506467342,
+          "editable_adversarial_l2": 0.0008962027495726943
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018818024545907974,
+          "adversarial_l2": 0.0008917675586417317,
+          "editable_composite_l2": 0.0018806398147717118,
+          "editable_adversarial_l2": 0.0008792262524366379
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.001862595439888537,
+          "adversarial_l2": 0.0008989474736154079,
+          "editable_composite_l2": 0.0018614099826663733,
+          "editable_adversarial_l2": 0.0008861999376676977
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018083717441186309,
+          "adversarial_l2": 0.0009132424602285028,
+          "editable_composite_l2": 0.0018072495004162192,
+          "editable_adversarial_l2": 0.0009006328764371574
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_CAS_TTUR_GAN0035_s23456": {
+      "group": "R10_CAS_TTUR_GAN0035",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:48:11+0800",
+      "target_ratio": 0.035,
+      "lambda_adv": 0.07669124357149566,
+      "achieved_ratio": 0.035,
+      "composite_rms_l2": 0.0018489230393276997,
+      "adversarial_rms_l2": 0.0008438030648980315,
+      "editable_ratio": 0.0348625975801147,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018679247004911304,
+          "adversarial_l2": 0.0008427209686487913,
+          "editable_composite_l2": 0.001866796868853271,
+          "editable_adversarial_l2": 0.0008389900322072208
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018647955730557442,
+          "adversarial_l2": 0.000838965643197298,
+          "editable_composite_l2": 0.0018636558670550585,
+          "editable_adversarial_l2": 0.0008352706208825111
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018494249088689685,
+          "adversarial_l2": 0.0008450034074485302,
+          "editable_composite_l2": 0.0018482654122635722,
+          "editable_adversarial_l2": 0.0008411634480580688
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018518081633374095,
+          "adversarial_l2": 0.0008444346603937447,
+          "editable_composite_l2": 0.0018506908090785146,
+          "editable_adversarial_l2": 0.0008404921391047537
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017905341228470206,
+          "adversarial_l2": 0.0008491174085065722,
+          "editable_composite_l2": 0.001789407804608345,
+          "editable_adversarial_l2": 0.0008452048641629517
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018631072016432881,
+          "adversarial_l2": 0.0008422421524301171,
+          "editable_composite_l2": 0.0018619362963363528,
+          "editable_adversarial_l2": 0.0008384340908378363
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018420217093080282,
+          "adversarial_l2": 0.0008431372698396444,
+          "editable_composite_l2": 0.001840911223553121,
+          "editable_adversarial_l2": 0.0008392829331569374
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018605738878250122,
+          "adversarial_l2": 0.0008447683649137616,
+          "editable_composite_l2": 0.0018594312714412808,
+          "editable_adversarial_l2": 0.0008409181609749794
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_CAS_TTUR_GAN005_s12345": {
+      "group": "R10_CAS_TTUR_GAN005",
+      "seed": 12345,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:48:10+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10204403606941781,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018468748119076148,
+      "adversarial_rms_l2": 0.0009049401038249976,
+      "editable_ratio": 0.04933665634447499,
+      "calibration_seed": 112345,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 29,
+        "lab": 35
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018024167511612177,
+          "adversarial_l2": 0.0009079232695512474,
+          "editable_composite_l2": 0.0018012442160397768,
+          "editable_adversarial_l2": 0.0008948249160312116
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018535481067374349,
+          "adversarial_l2": 0.0009092538966797292,
+          "editable_composite_l2": 0.0018524150364100933,
+          "editable_adversarial_l2": 0.0008965625893324614
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.001870353240519762,
+          "adversarial_l2": 0.000905579247046262,
+          "editable_composite_l2": 0.0018691320437937975,
+          "editable_adversarial_l2": 0.0008932395139709115
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.00187697634100914,
+          "adversarial_l2": 0.0009038134594447911,
+          "editable_composite_l2": 0.0018757464131340384,
+          "editable_adversarial_l2": 0.0008919031824916601
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0018169517861679196,
+          "adversarial_l2": 0.0009088151855394244,
+          "editable_composite_l2": 0.0018158643506467342,
+          "editable_adversarial_l2": 0.0008962027495726943
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018818024545907974,
+          "adversarial_l2": 0.0008917675586417317,
+          "editable_composite_l2": 0.0018806398147717118,
+          "editable_adversarial_l2": 0.0008792262524366379
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.001862595439888537,
+          "adversarial_l2": 0.0008989474736154079,
+          "editable_composite_l2": 0.0018614099826663733,
+          "editable_adversarial_l2": 0.0008861999376676977
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018083717441186309,
+          "adversarial_l2": 0.0009132425184361637,
+          "editable_composite_l2": 0.0018072495004162192,
+          "editable_adversarial_l2": 0.0009006328764371574
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    "R10_CAS_TTUR_GAN005_s23456": {
+      "group": "R10_CAS_TTUR_GAN005",
+      "seed": 23456,
+      "point_count": 1024,
+      "obs_max_err": 0.0,
+      "causality_counterfactual": true,
+      "discriminator_base": "CleanNorm first interpolation channel",
+      "at": "2026-12-04T01:48:12+0800",
+      "target_ratio": 0.05,
+      "lambda_adv": 0.10955892033080963,
+      "achieved_ratio": 0.05,
+      "composite_rms_l2": 0.0018489230393276997,
+      "adversarial_rms_l2": 0.0008438030576355336,
+      "editable_ratio": 0.049803711258354894,
+      "calibration_seed": 123456,
+      "optimizer_updates_before_calibration": 0,
+      "domain_samples": {
+        "duke": 22,
+        "lab": 42
+      },
+      "data_splits": [
+        "duke/train",
+        "lab/train"
+      ],
+      "metric": "RMS of per-minibatch L2 gradient norms over the generated image",
+      "samples": [
+        {
+          "batch": 1,
+          "composite_l2": 0.0018679247004911304,
+          "adversarial_l2": 0.0008427209686487913,
+          "editable_composite_l2": 0.001866796868853271,
+          "editable_adversarial_l2": 0.0008389900322072208
+        },
+        {
+          "batch": 2,
+          "composite_l2": 0.0018647955730557442,
+          "adversarial_l2": 0.000838965643197298,
+          "editable_composite_l2": 0.0018636558670550585,
+          "editable_adversarial_l2": 0.0008352706208825111
+        },
+        {
+          "batch": 3,
+          "composite_l2": 0.0018494249088689685,
+          "adversarial_l2": 0.0008450034074485302,
+          "editable_composite_l2": 0.0018482654122635722,
+          "editable_adversarial_l2": 0.0008411635062657297
+        },
+        {
+          "batch": 4,
+          "composite_l2": 0.0018518081633374095,
+          "adversarial_l2": 0.0008444346603937447,
+          "editable_composite_l2": 0.0018506908090785146,
+          "editable_adversarial_l2": 0.0008404921391047537
+        },
+        {
+          "batch": 5,
+          "composite_l2": 0.0017905341228470206,
+          "adversarial_l2": 0.0008491174085065722,
+          "editable_composite_l2": 0.001789407804608345,
+          "editable_adversarial_l2": 0.0008452048641629517
+        },
+        {
+          "batch": 6,
+          "composite_l2": 0.0018631072016432881,
+          "adversarial_l2": 0.0008422420942224562,
+          "editable_composite_l2": 0.0018619362963363528,
+          "editable_adversarial_l2": 0.0008384340908378363
+        },
+        {
+          "batch": 7,
+          "composite_l2": 0.0018420217093080282,
+          "adversarial_l2": 0.0008431372698396444,
+          "editable_composite_l2": 0.001840911223553121,
+          "editable_adversarial_l2": 0.0008392828749492764
+        },
+        {
+          "batch": 8,
+          "composite_l2": 0.0018605738878250122,
+          "adversarial_l2": 0.0008447683649137616,
+          "editable_composite_l2": 0.0018594312714412808,
+          "editable_adversarial_l2": 0.0008409181609749794
+        }
+      ],
+      "receptive_field_px": 30,
+      "loss": "Hinge",
+      "test_pixels_read": false,
+      "blind_test_run": false
+    }
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

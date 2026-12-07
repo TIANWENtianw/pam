@@ -1,0 +1,118 @@
+{
+  "status": "complete",
+  "phase": "delivery",
+  "started": "2026-12-04T01:37:18+0800",
+  "updated": "2026-12-04T02:06:58+0800",
+  "pid": 170599,
+  "gpu_hours": 1.312481009121984,
+  "completed": [
+    {
+      "job": "preflight_R10_S0_TTUR_GAN005",
+      "gpu": "0",
+      "seconds": 25.364699102006853,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:37:55+0800"
+    },
+    {
+      "job": "preflight_R10_S1_TTUR_GAN005",
+      "gpu": "1",
+      "seconds": 25.364032394252717,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:37:55+0800"
+    },
+    {
+      "job": "preflight_R10_CAS_TTUR_GAN0035",
+      "gpu": "2",
+      "seconds": 25.363117212429643,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:37:55+0800"
+    },
+    {
+      "job": "preflight_R10_CAS_TTUR_GAN005",
+      "gpu": "3",
+      "seconds": 25.362354684621096,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:37:55+0800"
+    },
+    {
+      "job": "R10_S0_TTUR_GAN005_s12345",
+      "gpu": "0",
+      "seconds": 543.6837888881564,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:46:59+0800"
+    },
+    {
+      "job": "R10_S1_TTUR_GAN005_s12345",
+      "gpu": "2",
+      "seconds": 552.6849288744852,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:47:08+0800"
+    },
+    {
+      "job": "R10_S1_TTUR_GAN005_s23456",
+      "gpu": "3",
+      "seconds": 552.6838641222566,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:47:08+0800"
+    },
+    {
+      "job": "R10_S0_TTUR_GAN005_s23456",
+      "gpu": "1",
+      "seconds": 601.1668056761846,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:47:56+0800"
+    },
+    {
+      "job": "R10_CAS_TTUR_GAN0035_s12345",
+      "gpu": "0",
+      "seconds": 564.9801000477746,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:57:21+0800"
+    },
+    {
+      "job": "R10_CAS_TTUR_GAN005_s12345",
+      "gpu": "2",
+      "seconds": 564.9782994706184,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:57:21+0800"
+    },
+    {
+      "job": "R10_CAS_TTUR_GAN005_s23456",
+      "gpu": "3",
+      "seconds": 574.9485494857654,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:57:31+0800"
+    },
+    {
+      "job": "R10_CAS_TTUR_GAN0035_s23456",
+      "gpu": "1",
+      "seconds": 597.7590694762766,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T01:57:54+0800"
+    },
+    {
+      "job": "external_r10",
+      "gpu": "0",
+      "seconds": 70.59202340431511,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T02:05:44+0800"
+    }
+  ],
+  "queued": [],
+  "running": {},
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "at": "2026-12-03T19:15:59+0800",
+  "seconds_two_patches": 4.397190574556589,
+  "nfe": 100,
+  "d4_sha256": "5cd46b345fc400652a759e5cf109418fa89dd36307501a280836e6f518a2231c",
+  "lq_at_regular_observations_exact": true,
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

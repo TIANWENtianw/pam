@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-04T01:35:24+0800",
+  "source": "archive data and aliases for layout and report fixture only",
+  "num_cases": 6,
+  "table_and_case_output_verified": true,
+  "figures": {
+    "fig1_r10_vertical_fix_gray": {
+      "pixels": [
+        4740,
+        8250
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r10_vertical_fix_gray.png": "29e44697c055319f62f30ed5f473e86923ebf76b9512907b0efb31513cbc7fee",
+        "fig1_r10_vertical_fix_gray.pdf": "884b6e493e553b9fecc48ae1512fce79d38116f81bac23f8c81c438e2c0c2625"
+      }
+    },
+    "fig1_r10_vertical_fix_hot": {
+      "pixels": [
+        4740,
+        8250
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r10_vertical_fix_hot.png": "93f547267c56ac62f12df40c625a234364da20be7fb2e6b26d6a5482674d8cbc",
+        "fig1_r10_vertical_fix_hot.pdf": "8dee3ecb39d097180c6bd8f80ad270bec26a9ddf86e1a48374f047cb186d1da7"
+      }
+    },
+    "fig2_r10_pareto_summary": {
+      "pixels": [
+        3780,
+        2310
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig2_r10_pareto_summary.png": "d84bd7924198c906d916511a941694dce662c657c5335d2fea2cd302ddc2f294",
+        "fig2_r10_pareto_summary.pdf": "86000c1e7fe233d200066763f5bd347507d9e6105338a5c26f580292d035f730"
+      }
+    }
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

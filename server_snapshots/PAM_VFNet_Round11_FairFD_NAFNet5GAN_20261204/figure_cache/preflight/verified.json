@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-04T12:57:28+0800",
+  "reference_images_only_fixture": true,
+  "archive_metrics_tables_tested": true,
+  "cases": 6,
+  "figures": {
+    "fig1_r11_fair_vs_nafnet5gan_gray": {
+      "pixels": [
+        4260,
+        8100
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r11_fair_vs_nafnet5gan_gray.png": "1c4a63c923bc4d030c61ef3e5b7c4827e5d47c11e2dd5ef7834a4569e7b5e4c3",
+        "fig1_r11_fair_vs_nafnet5gan_gray.pdf": "cd33219d2a59f707467b894e6b338a1bf9168baed1955176cbb1d9e0a82b6e17"
+      }
+    },
+    "fig1_r11_fair_vs_nafnet5gan_hot": {
+      "pixels": [
+        4260,
+        8100
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r11_fair_vs_nafnet5gan_hot.png": "18cab7ea7630b2ee8973f75477ce504b3c074d5892a552d58f7124289da6495f",
+        "fig1_r11_fair_vs_nafnet5gan_hot.pdf": "bfeb13f4e595bc61bab53548e34662e38c0f2d0bbb0b79a4748ecc44832e1506"
+      }
+    },
+    "fig2_r11_module_ablation_bar": {
+      "pixels": [
+        4740,
+        2160
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig2_r11_module_ablation_bar.png": "7266126557f7d7f0756b4ac28d2c89719e6318b43e489b6fed994691074c585f",
+        "fig2_r11_module_ablation_bar.pdf": "05fb961430ac5ae002acf3edf21b85858a975808438e253bcdfc01d71d4ab30f"
+      }
+    }
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

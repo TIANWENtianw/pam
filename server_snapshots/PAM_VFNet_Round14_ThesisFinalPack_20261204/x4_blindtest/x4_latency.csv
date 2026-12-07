@@ -1,0 +1,10 @@
+﻿group,seed,n,warmup,parameters,median_ms,p95_ms,sample,source_split,scope
+Bilinear_x4,0,45,12,0,3.211362287402153,3.241267614066601,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+FD_Orig2020_x4,12345,45,12,7373569,21.20416797697544,21.28039225935936,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+G0,12345,45,12,17110753,47.76998423039913,63.51436246186495,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+G0,23456,45,12,17110753,63.59213963150978,64.93686158210039,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+R2_Comp,12345,45,12,17110753,63.64857405424118,63.896711356937885,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+R2_Comp,23456,45,12,17110753,63.7341495603323,64.02587108314037,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+R2_GAN_005,12345,45,12,17110753,63.7288112193346,63.903107307851315,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+R2_GAN_005,23456,45,12,17110753,47.36498463898897,63.65828365087509,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded
+IR_SDE_100k_x4_dc,777,45,12,76604929,4820.146187208593,6172.287354804575,valid_m111_y0000_x0000_d40.png,lab valid,host fixed-grid input construction through synchronized host prediction; hardware and disk excluded

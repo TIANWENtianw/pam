@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "at": "2026-12-04T14:35:50+0800",
+  "dev_metric_rows": 27,
+  "metadata": {
+    "lab": {
+      "n": 24,
+      "n_sources": 3,
+      "patches_per_source": [
+        8,
+        8,
+        8
+      ]
+    },
+    "duke": {
+      "n": 500,
+      "n_sources": 35,
+      "patches_per_source": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    }
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

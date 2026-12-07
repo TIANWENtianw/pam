@@ -1,0 +1,212 @@
+{
+  "status": "complete",
+  "at": "2026-12-04T13:46:29+0800",
+  "winner": "V11_PAM_VFNet_BgQuiet_GAN005",
+  "figure_qa": {
+    "fig1_r11_fair_vs_nafnet5gan_gray": {
+      "pixels": [
+        4260,
+        8100
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r11_fair_vs_nafnet5gan_gray.png": "7ffc3760dd54133158053700a24751a4d69abdfbcf53257a1b0c93df82e8b42d",
+        "fig1_r11_fair_vs_nafnet5gan_gray.pdf": "8dcc33da00dde892908e870bdadd81174d187337ddb728634b7a1d871aa2f058"
+      }
+    },
+    "fig1_r11_fair_vs_nafnet5gan_hot": {
+      "pixels": [
+        4260,
+        8100
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r11_fair_vs_nafnet5gan_hot.png": "19f4d24ee909a7fe4ae1810965b0dfa71a22dcdf5fff018790a5c8880403aad5",
+        "fig1_r11_fair_vs_nafnet5gan_hot.pdf": "06aeb1f2ea827a0b1d3b4ddf7d0e92c3e9bfa2b11fc0e4621b754e7fd313cb7c"
+      }
+    },
+    "fig2_r11_module_ablation_bar": {
+      "pixels": [
+        4740,
+        2160
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig2_r11_module_ablation_bar.png": "fa2024deec857cd15cc75c484f1082e41cb4f2e6243b17b1fc2426b7ccceb1fe",
+        "fig2_r11_module_ablation_bar.pdf": "cbcb17d865c509074d59ceb3abdd688504aea48eb0029812f56c3f03bdcf6997"
+      }
+    }
+  },
+  "gpu_hours": 2.335149318650624,
+  "test_pixels_read": false,
+  "blind_test_run": false,
+  "files": {
+    "PLAIN_SUMMARY.md": {
+      "sha256": "8497b6bc15bf43d9065a32a1b8501c78eaa5a793eb1956c62af7d174df0de3ab",
+      "bytes": 5672
+    },
+    "TABLE1_r11_fair_nafnet_x8.csv": {
+      "sha256": "88502a794e412fa1b604601d7dc884bd7f3cdc62e2f278079b983c313bdbf170",
+      "bytes": 33758
+    },
+    "TABLE1_r11_fair_nafnet_x8.md": {
+      "sha256": "635bf60e19fd1895642ef6c6092b55c842699a3bee2c955c250b24f0d338eff4",
+      "bytes": 7464
+    },
+    "TABLE1_r11_fair_nafnet_x8_per_field.csv": {
+      "sha256": "697406753cc587d3cd26c531c68d41aab776f31e5d0a1523ad205dcbcfef6c31",
+      "bytes": 445171
+    },
+    "TABLE1_r11_fair_nafnet_x8_per_seed.csv": {
+      "sha256": "ee5bc74f9a76030d19f7cb74f979ff3f80cdf6fbc0093647fc41eb98c9c8c512",
+      "bytes": 36555
+    },
+    "candidate_before_external.json": {
+      "sha256": "a402792eaf2098e4162d658aab8650d65bbcc2fcb573d77b5d2a00f16f6a7e65",
+      "bytes": 1333
+    },
+    "digital_latency.csv": {
+      "sha256": "b77e54afc880d47dd0c90eac7a0e6c37227062f5e2116395a530ba0ea44b9063",
+      "bytes": 5867
+    },
+    "execution_log.md": {
+      "sha256": "a7467711770bf9e7d954c9f3db31308af9a9c581f568ee235e37b6666e8cb48a",
+      "bytes": 913
+    },
+    "external_metrics.csv": {
+      "sha256": "802d8e0b2aa24eda59648d4070e7f94e7323827833d40810486b9587e64499ad",
+      "bytes": 3794
+    },
+    "external_predictions.npz": {
+      "sha256": "01eae330a3a97f51e8255daf122de9f395b086c10ae46cc42744a395402a840c",
+      "bytes": 1658890
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_gray.alignment.json": {
+      "sha256": "f6148e838b710f21cc1f7860e7058ebddb10b3f4b511c910b43daa29b7396ea1",
+      "bytes": 46625
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_gray.audit_figure_collisions.py.log": {
+      "sha256": "852fd2b14c3d2994db2d16b32690eb2a7d2930c940e074d4c8d2b75e05f6e2fc",
+      "bytes": 407
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_gray.audit_pdf_text.py.log": {
+      "sha256": "9db670e7fd9f07d747a0b91f29005ea7ed3ac0ada66cfbda063ee0ebf1a2351a",
+      "bytes": 317
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_gray.collision.json": {
+      "sha256": "a76a3559e7a083dfe03de0048447351f3aac5a8708cd6844fb657d82a0fac06c",
+      "bytes": 599
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_gray.pdf": {
+      "sha256": "8dcc33da00dde892908e870bdadd81174d187337ddb728634b7a1d871aa2f058",
+      "bytes": 3884727
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_gray.png": {
+      "sha256": "7ffc3760dd54133158053700a24751a4d69abdfbcf53257a1b0c93df82e8b42d",
+      "bytes": 5320589
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_hot.alignment.json": {
+      "sha256": "f6148e838b710f21cc1f7860e7058ebddb10b3f4b511c910b43daa29b7396ea1",
+      "bytes": 46625
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_hot.audit_figure_collisions.py.log": {
+      "sha256": "8b67e67ab9b0c55e1ac3fac137bec474c4039ea90ac66cbf0f77a34b07e002f9",
+      "bytes": 406
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_hot.audit_pdf_text.py.log": {
+      "sha256": "43474502d8f2423d94ee0323d1a8d9d7ba47ba01924ac1f9b5250175d65f976c",
+      "bytes": 316
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_hot.collision.json": {
+      "sha256": "35db8b5efe719918adf85f7841601cd0ea2102db0720d5c2c491bbe658854b97",
+      "bytes": 598
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_hot.pdf": {
+      "sha256": "06aeb1f2ea827a0b1d3b4ddf7d0e92c3e9bfa2b11fc0e4621b754e7fd313cb7c",
+      "bytes": 4019365
+    },
+    "figures/fig1_r11_fair_vs_nafnet5gan_hot.png": {
+      "sha256": "19f4d24ee909a7fe4ae1810965b0dfa71a22dcdf5fff018790a5c8880403aad5",
+      "bytes": 5593287
+    },
+    "figures/fig2_r11_module_ablation_bar.alignment.json": {
+      "sha256": "053f033e63231b34a5e2edf082295ed331d68820b127dc657577d806ad80ea7c",
+      "bytes": 4479
+    },
+    "figures/fig2_r11_module_ablation_bar.audit_figure_collisions.py.log": {
+      "sha256": "ce1b87965454df791d5b49c8ae70a8fd42e23a883809ab0c57ec5b10dd586d55",
+      "bytes": 406
+    },
+    "figures/fig2_r11_module_ablation_bar.audit_pdf_text.py.log": {
+      "sha256": "2e48d5334f3349195388c4eb8c6b3fdbda105d21ed0084404f05fbdbc085a704",
+      "bytes": 314
+    },
+    "figures/fig2_r11_module_ablation_bar.collision.json": {
+      "sha256": "9308b68877c292fbc72dd7a987b37d5092de992c50ae58ef57ee0a2bfed9352b",
+      "bytes": 597
+    },
+    "figures/fig2_r11_module_ablation_bar.pdf": {
+      "sha256": "cbcb17d865c509074d59ceb3abdd688504aea48eb0029812f56c3f03bdcf6997",
+      "bytes": 46434
+    },
+    "figures/fig2_r11_module_ablation_bar.png": {
+      "sha256": "fa2024deec857cd15cc75c484f1082e41cb4f2e6243b17b1fc2426b7ccceb1fe",
+      "bytes": 309418
+    },
+    "figures/gallery_source.json": {
+      "sha256": "8f631e33d1032f13bf0ae7d08d0fb00d355989a75e39901fb177f9463695a7b9",
+      "bytes": 1560
+    },
+    "frozen_recommendation.json": {
+      "sha256": "3115da2518a071a1795c54e22ddccef106df1bab627ef3682dfbd6e606b19601",
+      "bytes": 3708
+    },
+    "grad_check.json": {
+      "sha256": "253bf156415bf43dd04aeae1a0b6feb3ab0c4bd626a17c12fdb3f3740b55a7d6",
+      "bytes": 40193
+    },
+    "needle_audit_summary.csv": {
+      "sha256": "ae03a7fec8672c9f61c1a60b64525b37ddf4027f66752c5a5e79adf60a5fd9ed",
+      "bytes": 4873
+    },
+    "paired_changes.csv": {
+      "sha256": "3a4e3f9777d0c656c71c112b0de25049d2e63e241001fac284cee948fa07bbb0",
+      "bytes": 99584
+    },
+    "protocol/PAM_VFNet_Codex执行任务书_V11_原版FDUNet公平对照与NAFNet模块创新_20261204.md": {
+      "sha256": "2e1a7025e57b0c505b7a5f7ac44a9ff926209d3b7bf64534005fbf1b0379df1c",
+      "bytes": 11361
+    },
+    "protocol_frozen.json": {
+      "sha256": "7a23b4a74627724b5f5ca5e1ccbc93c18b3430d63ec45d8b5bca5e2acc2493c1",
+      "bytes": 896195
+    },
+    "selection.json": {
+      "sha256": "3115da2518a071a1795c54e22ddccef106df1bab627ef3682dfbd6e606b19601",
+      "bytes": 3708
+    },
+    "training_audit.csv": {
+      "sha256": "d0c6963d5b3e42220e625749f27a5fe14189131b5ff2f564d8adbf297669c84d",
+      "bytes": 1164
+    },
+    "zero_init_check.json": {
+      "sha256": "082e10f04f6132a575dbcd3ef4e17e80158a97ec83dc10b29fde5df2588a89c1",
+      "bytes": 21830
+    }
+  }
+}

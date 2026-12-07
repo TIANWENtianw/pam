@@ -1,0 +1,3 @@
+﻿group,family,seed,gpu,median_ms,p95_ms,warmup,runs,sample,split,scope
+A+B+C,S2,12345,0,71.55543300905265,74.06450439884793,12,45,valid_m111_y0000_x0000_d40.png,valid,"input construction, FineScout if CAS, CleanNormConv, H2D/D2H, MDSA, hard DC, sync"
+A+B+C,S2,23456,0,41.77959400112741,53.554867597995326,12,45,valid_m111_y0000_x0000_d40.png,valid,"input construction, FineScout if CAS, CleanNormConv, H2D/D2H, MDSA, hard DC, sync"

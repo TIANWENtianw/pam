@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-03T19:32:37+0800",
+  "status": "complete",
+  "n": 225,
+  "sample_offset": 0,
+  "files": {
+    "777": "99a6e65e4f885d478881ab854d22fd89bae0bcce4ef7ab70d04800b03d79bd7f",
+    "888": "d7dfac3d0c9940159f75b8d02c0a2be953bf9de2de338036d4eeb0cb48b9228a"
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

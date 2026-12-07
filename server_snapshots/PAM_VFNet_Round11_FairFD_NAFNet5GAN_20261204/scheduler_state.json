@@ -1,0 +1,118 @@
+{
+  "status": "complete",
+  "phase": "delivery",
+  "started": "2026-12-04T12:57:43+0800",
+  "updated": "2026-12-04T13:46:30+0800",
+  "pid": 178144,
+  "gpu_hours": 2.335149318650624,
+  "completed": [
+    {
+      "job": "preflight_V11_FDUNet_Orig2020_x8",
+      "gpu": "0",
+      "seconds": 24.0121549423784,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T12:58:15+0800"
+    },
+    {
+      "job": "preflight_V11_NAFNet_MDSA_GAN005",
+      "gpu": "1",
+      "seconds": 27.013180767185986,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T12:58:18+0800"
+    },
+    {
+      "job": "preflight_V11_PAM_VFNet_Full_GAN005",
+      "gpu": "2",
+      "seconds": 30.013844680041075,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T12:58:21+0800"
+    },
+    {
+      "job": "preflight_V11_PAM_VFNet_BgQuiet_GAN005",
+      "gpu": "3",
+      "seconds": 30.01336901448667,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T12:58:21+0800"
+    },
+    {
+      "job": "V11_NAFNet_MDSA_GAN005_s23456",
+      "gpu": "3",
+      "seconds": 764.4191787401214,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:11:06+0800"
+    },
+    {
+      "job": "V11_NAFNet_MDSA_GAN005_s12345",
+      "gpu": "2",
+      "seconds": 795.6445933571085,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:11:37+0800"
+    },
+    {
+      "job": "V11_PAM_VFNet_Full_GAN005_s12345",
+      "gpu": "3",
+      "seconds": 792.1251680143178,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:24:18+0800"
+    },
+    {
+      "job": "V11_PAM_VFNet_Full_GAN005_s23456",
+      "gpu": "2",
+      "seconds": 821.9001782136038,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:25:19+0800"
+    },
+    {
+      "job": "V11_FDUNet_Orig2020_x8_s12345",
+      "gpu": "0",
+      "seconds": 1744.7797125410289,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:27:26+0800"
+    },
+    {
+      "job": "V11_FDUNet_Orig2020_x8_s23456",
+      "gpu": "1",
+      "seconds": 1744.7787056025118,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:27:26+0800"
+    },
+    {
+      "job": "V11_PAM_VFNet_BgQuiet_GAN005_s12345",
+      "gpu": "3",
+      "seconds": 793.9126157341525,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:37:32+0800"
+    },
+    {
+      "job": "V11_PAM_VFNet_BgQuiet_GAN005_s23456",
+      "gpu": "2",
+      "seconds": 803.4755480168387,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:38:43+0800"
+    },
+    {
+      "job": "external_r11",
+      "gpu": "0",
+      "seconds": 34.44929751846939,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T13:45:49+0800"
+    }
+  ],
+  "queued": [],
+  "running": {},
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

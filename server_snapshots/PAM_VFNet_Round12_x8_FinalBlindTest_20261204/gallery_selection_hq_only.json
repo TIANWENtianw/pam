@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-04T14:42:03+0800",
+  "case_selection": [
+    {
+      "domain": "lab",
+      "id": "test_m11_y0000_x0178_d40.png",
+      "field": "field_01",
+      "index": 0,
+      "hq_rank_value": 0.6182621397077867,
+      "roi": [
+        151,
+        142,
+        96
+      ]
+    },
+    {
+      "domain": "lab",
+      "id": "test_m31_y0186_x0356_d40.png",
+      "field": "field_03",
+      "index": 10,
+      "hq_rank_value": 0.7415351364761591,
+      "roi": [
+        114,
+        150,
+        96
+      ]
+    },
+    {
+      "domain": "lab",
+      "id": "test_m42_y0124_x0356_d40.png",
+      "field": "field_04",
+      "index": 18,
+      "hq_rank_value": 0.8160701673477888,
+      "roi": [
+        69,
+        95,
+        96
+      ]
+    },
+    {
+      "domain": "duke",
+      "id": "test_s63d8cba2a7dd_0001.png",
+      "field": "s63d8cba2a7dd",
+      "index": 228,
+      "hq_rank_value": 1.0043848529458046,
+      "roi": [
+        71,
+        47,
+        96
+      ]
+    },
+    {
+      "domain": "duke",
+      "id": "test_se5af77e46c7e_0004.png",
+      "field": "se5af77e46c7e",
+      "index": 461,
+      "hq_rank_value": 0.9623985253274441,
+      "roi": [
+        8,
+        8,
+        96
+      ]
+    },
+    {
+      "domain": "duke",
+      "id": "test_s23ed7193b4f1_0006.png",
+      "field": "s23ed7193b4f1",
+      "index": 91,
+      "hq_rank_value": 0.8890820974484086,
+      "roi": [
+        151,
+        12,
+        96
+      ]
+    }
+  ],
+  "rule": "HQ-only; image rank=2–98 percentile intensity range + 4*mean positive DoG − 2*lower-half mean − fraction of saturation. Highest rank per Lab field and among Duke source winners. 96x96 crops maximize HQ DoG with 8px border.",
+  "model_outputs_seen": false,
+  "manifest_sha256": "615fb41f4644f503e52a243b6cbdf1b871b1815545ec9f2b7afd04563cd80669",
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-04T14:41:23+0800",
+  "manifest_sha256": "615fb41f4644f503e52a243b6cbdf1b871b1815545ec9f2b7afd04563cd80669",
+  "status": "FIRST_AND_ONLY_INGEST_STARTED",
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

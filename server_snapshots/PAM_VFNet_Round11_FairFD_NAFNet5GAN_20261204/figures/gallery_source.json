@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "domain": "lab",
+      "id": "valid_m92_y0372_x0542_d40.png",
+      "roi": [
+        9,
+        101,
+        96
+      ],
+      "hq_vmax": 0.5921568870544434,
+      "error_vmax": 0.29551883101463317
+    },
+    {
+      "domain": "duke",
+      "id": "valid_s82ca6dffb5c7_0005.png",
+      "roi": [
+        50,
+        10,
+        96
+      ],
+      "hq_vmax": 0.6117647290229797,
+      "error_vmax": 0.3983651971817021
+    },
+    {
+      "domain": "duke",
+      "id": "valid_s3b971dd88dfc_0000.png",
+      "roi": [
+        61,
+        92,
+        96
+      ],
+      "hq_vmax": 0.48235294222831726,
+      "error_vmax": 0.3293389087915421
+    },
+    {
+      "domain": "duke",
+      "id": "valid_s77de150ee39a_0009.png",
+      "roi": [
+        95,
+        8,
+        96
+      ],
+      "hq_vmax": 0.686274528503418,
+      "error_vmax": 0.438864141702652
+    },
+    {
+      "domain": "lab",
+      "id": "valid_m143_y0558_x0482_d40.png",
+      "roi": [
+        10,
+        151,
+        96
+      ],
+      "hq_vmax": 0.8588235378265381,
+      "error_vmax": 0.28549253940582275
+    },
+    {
+      "domain": "lab",
+      "id": "valid_m111_y0310_x0370_d40.png",
+      "roi": [
+        8,
+        40,
+        96
+      ],
+      "hq_vmax": 0.6896470773220085,
+      "error_vmax": 0.323456813097002
+    }
+  ],
+  "columns": [
+    "V11_FDUNet_Orig2020_x8",
+    "IR_SDE_722k_x8_DC",
+    "SB_BestGeom_GAN005",
+    "V11_NAFNet_MDSA_GAN005",
+    "V11_PAM_VFNet_Full_GAN005",
+    "V11_PAM_VFNet_BgQuiet_GAN005",
+    "HQ"
+  ],
+  "seed": 12345,
+  "ir_draw": 777
+}

@@ -1,0 +1,9 @@
+{
+  "status": "first_read_started",
+  "at": "2026-12-05T19:35:36+0800",
+  "v15_manifest_sha256": "ff05645fc0dc4af2f7e80134733a1fca8a64db797816760e6aba692877561181",
+  "source": "R12 verified single-decode HQ cache",
+  "training_updates": 0,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

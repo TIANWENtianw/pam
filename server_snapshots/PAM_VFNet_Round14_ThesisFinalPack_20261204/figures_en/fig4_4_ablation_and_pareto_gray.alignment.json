@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "python-matplotlib",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 4,
+    "exemptions": 0
+  },
+  "tolerances": {
+    "alignment_pt": 0.1199,
+    "gutter_pt": 0.1199
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "python-matplotlib",
+    "figure": {
+      "width_pt": 979.1999999999999,
+      "height_pt": 590.4
+    },
+    "panels": [
+      {
+        "id": "axis000",
+        "bbox_pt": [
+          83.232,
+          324.21828669527895,
+          469.7127079646018,
+          498.2976
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 0,
+        "col_stop": 1
+      },
+      {
+        "id": "axis001",
+        "bbox_pt": [
+          570.1976920353983,
+          324.21828669527895,
+          956.6784,
+          498.2976
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 1,
+        "col_stop": 2
+      },
+      {
+        "id": "axis002",
+        "bbox_pt": [
+          83.232,
+          92.69280000000008,
+          469.7127079646018,
+          266.772113304721
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 0,
+        "col_stop": 1
+      },
+      {
+        "id": "axis003",
+        "bbox_pt": [
+          570.1976920353983,
+          92.69280000000008,
+          956.6784,
+          266.772113304721
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 1,
+        "col_stop": 2
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "row-1",
+        "panels": [
+          "axis000",
+          "axis001"
+        ]
+      },
+      {
+        "id": "row-2",
+        "panels": [
+          "axis002",
+          "axis003"
+        ]
+      }
+    ],
+    "column_groups": [
+      {
+        "id": "column-1",
+        "panels": [
+          "axis000",
+          "axis002"
+        ]
+      },
+      {
+        "id": "column-2",
+        "panels": [
+          "axis001",
+          "axis003"
+        ]
+      }
+    ],
+    "boundary_groups": [],
+    "exemptions": []
+  },
+  "findings": []
+}

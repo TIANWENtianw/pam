@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "phase": "stage4_tables_and_manifest",
+  "pid": 193805,
+  "started": "2026-12-05T00:06:44+0800",
+  "updated": "2026-12-05T00:33:44+0800",
+  "children": {},
+  "training_updates": 0
+}

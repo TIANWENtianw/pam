@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "at": "2026-12-04T15:07:19+0800",
+  "changes": "font family only",
+  "fonts": [
+    "DejaVu Sans",
+    "Droid Sans Fallback"
+  ],
+  "blindtest_manifest_sha256": "615fb41f4644f503e52a243b6cbdf1b871b1815545ec9f2b7afd04563cd80669",
+  "original_manifest_sha256": "ee505837400657b9ce4c69a4fe7402982267f5d49d02c355fc8ad2ecacdad441",
+  "test_forward_calls_added": 0,
+  "original_test_png_reads_added": 0,
+  "files": {
+    "fig1_blindtest_x8_sota_gray.pdf": {
+      "sha256": "00fe0c0590f0cfd762391f4e093676385f9b7d9683766b52f9d5f3d1ee6bacdd",
+      "bytes": 3484555,
+      "original_sha256": "2a9b6fffe73b819919cb89d2fabed376e80cb92c00f5a60f38dd93c50cfafaaf",
+      "checks": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "alignment": "PASS",
+      "poppler_font_render": "pass"
+    },
+    "fig1_blindtest_x8_sota_hot.pdf": {
+      "sha256": "d6ff506aa84388f66724034a4e912987287074e36239f80c537f4dddec71a0c5",
+      "bytes": 3631310,
+      "original_sha256": "c1c52ffcc21d1054c8897763b988319b66d91d4a5d149169c4efd6199c086d03",
+      "checks": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "alignment": "PASS",
+      "poppler_font_render": "pass"
+    },
+    "fig2_blindtest_x8_ablation_bar.pdf": {
+      "sha256": "22389039f69f08f6cadffce9bf9e6fb170d6f2372f5d30f0f2072eddaf5548fa",
+      "bytes": 33862,
+      "original_sha256": "398cca4087c3ace7d6567c680d27dd62a12b35f984b3084a552c6f9608831287",
+      "checks": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "alignment": "PASS",
+      "poppler_font_render": "pass"
+    },
+    "fig3_valid_field09_s0_check.pdf": {
+      "sha256": "6f8cd3b28a6f22331f107f591ec52f59ed1aeeccb575c87f54b5fdf5fda61818",
+      "bytes": 1208154,
+      "original_sha256": "756705fa978d32edefc9dde514b23e8ab8edf3e3018e3ed740c5b879ce3d4dc7",
+      "checks": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "alignment": "PASS",
+      "poppler_font_render": "pass"
+    }
+  }
+}

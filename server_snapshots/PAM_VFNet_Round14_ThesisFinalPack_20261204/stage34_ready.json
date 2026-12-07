@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-05T00:19:36+0800",
+  "source_sha256": {
+    "figures14.py": "a92711fe156f2bd11818f03cef5b474f1063b9fe9f3c9e17c1a908c318aa4b79",
+    "publish14.py": "d8fad4dfa1fcf74fb61f87b087678c23a37ae4ebd013012434c5aa9048605b64"
+  },
+  "qa_fixture": "Both bilingual line-profile and quantitative layouts passed alignment, fonts and collisions. The nested x4/x8 gallery layouts also passed."
+}

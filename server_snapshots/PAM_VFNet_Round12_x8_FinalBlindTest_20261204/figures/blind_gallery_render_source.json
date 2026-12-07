@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "domain": "lab",
+      "id": "test_m11_y0000_x0178_d40.png",
+      "field": "field_01",
+      "index": 0,
+      "hq_rank_value": 0.6182621397077867,
+      "roi": [
+        151,
+        142,
+        96
+      ],
+      "hq_vmax": 0.9725490212440491,
+      "error_vmax": 0.23346502840518965
+    },
+    {
+      "domain": "lab",
+      "id": "test_m31_y0186_x0356_d40.png",
+      "field": "field_03",
+      "index": 10,
+      "hq_rank_value": 0.7415351364761591,
+      "roi": [
+        114,
+        150,
+        96
+      ],
+      "hq_vmax": 1.0,
+      "error_vmax": 0.3651069933176053
+    },
+    {
+      "domain": "lab",
+      "id": "test_m42_y0124_x0356_d40.png",
+      "field": "field_04",
+      "index": 18,
+      "hq_rank_value": 0.8160701673477888,
+      "roi": [
+        69,
+        95,
+        96
+      ],
+      "hq_vmax": 1.0,
+      "error_vmax": 0.26675862550735524
+    },
+    {
+      "domain": "duke",
+      "id": "test_s63d8cba2a7dd_0001.png",
+      "field": "s63d8cba2a7dd",
+      "index": 228,
+      "hq_rank_value": 1.0043848529458046,
+      "roi": [
+        71,
+        47,
+        96
+      ],
+      "hq_vmax": 1.0,
+      "error_vmax": 0.7361905872821823
+    },
+    {
+      "domain": "duke",
+      "id": "test_se5af77e46c7e_0004.png",
+      "field": "se5af77e46c7e",
+      "index": 461,
+      "hq_rank_value": 0.9623985253274441,
+      "roi": [
+        8,
+        8,
+        96
+      ],
+      "hq_vmax": 1.0,
+      "error_vmax": 0.6064938890933993
+    },
+    {
+      "domain": "duke",
+      "id": "test_s23ed7193b4f1_0006.png",
+      "field": "s23ed7193b4f1",
+      "index": 91,
+      "hq_rank_value": 0.8890820974484086,
+      "roi": [
+        151,
+        12,
+        96
+      ],
+      "hq_vmax": 1.0,
+      "error_vmax": 0.6388205492496507
+    }
+  ],
+  "columns": [
+    "Bilinear_x8",
+    "V11_FDUNet_Orig2020_x8",
+    "IR_SDE_722k_x8_DC",
+    "V12_PAM_VFNet_S0_BgQuiet_GAN005",
+    "R9_S2_FC_GAN002",
+    "V11_PAM_VFNet_BgQuiet_GAN005",
+    "HQ"
+  ],
+  "seed": 12345,
+  "ir_draw": 777
+}

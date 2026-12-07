@@ -1,0 +1,114 @@
+{
+  "at": "2026-12-04T02:04:32+0800",
+  "status": "FROZEN_DEVELOPMENT_CANDIDATE",
+  "winner": "R10_CAS_TTUR_GAN0035",
+  "weights": [
+    {
+      "seed": 12345,
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round10_IsoTTUR_x8_20261204/runs/R10_CAS_TTUR_GAN0035_s12345/stage2/final.pt",
+      "sha256": "15f763300fff91e570b317b8890551cbd5a5f39044ed42fc833c210382c098ff"
+    },
+    {
+      "seed": 23456,
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round10_IsoTTUR_x8_20261204/runs/R10_CAS_TTUR_GAN0035_s23456/stage2/final.pt",
+      "sha256": "ada9a512cde90d9d3fed517c7c2e58a3987b8309e942134eff5320b65a00ef90"
+    }
+  ],
+  "primary_weight": {
+    "seed": 12345,
+    "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round10_IsoTTUR_x8_20261204/runs/R10_CAS_TTUR_GAN0035_s12345/stage2/final.pt",
+    "sha256": "15f763300fff91e570b317b8890551cbd5a5f39044ed42fc833c210382c098ff"
+  },
+  "rank_mean": {
+    "R10_S0_TTUR_GAN005": 3.142857142857143,
+    "R10_S1_TTUR_GAN005": 2.7142857142857144,
+    "R10_CAS_TTUR_GAN0035": 1.9285714285714286,
+    "R10_CAS_TTUR_GAN005": 2.2142857142857144
+  },
+  "validation_metrics": {
+    "R10_S0_TTUR_GAN005": {
+      "lab": {
+        "pair_separated": 0.22592592592592592,
+        "intact_retained": 0.2786092844328316,
+        "direction_hit": 0.45672097728167815,
+        "contrast_2_ratio": 0.3430036442975203,
+        "psnr": 25.26168703867679,
+        "ssim": 0.7448686194469336,
+        "unsupported_skeleton_per_1k": 8.474135539940828
+      },
+      "duke": {
+        "pair_separated": 0.3002596325611274,
+        "intact_retained": 0.2671902954516364,
+        "direction_hit": 0.3976468869734858,
+        "contrast_2_ratio": 0.25720808981297216,
+        "psnr": 21.199800779869765,
+        "ssim": 0.5850385332699488,
+        "unsupported_skeleton_per_1k": 14.269461766263099
+      }
+    },
+    "R10_S1_TTUR_GAN005": {
+      "lab": {
+        "pair_separated": 0.22559670781893007,
+        "intact_retained": 0.3742257478434321,
+        "direction_hit": 0.46292944215416043,
+        "contrast_2_ratio": 0.35209277023871743,
+        "psnr": 25.392093367158218,
+        "ssim": 0.742057371260629,
+        "unsupported_skeleton_per_1k": 8.647971369575938
+      },
+      "duke": {
+        "pair_separated": 0.30096381221640855,
+        "intact_retained": 0.27575336969640585,
+        "direction_hit": 0.4034167699054951,
+        "contrast_2_ratio": 0.2480109181906095,
+        "psnr": 21.345743658813134,
+        "ssim": 0.5858623735402018,
+        "unsupported_skeleton_per_1k": 13.936410273452767
+      }
+    },
+    "R10_CAS_TTUR_GAN0035": {
+      "lab": {
+        "pair_separated": 0.40574074074074074,
+        "intact_retained": 0.4348196586154097,
+        "direction_hit": 0.4991137130836554,
+        "contrast_2_ratio": 0.4014840302988887,
+        "psnr": 25.83525211088913,
+        "ssim": 0.7296497049042012,
+        "unsupported_skeleton_per_1k": 9.734324919871794
+      },
+      "duke": {
+        "pair_separated": 0.47696624103189167,
+        "intact_retained": 0.38363283218221556,
+        "direction_hit": 0.4773350183478934,
+        "contrast_2_ratio": 0.3610257511839602,
+        "psnr": 21.842756773207004,
+        "ssim": 0.5550504342304736,
+        "unsupported_skeleton_per_1k": 18.39093204923695
+      }
+    },
+    "R10_CAS_TTUR_GAN005": {
+      "lab": {
+        "pair_separated": 0.39905349794238687,
+        "intact_retained": 0.422570103814932,
+        "direction_hit": 0.500382501406449,
+        "contrast_2_ratio": 0.40026093615839875,
+        "psnr": 25.82297440893251,
+        "ssim": 0.7311366008869957,
+        "unsupported_skeleton_per_1k": 9.71072947485207
+      },
+      "duke": {
+        "pair_separated": 0.4573967056931715,
+        "intact_retained": 0.3769813991883689,
+        "direction_hit": 0.4762400906351192,
+        "contrast_2_ratio": 0.35624767892613113,
+        "psnr": 21.81118547918465,
+        "ssim": 0.558023881266593,
+        "unsupported_skeleton_per_1k": 17.93170739258673
+      }
+    }
+  },
+  "protocol_sha256": "89333398afabd70c60b8a7fd9e816fb8c5ca23a4e7a9c12f4dcefc0b5ba98448",
+  "external_used_for_selection": false,
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

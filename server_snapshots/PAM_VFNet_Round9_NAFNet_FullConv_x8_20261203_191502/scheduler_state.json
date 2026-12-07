@@ -1,0 +1,178 @@
+{
+  "status": "complete",
+  "phase": "delivery",
+  "started": "2026-12-03T19:15:29+0800",
+  "updated": "2026-12-03T20:55:27+0800",
+  "pid": 157961,
+  "gpu_hours": 3.2704386588835366,
+  "estimated_gpu_hours": [
+    2.8,
+    3.5
+  ],
+  "completed": [
+    {
+      "job": "ir_preflight",
+      "gpu": "2",
+      "seconds": 15.004657142795622,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T19:16:01+0800"
+    },
+    {
+      "job": "train_preflight",
+      "gpu": "0",
+      "seconds": 33.012784271501005,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T19:16:19+0800"
+    },
+    {
+      "job": "ir_duke_shard0",
+      "gpu": "2",
+      "seconds": 981.4587167100981,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T19:32:41+0800"
+    },
+    {
+      "job": "ir_duke_shard1",
+      "gpu": "3",
+      "seconds": 1200.5492382403463,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T19:36:20+0800"
+    },
+    {
+      "job": "R9_S2_Stage1_24k_s23456",
+      "gpu": "1",
+      "seconds": 2484.718092112802,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T19:57:44+0800"
+    },
+    {
+      "job": "R9_S2_Stage1_24k_s12345",
+      "gpu": "0",
+      "seconds": 2586.759874072857,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T19:59:26+0800"
+    },
+    {
+      "job": "R9_S2_FC_L1_s23456",
+      "gpu": "1",
+      "seconds": 285.2581074712798,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:04:11+0800"
+    },
+    {
+      "job": "R9_S2_FC_L1_s12345",
+      "gpu": "0",
+      "seconds": 288.3814460746944,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:04:14+0800"
+    },
+    {
+      "job": "R9_S2_FC_CompDC_s23456",
+      "gpu": "3",
+      "seconds": 291.48402396962047,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:04:18+0800"
+    },
+    {
+      "job": "R9_S2_FC_CompDC_s12345",
+      "gpu": "2",
+      "seconds": 297.7659194227308,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:04:24+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN002_s12345",
+      "gpu": "1",
+      "seconds": 309.5052745360881,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:09:21+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN002_s23456",
+      "gpu": "0",
+      "seconds": 306.39182294066995,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:09:21+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN0035_s12345",
+      "gpu": "3",
+      "seconds": 303.277131550014,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:09:21+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN0035_s23456",
+      "gpu": "2",
+      "seconds": 331.71806730981916,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:09:56+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN005_s12345",
+      "gpu": "0",
+      "seconds": 305.3040434382856,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:14:26+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN005_s23456",
+      "gpu": "1",
+      "seconds": 326.31377092935145,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:14:47+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN0035_X4Distill_s12345",
+      "gpu": "3",
+      "seconds": 377.4974506255239,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:15:39+0800"
+    },
+    {
+      "job": "R9_S2_FC_GAN0035_X4Distill_s23456",
+      "gpu": "2",
+      "seconds": 390.79170039948076,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:16:27+0800"
+    },
+    {
+      "job": "ir_latency",
+      "gpu": "0",
+      "seconds": 484.22804716881365,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:51:47+0800"
+    },
+    {
+      "job": "final_inference",
+      "gpu": "0",
+      "seconds": 174.15900359395891,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-03T20:54:41+0800"
+    }
+  ],
+  "queued": [],
+  "running": {},
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

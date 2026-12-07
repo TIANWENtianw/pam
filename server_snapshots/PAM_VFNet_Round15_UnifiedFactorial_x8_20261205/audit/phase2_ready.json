@@ -1,0 +1,17 @@
+{
+  "status": "smoke_pass",
+  "at": "2026-12-05T18:22:42+0800",
+  "source": {
+    "blind15.py": "309c354364b5eda536f190e294cd038c90b0f6c4ccb830223206c387c9e5ac4e",
+    "publish15.py": "72fc0952e0cd0a02fa2422c7be4f96643c48dd0486943c7c2535714e90c59691",
+    "figures15.py": "7fde2177d24d5040e04a4624113c469f979127205176c7f5046348bd424f8ee7"
+  },
+  "fixture_sha256": "d3603555814b87ed3a9ee1b6b99b4ac0a35efb225d5d28a34a494537561b2ec2",
+  "selection_smoke": [
+    "higher qualified merit",
+    "strict skeleton limit",
+    "F3 fallback"
+  ],
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

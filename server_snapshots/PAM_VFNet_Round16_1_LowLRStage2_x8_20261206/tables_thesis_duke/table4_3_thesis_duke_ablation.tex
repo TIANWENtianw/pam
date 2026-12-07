@@ -1,0 +1,27 @@
+\begin{table*}[htbp]
+\centering
+\caption{$\times 8$ 稀疏采样下 PAM-VFNet 严格正交模块消融实验结果（Duke 封存测试集，500 张图像，35 个独立来源）}
+\label{tab:v16_duke_ablation}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.18}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccrrrrrrr}
+\toprule
+\textbf{模型配置} & \textbf{S2 采样} & \textbf{MDSA+蒸馏} & \textbf{PSNR (dB)$\uparrow$} & \textbf{SSIM$\uparrow$} & \textbf{细线保持(\%)$\uparrow$} & \textbf{双线分离(\%)$\uparrow$} & \textbf{2\,px对比(\%)$\uparrow$} & \textbf{方向命中(\%)$\uparrow$} & \textbf{假骨架(/1k)$\downarrow$} \\
+\midrule
+PAM-VFNet-Base（基准底座） & -- & -- & 25.22 $\pm$ 0.01 & 0.7015 $\pm$ 0.0002 & 30.84 $\pm$ 0.31 & 24.47 $\pm$ 1.23 & 23.53 $\pm$ 0.00 & 43.36 $\pm$ 0.03 & 4.21 $\pm$ 0.01 \\
+Base + S2 密行交错采样 & \checkmark & -- & 25.62 $\pm$ 0.01 & 0.7169 $\pm$ 0.0002 & 38.60 $\pm$ 0.52 & 37.51 $\pm$ 0.55 & 28.27 $\pm$ 0.24 & 49.32 $\pm$ 0.07 & 4.05 $\pm$ 0.00 \\
+Base + MDSA 与跨倍率蒸馏 & -- & \checkmark & 25.25 $\pm$ 0.01 & 0.7025 $\pm$ 0.0003 & 32.15 $\pm$ 0.30 & 28.24 $\pm$ 0.64 & 24.22 $\pm$ 0.01 & 43.62 $\pm$ 0.02 & 4.25 $\pm$ 0.04 \\
+\textbf{PAM-VFNet（本文完整方法）} & \checkmark & \checkmark & \textbf{25.68 $\pm$ 0.01} & \textbf{0.7192 $\pm$ 0.0002} & \textbf{39.46 $\pm$ 0.38} & \textbf{40.06 $\pm$ 0.71} & \textbf{29.11 $\pm$ 0.01} & \textbf{50.56 $\pm$ 0.11} & 4.10 $\pm$ 0.00 \\
+\midrule
+\multicolumn{10}{l}{\textit{正交模块净增量与来源级 Holm 显著性检验（增量为百分点 pp；$^{*}p<0.05$，$^{**}p<0.01$，$^{***}p<0.001$）}} \\
+\midrule
+\multicolumn{3}{l}{加入 S2 采样净增量（基准 → +S2）} & +0.400 $^{***}$ & +0.0154 $^{***}$ & +7.76 $^{***}$ & +13.04 $^{***}$ & +4.73 $^{***}$ & +5.96 $^{***}$ & -0.16 \\
+\multicolumn{3}{l}{加入 MDSA 与蒸馏净增量（基准 → +MDSA/蒸馏）} & +0.035 $^{***}$ & +0.0010 $^{**}$ & +1.31 $^{**}$ & +3.78 $^{***}$ & +0.69 $^{***}$ & +0.26 & +0.04 \\
+\multicolumn{3}{l}{加入 MDSA 与蒸馏净增量（+S2 → 完整方法）} & +0.062 $^{***}$ & +0.0023 $^{***}$ & +0.87 $^{*}$ & +2.56 $^{***}$ & +0.84 $^{***}$ & +1.24 $^{***}$ & +0.05 $^{*}$ \\
+\multicolumn{3}{l}{加入 S2 采样净增量（+MDSA/蒸馏 → 完整方法）} & +0.427 $^{***}$ & +0.0168 $^{***}$ & +7.31 $^{***}$ & +11.82 $^{***}$ & +4.88 $^{***}$ & +6.94 $^{***}$ & -0.15 $^{*}$ \\
+\bottomrule
+\end{tabular}}
+\vspace{2pt}
+\begin{flushleft}\footnotesize 注：所有配置均严格保持 1,024 采样点（1.5625\%）与硬数据一致性（最大观测点误差为 0.000000），共享完全一致的 5 通道多尺度物理归一化 NAFNet 底座与纯 $L_1$ 双阶段训练调度。基准底座采用规则 $8\times 8$ 采样；S2 采样为密行交错非均匀采样；MDSA+蒸馏为 4 尺度管状方向注意力联合冻结 $\times 4$ 高分辨教师多尺度特征蒸馏。自研活体 Lab 测试集（3 个独立视场）用于表 4-2 跨系统泛化验证。\end{flushleft}
+\end{table*}

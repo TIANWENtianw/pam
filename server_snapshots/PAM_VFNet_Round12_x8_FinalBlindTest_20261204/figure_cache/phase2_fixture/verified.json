@@ -1,0 +1,73 @@
+{
+  "status": "pass",
+  "at": "2026-12-04T14:34:23+0800",
+  "pair_tests": 308,
+  "test_layout": {
+    "fig1_blindtest_x8_sota_gray": {
+      "pixels": [
+        4260,
+        8100
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_blindtest_x8_sota_gray.png": "3332e2b10ec090ca094ab65daa70393d125e98488b8ea80260693bcfa1329434",
+        "fig1_blindtest_x8_sota_gray.pdf": "f880f104e226a30419a69a8b90b69d1bebf0d3e5137b6a846dab2fa4362954fe"
+      }
+    },
+    "fig1_blindtest_x8_sota_hot": {
+      "pixels": [
+        4260,
+        8100
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_blindtest_x8_sota_hot.png": "232bc2921a80fe8cdd4704ef27ae458209b6760550a7d26228fca708e1b1af3b",
+        "fig1_blindtest_x8_sota_hot.pdf": "420439711a906fd8deb97ca94f23ded700c87ab3eae10473f7979641a9f7f2ee"
+      }
+    },
+    "fig2_blindtest_x8_ablation_bar": {
+      "pixels": [
+        4740,
+        2160
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig2_blindtest_x8_ablation_bar.png": "545f836e667636c12a2cae80d3013dd34ccf97829c3a61f4a02fa56ac3b8f93c",
+        "fig2_blindtest_x8_ablation_bar.pdf": "8cb197b8e382eeea91aedfe8a2b02df2f3b9dcbcd7e0a6508ab236f28a7c8ba4"
+      }
+    }
+  },
+  "dev_layout": {
+    "pixels": [
+      3480,
+      3090
+    ],
+    "dpi": 300,
+    "alignment": "PASS",
+    "pdf_audit_exit": {
+      "audit_pdf_text.py": 0,
+      "audit_figure_collisions.py": 0
+    },
+    "assets": {
+      "fig3_valid_field09_s0_check.png": "73c6e87cda22483e6d83bdd3dfa305f7215b72e85cd073295d426def4470babf",
+      "fig3_valid_field09_s0_check.pdf": "259402268bf808472ca41030e87b59d3d570ab871494cd43d6ef4a3df442523a"
+    }
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

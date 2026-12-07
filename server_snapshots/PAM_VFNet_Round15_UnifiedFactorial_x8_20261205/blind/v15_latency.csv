@@ -1,0 +1,3 @@
+﻿logical_group,actual_group,seed,parameters,median_ms,p95_ms,warmup,repetitions,gpu,source_split,sample,scope
+F4_Selected,F4_Unified_GAN010,12345,18918195,53.432089000125416,54.64393300044321,12,45,0,lab valid,valid_m111_y0000_x0000_d40.png,"host acquisition and input construction + H2D/D2H + FineScout, CleanNormConv, optional MDSA, hard DC, and synchronization"
+F4_Selected,F4_Unified_GAN010,23456,18918195,53.845098999772745,54.756965399428736,12,45,0,lab valid,valid_m111_y0000_x0000_d40.png,"host acquisition and input construction + H2D/D2H + FineScout, CleanNormConv, optional MDSA, hard DC, and synchronization"

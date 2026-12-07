@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "at": "2026-12-05T00:29:29+0800",
+  "training_updates": 0,
+  "protocol_sha256": "fb82d56c84a7c817e8a0e9e3da1789a342c6ae444c9cc8bc47a694c61c935958",
+  "coverage": {
+    "lab": {
+      "n": 24,
+      "records": 288,
+      "n_methods": 7
+    },
+    "duke": {
+      "n": 500,
+      "records": 5000,
+      "n_methods": 7
+    }
+  },
+  "tests": 120,
+  "cpu_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "missing_numeric_values": "blank when the frozen HQ scorer supplies no support",
+  "score_records": 5288
+}

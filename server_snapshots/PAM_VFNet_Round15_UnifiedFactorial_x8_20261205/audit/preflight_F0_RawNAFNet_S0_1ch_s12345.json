@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "group": "F0_RawNAFNet_S0_1ch",
+      "seed": 12345,
+      "train_updates": 0,
+      "intake_channels": 1,
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "obs_max_err": 0.33203125,
+      "point_count": 1024
+    },
+    {
+      "group": "F1_PhysDC_S0_LowLR",
+      "seed": 12345,
+      "train_updates": 0,
+      "intake_channels": 3,
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "obs_max_err": 0.0,
+      "point_count": 1024
+    },
+    {
+      "group": "F4_Unified_GAN010",
+      "seed": 12345,
+      "train_updates": 0,
+      "intake_channels": 5,
+      "test_pixels_read": false,
+      "blind_test_run": false,
+      "obs_max_err": 0.0,
+      "point_count": 1024,
+      "causal_noninterference": true,
+      "identity_max_abs": {
+        "fp32": 0.0,
+        "bf16": 0.0
+      },
+      "mdsa_gradient_norm": [
+        0.00046526972437277436,
+        0.0018324233824387193,
+        0.002463562646880746,
+        0.0018466650508344173
+      ]
+    }
+  ],
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

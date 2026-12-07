@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "at": "2026-12-06T16:11:15+0800",
+  "gpu": 3,
+  "files": {
+    "lab/A_s12345.npz": "820b14112d47b929225584b2bf92520adca40b0d31278f3098fe24839b019203",
+    "duke/A_s12345.npz": "c6fedf07ec56a38825f66edcf63fc14c5bf3a12ff1fbb55d74b1d91d78327f7b",
+    "lab/A_s23456.npz": "bbe011d472ce92c62819c5beec020666fda0ed85c486f80c411dc0c8af4792a9",
+    "duke/A_s23456.npz": "0b49f66d09fcf9d42fb4798c3bbc534036453f194a3740cabd973a3117855212",
+    "lab/A+B_s12345.npz": "b77e55249b8eabdf1d8e1a7490d2f51624b66c95bf5d2961fddac3f7d30ac39f",
+    "duke/A+B_s12345.npz": "3b0b4f5d630045fdcd32fe0b8d610cabccb5012f35ba5319cacdf162f35c6d31",
+    "lab/A+B_s23456.npz": "f6d7af821dbacd62af5b0f218810de57b67e053db686dce25bc4ac5234b9e74d",
+    "duke/A+B_s23456.npz": "813552741855cf97657ea804b978492af80a89e84f09682ce88f9168eec0f023",
+    "lab/A+C_s12345.npz": "34e3d7b29b50c272447e73f61c6739203d21cf20d91126666ffa5322e397b628",
+    "duke/A+C_s12345.npz": "005e839e1dfff347bc78c246e3d6a6dc4d52812f5fa8f77c4033d689bfd76419",
+    "lab/A+C_s23456.npz": "70456ebdf52cff519149174448af47fc8ce1fd7980f39ce4be946e5ec97d60f2",
+    "duke/A+C_s23456.npz": "8a75399fa6e051caa34dc035bf87d043ed47e38ba5dfc277a1e2227f4c0ce6a4",
+    "lab/A+B+C_s12345.npz": "d25f487626de0061f0516bb5b37dd01c45ca12191727588ad51358ae036881c7",
+    "duke/A+B+C_s12345.npz": "045956b57359f7a57cc0a3c9df2198aba9351bb20c3e3a5df533e777924ae88f",
+    "lab/A+B+C_s23456.npz": "019e915b0a57aecd45b87184c21272c1e44f26426db856f10c762d9e637b8bf8",
+    "duke/A+B+C_s23456.npz": "f47b9176c8e8e6b5d721c6b6bcfdae0a7d2fe9f67d3bc43fea727b107812c1ad"
+  },
+  "freeze_sha256": "3f942010f2e866fd023b956ceb75befb75da8f196ac8807e5eb1d0b2096d0493",
+  "prediction_roles": 8,
+  "counts": {
+    "lab": 6,
+    "duke": 125
+  },
+  "test_optimizer_updates": 0,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

@@ -1,0 +1,3 @@
+﻿group,seed,parameters,median_ms,p95_ms,n,warmup,scope
+IR_SDE_722k_x8_raw,777,76604929,4108.614187687635,4120.13038508594,45,12,"Normalized host HQ to normalized host result, including regular acquisition simulation, LQ expansion, transfers, 100 IR-SDE steps, and sync. The DC row includes host hard projection. No disk or acquisition hardware."
+IR_SDE_722k_x8_DC,777,76604929,4235.497717745602,5555.590516701341,45,12,"Normalized host HQ to normalized host result, including regular acquisition simulation, LQ expansion, transfers, 100 IR-SDE steps, and sync. The DC row includes host hard projection. No disk or acquisition hardware."

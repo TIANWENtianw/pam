@@ -1,0 +1,32 @@
+% Requires \usepackage{booktabs,graphicx}.
+\begin{table*}[t]
+\centering
+\caption{Round 13 same-grid pure L1 architecture control from random initialization}
+\label{tab:table4-4-r13-fromscratch-arch-control}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Method & n & Params (M) & PSNR (dB) & SSIM & Thin retained (\%) & Pair sep. (\%) & Direction hit (\%) & 2-px contrast (\% HQ) & Unsupported / 1k \\
+\midrule
+\multicolumn{10}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Stage 1 best Vanilla NAFNet-B0 & 2 & \textbf{17.11} & \underline{26.43 $\pm$ 0.04} & \underline{0.7553 $\pm$ 0.0002} & 27.10 $\pm$ 1.13 & 13.90 $\pm$ 1.95 & 35.53 $\pm$ 0.28 & 20.40 $\pm$ 0.18 & \underline{4.74 $\pm$ 0.03} \\
+Stage 1 best PAM-VFNet-V13 & 2 & \underline{17.90} & \textbf{26.46 $\pm$ 0.01} & \textbf{0.7557 $\pm$ 0.0001} & 26.39 $\pm$ 0.23 & 13.98 $\pm$ 0.75 & 35.69 $\pm$ 0.20 & 20.02 $\pm$ 0.01 & \textbf{4.72 $\pm$ 0.04} \\
+Stage 2 Vanilla NAFNet-B0 & 2 & \textbf{17.11} & 26.27 $\pm$ 0.01 & 0.7529 $\pm$ 0.0000 & \textbf{27.96 $\pm$ 0.39} & \textbf{21.56 $\pm$ 0.54} & \textbf{42.22 $\pm$ 0.84} & \underline{24.34 $\pm$ 0.06} & 5.91 $\pm$ 0.05 \\
+Stage 2 PAM-VFNet-V13 & 2 & \underline{17.90} & 26.19 $\pm$ 0.03 & 0.7506 $\pm$ 0.0010 & \underline{27.76 $\pm$ 0.89} & \underline{16.67 $\pm$ 0.17} & \underline{41.85 $\pm$ 0.93} & \textbf{24.42 $\pm$ 0.11} & 6.10 $\pm$ 0.08 \\
+\midrule
+\multicolumn{10}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Stage 1 best Vanilla NAFNet-B0 & 2 & \textbf{17.11} & \textbf{25.27 $\pm$ 0.00} & \textbf{0.7024 $\pm$ 0.0000} & 30.25 $\pm$ 0.22 & \underline{22.82 $\pm$ 0.57} & \underline{40.98 $\pm$ 0.40} & 21.75 $\pm$ 0.28 & \textbf{3.89 $\pm$ 0.01} \\
+Stage 1 best PAM-VFNet-V13 & 2 & \underline{17.90} & \underline{25.27 $\pm$ 0.00} & \underline{0.7019 $\pm$ 0.0001}\textsuperscript{V1$-\star\star\star$} & \underline{30.54 $\pm$ 0.29} & 22.23 $\pm$ 0.73 & 40.95 $\pm$ 0.32 & 21.76 $\pm$ 0.24 & \underline{3.89 $\pm$ 0.02} \\
+Stage 2 Vanilla NAFNet-B0 & 2 & \textbf{17.11} & 25.22 $\pm$ 0.00 & 0.7005 $\pm$ 0.0001 & \textbf{30.56 $\pm$ 0.08} & \textbf{23.49 $\pm$ 0.28} & \textbf{41.61 $\pm$ 0.18} & \textbf{22.50 $\pm$ 0.11} & 3.99 $\pm$ 0.00 \\
+Stage 2 PAM-VFNet-V13 & 2 & \underline{17.90} & 25.22 $\pm$ 0.00 & 0.7004 $\pm$ 0.0002 & 29.63 $\pm$ 0.11\textsuperscript{V2$-\star\star$} & 21.96 $\pm$ 0.38\textsuperscript{V2$-\star\star$} & 40.96 $\pm$ 0.15\textsuperscript{V2$-\star$} & \underline{22.04 $\pm$ 0.01}\textsuperscript{V2$-\star\star\star$} & 4.05 $\pm$ 0.03\textsuperscript{V2$-\star\star$} \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Bold and underline mark the first and second distinct values where defined. Values with multiple comparable checkpoints or streams show mean $\pm$ sample SD. Stars denote the table-specific source-level Holm results. Blank support is shown with a dash.
+F and I denote FD-UNet and IR-SDE. G and C denote G0 and Composite. V1 and V2 denote the matching Vanilla controls in Round 13.
+\end{minipage}
+\end{table*}

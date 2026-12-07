@@ -1,0 +1,184 @@
+{
+  "at": "2026-12-06T16:13:30+0800",
+  "freeze_sha256": "3f942010f2e866fd023b956ceb75befb75da8f196ac8807e5eb1d0b2096d0493",
+  "selected_family": "S2",
+  "cohorts": {
+    "duke": [
+      {
+        "domain": "duke",
+        "index": 179,
+        "id": "test_s42fbb286eeb1_0010.png",
+        "source": "s42fbb286eeb1",
+        "roi": [
+          137,
+          101,
+          96
+        ],
+        "display_cap": 0.8274509906768799,
+        "error_cap": 0.6804953777790068,
+        "profile": [
+          1,
+          45,
+          8,
+          88
+        ],
+        "normalization": 0.8666666746139526
+      },
+      {
+        "domain": "duke",
+        "index": 88,
+        "id": "test_s23ed7193b4f1_0003.png",
+        "source": "s23ed7193b4f1",
+        "roi": [
+          70,
+          8,
+          96
+        ],
+        "display_cap": 0.7764706015586853,
+        "error_cap": 0.6546297585964203,
+        "profile": [
+          1,
+          27,
+          8,
+          88
+        ],
+        "normalization": 0.7921568751335144
+      },
+      {
+        "domain": "duke",
+        "index": 5,
+        "id": "test_s01acf7684713_0005.png",
+        "source": "s01acf7684713",
+        "roi": [
+          9,
+          126,
+          96
+        ],
+        "display_cap": 0.7098039388656616,
+        "error_cap": 0.41891928791999816,
+        "profile": [
+          1,
+          69,
+          8,
+          88
+        ],
+        "normalization": 0.6784313917160034
+      },
+      {
+        "domain": "duke",
+        "index": 319,
+        "id": "test_s753260250d34_0005.png",
+        "source": "s753260250d34",
+        "roi": [
+          42,
+          141,
+          96
+        ],
+        "display_cap": 0.9254902005195618,
+        "error_cap": 0.7376150703430175,
+        "profile": [
+          1,
+          33,
+          8,
+          88
+        ],
+        "normalization": 1.0
+      }
+    ],
+    "lab": [
+      {
+        "domain": "lab",
+        "index": 4,
+        "id": "test_m11_y0434_x0416_d40.png",
+        "source": "field_01",
+        "roi": [
+          74,
+          78,
+          96
+        ],
+        "display_cap": 0.7019608020782471,
+        "error_cap": 0.3837896847724913,
+        "profile": [
+          1,
+          24,
+          8,
+          88
+        ],
+        "normalization": 0.6392157077789307
+      },
+      {
+        "domain": "lab",
+        "index": 5,
+        "id": "test_m11_y0496_x0059_d40.png",
+        "source": "field_01",
+        "roi": [
+          20,
+          123,
+          96
+        ],
+        "display_cap": 0.6313725709915161,
+        "error_cap": 0.3340672659873962,
+        "profile": [
+          1,
+          78,
+          8,
+          88
+        ],
+        "normalization": 0.7647058963775635
+      },
+      {
+        "domain": "lab",
+        "index": 10,
+        "id": "test_m31_y0186_x0356_d40.png",
+        "source": "field_03",
+        "roi": [
+          114,
+          150,
+          96
+        ],
+        "display_cap": 1.0,
+        "error_cap": 0.3819233924150467,
+        "profile": [
+          1,
+          60,
+          8,
+          88
+        ],
+        "normalization": 0.9882352948188782
+      },
+      {
+        "domain": "lab",
+        "index": 18,
+        "id": "test_m42_y0124_x0356_d40.png",
+        "source": "field_04",
+        "roi": [
+          69,
+          95,
+          96
+        ],
+        "display_cap": 1.0,
+        "error_cap": 0.27633154153823847,
+        "profile": [
+          1,
+          18,
+          8,
+          88
+        ],
+        "normalization": 1.0
+      }
+    ]
+  },
+  "columns": [
+    "V11_FDUNet_Orig2020_x8",
+    "IR_SDE_722k_x8_DC",
+    "A",
+    "A+B",
+    "A+C",
+    "A+B+C",
+    "HQ"
+  ],
+  "checkpoint_seed": 12345,
+  "diffusion_stream": 777,
+  "geometry": "All case indices fixed before training. The HQ image alone defines ROI and profile.",
+  "intensity": "Same scale for all modeled outputs within case, separate common absolute error scale."
+}

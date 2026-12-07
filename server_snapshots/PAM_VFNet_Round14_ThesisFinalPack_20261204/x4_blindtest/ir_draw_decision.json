@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-05T00:22:23+0800",
+  "duke_777_shard_seconds": [
+    635.3343473412097,
+    702.4811703274027,
+    605.587704305537,
+    627.1398868858814
+  ],
+  "threshold_seconds": 540,
+  "duke_draws": [
+    777
+  ],
+  "lab_draws": [
+    777,
+    888
+  ],
+  "decision_basis": "runtime only",
+  "training_updates": 0
+}

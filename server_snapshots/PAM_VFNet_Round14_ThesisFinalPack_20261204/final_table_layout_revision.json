@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-05T00:36:17+0800",
+  "previous_manifest_sha256": "5650829a5af7947e9381d5202948a10d9b656d68c08e07147eeb0178a23bf4b8",
+  "scope": "LaTeX layout only; split the x4 table into three subtables and abbreviate significance reference labels",
+  "training_updates": 0,
+  "additional_test_forwards": 0
+}

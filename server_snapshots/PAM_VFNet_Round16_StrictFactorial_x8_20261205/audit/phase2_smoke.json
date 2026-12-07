@@ -1,0 +1,25 @@
+{
+  "status": "smoke_pass",
+  "at": "2026-12-05T21:03:09+0800",
+  "test_pixels_read": false,
+  "visual_pairs": 11,
+  "test_count_with_synthetic_source_ids": 49,
+  "source": {
+    "blind16.py": "42bf383cbe35ab87f3d3f467c9f6520e48ebabe0ff126f128e2b64e17a80d2e3",
+    "figures16.py": "dede52ddd5c5fc032f592d53def47f8255e1cf98f5a9c31c7e2f995b7a5069c3",
+    "publish16.py": "6cc3c4eed8d426406f1617241dd6dec8d866e59ce9fee6f4a5b3b2f7e9481ff9"
+  },
+  "fixture_sha256": {
+    "tables/table4_3_v16_factorial.pdf": "0114d3b19b7122cd7e040e3d0adb7f4467a36b2798e9a6eccd6da96ab4aa266d",
+    "figures_en/fig4_3_v16_lab_factorial_gray.pdf": "1d99b18c4300a860d459234d4fcf362757635279b4c8fbdd2a785162ceb3dbce",
+    "figures_en/fig4_2_v16_duke_sota_lineprofile_gray.pdf": "dd5d6a0c67d161e1beb4bd764950e73f2ae216021eaf672b0f453c18db72a92b",
+    "figures_en/fig4_4_v16_factorial_interaction.pdf": "5ca3a7aef91c4964d4f2256288f5e99fd93c3b4c1e861dd084048a6cb7898eb6",
+    "figures_en/fig4_3_v16_lab_factorial_lineprofile_gray.pdf": "f3248f11c8b6449d8efba692e54e477bb3682a4ba3f5e6681b729a6f89255fff",
+    "figures_en/fig4_2_v16_duke_sota_gray.pdf": "797b436da0dd71fd1dbf41705f0bdd573a4ed8c14d1728ca04a92b29551c5369",
+    "figures_cn/fig4_3_v16_lab_factorial_hot.pdf": "f3078f2168ad0d02b82b880363d76c18b95e01d9821ef6f738a7680ea36aa7c3",
+    "figures_cn/fig4_2_v16_duke_sota_lineprofile_hot.pdf": "559106bf0dbaed8fb7f46c375acdfd1a25c5b3ea9792b50d4b7f09ecb47b001f",
+    "figures_cn/fig4_2_v16_duke_sota_hot.pdf": "7f641db035399e87e7d07f9fa0b73bc7a27b85f4eabb42a849b3e43fe577431d",
+    "figures_cn/fig4_4_v16_factorial_interaction.pdf": "70687446a59bf58fdb27edbd54071498cb72a29097de9f4d9e23ac4242b8a1fa",
+    "figures_cn/fig4_3_v16_lab_factorial_lineprofile_hot.pdf": "3b257f6a5f768430ce07310c261e278b409c63c2e2f2a5237c1e5b6f540f1134"
+  }
+}

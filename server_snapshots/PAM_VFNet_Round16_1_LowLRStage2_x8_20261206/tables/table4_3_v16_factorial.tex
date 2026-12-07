@@ -1,0 +1,65 @@
+% Requires booktabs and graphicx.
+\begin{table*}[t]
+\centering
+\caption{Stride-8 orthogonal factorial comparisons}
+\label{tab:table4-3-v16-factorial}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Method / contrast & PSNR (dB) & SSIM & Thin (\%) & Pair (\%) \\
+\midrule
+\multicolumn{5}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+A & 26.49 $\pm$ 0.00 & 0.7602 $\pm$ 0.0000 & 30.82 $\pm$ 0.74 & 16.18 $\pm$ 1.81 \\
+A+B & 26.62 $\pm$ 0.02 & 0.7607 $\pm$ 0.0003 & 25.15 $\pm$ 0.57 & 18.91 $\pm$ 2.04 \\
+A+C & 26.54 $\pm$ 0.00 & 0.7611 $\pm$ 0.0005 & 29.49 $\pm$ 0.94 & 14.21 $\pm$ 2.84 \\
+Ours / A+B+C & 26.64 $\pm$ 0.02 & 0.7612 $\pm$ 0.0003 & 22.96 $\pm$ 2.30 & 21.55 $\pm$ 0.78 \\
+A+B - A & +0.129 & +0.0005 & -5.67 & +2.73 \\
+A+C - A & +0.046 & +0.0009 & -1.33 & -1.96 \\
+A+B+C - A+B & +0.018 & +0.0006 & -2.19 & +2.65 \\
+A+B+C - A+C & +0.102 & +0.0001 & -6.53 & +7.34 \\
+\midrule
+\multicolumn{5}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+A & 25.22 $\pm$ 0.01 & 0.7015 $\pm$ 0.0002 & 30.84 $\pm$ 0.31 & 24.47 $\pm$ 1.23 \\
+A+B & 25.62 $\pm$ 0.01 & 0.7169 $\pm$ 0.0002 & 38.60 $\pm$ 0.52 & 37.51 $\pm$ 0.55 \\
+A+C & 25.25 $\pm$ 0.01 & 0.7025 $\pm$ 0.0003 & 32.15 $\pm$ 0.30 & 28.24 $\pm$ 0.64 \\
+Ours / A+B+C & 25.68 $\pm$ 0.01 & 0.7192 $\pm$ 0.0002 & 39.46 $\pm$ 0.38 & 40.06 $\pm$ 0.71 \\
+A+B - A & +0.400\textsuperscript{$\star\star\star$} & +0.0154\textsuperscript{$\star\star\star$} & +7.76\textsuperscript{$\star\star\star$} & +13.04\textsuperscript{$\star\star\star$} \\
+A+C - A & +0.035\textsuperscript{$\star\star\star$} & +0.0010\textsuperscript{$\star\star$} & +1.31\textsuperscript{$\star\star$} & +3.78\textsuperscript{$\star\star\star$} \\
+A+B+C - A+B & +0.062\textsuperscript{$\star\star\star$} & +0.0023\textsuperscript{$\star\star\star$} & +0.87\textsuperscript{$\star$} & +2.56\textsuperscript{$\star\star\star$} \\
+A+B+C - A+C & +0.427\textsuperscript{$\star\star\star$} & +0.0168\textsuperscript{$\star\star\star$} & +7.31\textsuperscript{$\star\star\star$} & +11.82\textsuperscript{$\star\star\star$} \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Method / contrast & 2 px (\% HQ) & Direction (\%) & Unsupported / 1k & Max. obs. error \\
+\midrule
+\multicolumn{5}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+A & 23.93 $\pm$ 0.12 & 42.03 $\pm$ 0.98 & 5.25 $\pm$ 0.15 & 0.000000 \\
+A+B & 24.74 $\pm$ 0.33 & 36.46 $\pm$ 1.11 & 5.02 $\pm$ 0.04 & 0.000000 \\
+A+C & 24.27 $\pm$ 0.02 & 42.13 $\pm$ 0.32 & 5.33 $\pm$ 0.02 & 0.000000 \\
+Ours / A+B+C & 25.81 $\pm$ 0.15 & 37.51 $\pm$ 0.99 & 5.07 $\pm$ 0.04 & 0.000000 \\
+A+B - A & +0.81 & -5.57 & -0.22 & -- \\
+A+C - A & +0.34 & +0.10 & +0.08 & -- \\
+A+B+C - A+B & +1.06 & +1.06 & +0.04 & -- \\
+A+B+C - A+C & +1.54 & -4.62 & -0.26 & -- \\
+\midrule
+\multicolumn{5}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+A & 23.53 $\pm$ 0.00 & 43.36 $\pm$ 0.03 & 4.21 $\pm$ 0.01 & 0.000000 \\
+A+B & 28.27 $\pm$ 0.24 & 49.32 $\pm$ 0.07 & 4.05 $\pm$ 0.00 & 0.000000 \\
+A+C & 24.22 $\pm$ 0.01 & 43.62 $\pm$ 0.02 & 4.25 $\pm$ 0.04 & 0.000000 \\
+Ours / A+B+C & 29.11 $\pm$ 0.01 & 50.56 $\pm$ 0.11 & 4.10 $\pm$ 0.00 & 0.000000 \\
+A+B - A & +4.73\textsuperscript{$\star\star\star$} & +5.96\textsuperscript{$\star\star\star$} & -0.16 & -- \\
+A+C - A & +0.69\textsuperscript{$\star\star\star$} & +0.26 & +0.04 & -- \\
+A+B+C - A+B & +0.84\textsuperscript{$\star\star\star$} & +1.24\textsuperscript{$\star\star\star$} & +0.05\textsuperscript{$\star$} & -- \\
+A+B+C - A+C & +4.88\textsuperscript{$\star\star\star$} & +6.94\textsuperscript{$\star\star\star$} & -0.15\textsuperscript{$\star$} & -- \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Means weight sources equally. Dispersion is sample SD across seeds or streams. Duke two-sided signed rank tests use one 49-test Holm family. $\star$ marks $p<0.05$, $\star\star$ marks $p<0.01$, and $\star\star\star$ marks $p<0.001$. Net contrasts use matched support. Differences in percentages are in percentage points.
+\end{minipage}
+\end{table*}

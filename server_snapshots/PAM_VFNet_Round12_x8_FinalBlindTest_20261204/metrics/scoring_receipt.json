@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "at": "2026-12-04T15:02:09+0800",
+  "n_records": 14148,
+  "n_methods_with_raw_view": 14,
+  "test_forward_calls_added": 0,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

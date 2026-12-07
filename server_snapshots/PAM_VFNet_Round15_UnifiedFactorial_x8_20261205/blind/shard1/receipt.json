@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "at": "2026-12-05T19:36:33+0800",
+  "manifest_sha256": "ff05645fc0dc4af2f7e80134733a1fca8a64db797816760e6aba692877561181",
+  "gpu": 1,
+  "files": {
+    "lab/F0_RawNAFNet_S0_1ch_s12345.npz": "ae758c0ccc2675b4737667d45f1ea772ae87a3c4ee570da5df04e28a38763e9c",
+    "duke/F0_RawNAFNet_S0_1ch_s12345.npz": "2f59eccd1aff49ba2089656300f18f7f7d2368229fad99ad8676091b8aaf13bb",
+    "lab/F0_RawNAFNet_S0_1ch_s23456.npz": "84e9f0dde57318ca6667d278eb6e69adf176dada4fb01a16e08a52735847aed3",
+    "duke/F0_RawNAFNet_S0_1ch_s23456.npz": "ddd79542ca54e41437796ec312cc8b7d10074d550ac22cfe23fad13b7fa8f42f",
+    "lab/F1_PhysDC_S0_LowLR_s12345.npz": "9f17557006de1644b027778a6f991ad81a05ae2b1d9bcf20f6ced1aa4d81fc80",
+    "duke/F1_PhysDC_S0_LowLR_s12345.npz": "957e2a7e2f87f25c0afda3c4f017d4f3ac8aa201b7e908a9aa5056a8f232bae3",
+    "lab/F1_PhysDC_S0_LowLR_s23456.npz": "7f132558f8595069f71358145249bcedd0636721c1bac91654adc1319881cafd",
+    "duke/F1_PhysDC_S0_LowLR_s23456.npz": "841bd81562b7142d2bf8c0833726bc49e4ec76024b1f0f93e0ba39a6e290b835",
+    "lab/F2_CAS_Raw1ch_s12345.npz": "94ecaba994eb5e33f57719a5c187c027c1763992303a337f5c64eeda767e8c4f",
+    "duke/F2_CAS_Raw1ch_s12345.npz": "123b31c49bc6117e5093ed5f2892f7efaca9ae4ce2cd6f37f028f2ad2b4fd190",
+    "lab/F2_CAS_Raw1ch_s23456.npz": "25fb276e7a163e03e71c80525425864bda263119c352de8089cde25a066bb35b",
+    "duke/F2_CAS_Raw1ch_s23456.npz": "9f03dc7288661be71aafc759d4d3eab8baf9080a00724ad332dd99c3e2103fa1",
+    "lab/F3_CAS_PhysDC_LowLR_s12345.npz": "485f8ac058a838b0ff72176c919394e118b4bf4cde812c8c5102e5dcd5b0db92",
+    "duke/F3_CAS_PhysDC_LowLR_s12345.npz": "4f62b40373dda4728fd06d070c266251233eeec4c8a908a131b2a3451308c0a4",
+    "lab/F3_CAS_PhysDC_LowLR_s23456.npz": "825dda59d279dcde67a4328315deedd4be78696139aace7e84f317de1da762bc",
+    "duke/F3_CAS_PhysDC_LowLR_s23456.npz": "a5b553e7a990ce1928852b460250c8a16ba89e7a3a1ad9b70c6b5f767ab2bab5",
+    "lab/F4_Unified_GAN010_s12345.npz": "b0cf3477c4695b357790f737717dae0af74766b6c33d284a9fab3a5cc7805b0e",
+    "duke/F4_Unified_GAN010_s12345.npz": "1a3781c5831084637521568e044aa58cb2c3b9e8a55dc3bc4203d1a658caa62a",
+    "lab/F4_Unified_GAN010_s23456.npz": "cc08b5ad029f10805892bd46d442cc1d5156449ae0b8e32753dd134b31b58fee",
+    "duke/F4_Unified_GAN010_s23456.npz": "2c592f395776af0761fa7330bacc794f864019f679162a617b60f35edf4bec2b"
+  },
+  "unique_weights": 10,
+  "cohorts": {
+    "lab": 6,
+    "duke": 125
+  },
+  "training_updates": 0,
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

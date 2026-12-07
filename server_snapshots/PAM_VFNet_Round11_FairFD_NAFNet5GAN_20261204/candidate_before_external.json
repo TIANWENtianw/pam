@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-04T13:45:14+0800",
+  "status": "FROZEN_DEVELOPMENT_CANDIDATE",
+  "winner": "V11_PAM_VFNet_BgQuiet_GAN005",
+  "rank_mean": {
+    "V11_NAFNet_MDSA_GAN005": 2.357142857142857,
+    "V11_PAM_VFNet_Full_GAN005": 2.0,
+    "V11_PAM_VFNet_BgQuiet_GAN005": 1.6428571428571428
+  },
+  "weights": [
+    {
+      "seed": 12345,
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round11_FairFD_NAFNet5GAN_20261204/runs/V11_PAM_VFNet_BgQuiet_GAN005_s12345/stage2/final.pt",
+      "sha256": "a02ff7837261bd141708922986a459d1bad3d002bdec3a84244b99b83362df7a"
+    },
+    {
+      "seed": 23456,
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round11_FairFD_NAFNet5GAN_20261204/runs/V11_PAM_VFNet_BgQuiet_GAN005_s23456/stage2/final.pt",
+      "sha256": "fde7d3a042b0992d8c597a96bdceca5c0a3d6fe7905ef6bb74fb6d4d11ce998e"
+    }
+  ],
+  "primary_weight": {
+    "seed": 12345,
+    "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round11_FairFD_NAFNet5GAN_20261204/runs/V11_PAM_VFNet_BgQuiet_GAN005_s12345/stage2/final.pt",
+    "sha256": "a02ff7837261bd141708922986a459d1bad3d002bdec3a84244b99b83362df7a"
+  },
+  "protocol_sha256": "7a23b4a74627724b5f5ca5e1ccbc93c18b3430d63ec45d8b5bca5e2acc2493c1",
+  "external_used_for_selection": false,
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

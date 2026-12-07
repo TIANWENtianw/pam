@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-03T19:13:14+0800",
+  "archive_fixture_only": true,
+  "figures": {
+    "fig1_r9_nafnet_ablation_pareto": {
+      "pixels": [
+        3960,
+        2250
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig1_r9_nafnet_ablation_pareto.png": "5f5f2bbc2f9a6b60f66b493f8a2e5cb31aa8552270ebc51d69d2289d210f1fde",
+        "fig1_r9_nafnet_ablation_pareto.pdf": "199a5ef242fdd433ab5049458db965d773b4eafa1ee87d50744c451f08229c76"
+      }
+    },
+    "fig2_r9_x8_main_comparison_gray": {
+      "pixels": [
+        3090,
+        8340
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig2_r9_x8_main_comparison_gray.png": "5bb18b0576ab6f810ee32254d21487c216e41b39b10496efb6f3643fa75f5274",
+        "fig2_r9_x8_main_comparison_gray.pdf": "bc4e3c0a56ee014c9aa33993de0e17ec76cc007a99854c50ccefca5af6aa510c"
+      }
+    },
+    "fig2_r9_x8_main_comparison_hot": {
+      "pixels": [
+        3090,
+        8340
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig2_r9_x8_main_comparison_hot.png": "ea10f964109e43909e3f479c86a22d28f355d69818deb2f36e2b85ff69f49a8d",
+        "fig2_r9_x8_main_comparison_hot.pdf": "1062b2eebfa46611db7f48b5d45621c33a641da7c6d6752f3a9e3ce4b24cead1"
+      }
+    },
+    "fig3_r9_full_fov_143_compare": {
+      "pixels": [
+        3480,
+        3480
+      ],
+      "dpi": 300,
+      "alignment": "PASS",
+      "pdf_audit_exit": {
+        "audit_pdf_text.py": 0,
+        "audit_figure_collisions.py": 0
+      },
+      "assets": {
+        "fig3_r9_full_fov_143_compare.png": "71d44bb6ee25ba2b7a3049f492316b86ca9bb2f5334413d2787b4bfe71651191",
+        "fig3_r9_full_fov_143_compare.pdf": "07d9c0f680096fb26ea0f0af0e3331fb470808f8afba9b1e8454cc888acf850a"
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "status": "complete",
+  "phase": "phase2_bilingual_publication",
+  "pid": 5281,
+  "started": "2026-12-05T18:12:51+0800",
+  "updated": "2026-12-05T19:40:20+0800",
+  "running": {},
+  "completed": [
+    {
+      "job": "freeze_phase1",
+      "gpu": "0,1,2,3",
+      "at": "2026-12-05T18:13:07+0800",
+      "elapsed_seconds": 16.004409033,
+      "exit": 0
+    },
+    {
+      "job": "preflight_gpu0",
+      "gpu": "0",
+      "at": "2026-12-05T18:13:19+0800",
+      "elapsed_seconds": 12.009570806000056,
+      "exit": 0
+    },
+    {
+      "job": "preflight_gpu1",
+      "gpu": "1",
+      "at": "2026-12-05T18:13:19+0800",
+      "elapsed_seconds": 12.006667436000043,
+      "exit": 0
+    },
+    {
+      "job": "preflight_gpu2",
+      "gpu": "2",
+      "at": "2026-12-05T18:13:19+0800",
+      "elapsed_seconds": 12.005261336999979,
+      "exit": 0
+    },
+    {
+      "job": "preflight_gpu3",
+      "gpu": "3",
+      "at": "2026-12-05T18:13:19+0800",
+      "elapsed_seconds": 12.003948660999981,
+      "exit": 0
+    },
+    {
+      "job": "F0_RawNAFNet_S0_1ch_s12345",
+      "gpu": "0",
+      "at": "2026-12-05T18:52:28+0800",
+      "elapsed_seconds": 2348.734935206,
+      "exit": 0
+    },
+    {
+      "job": "F0_RawNAFNet_S0_1ch_s23456",
+      "gpu": "1",
+      "at": "2026-12-05T18:53:40+0800",
+      "elapsed_seconds": 2420.778093208,
+      "exit": 0
+    },
+    {
+      "job": "F2_CAS_Raw1ch_s12345",
+      "gpu": "2",
+      "at": "2026-12-05T19:19:29+0800",
+      "elapsed_seconds": 3969.292222516,
+      "exit": 0
+    },
+    {
+      "job": "F2_CAS_Raw1ch_s23456",
+      "gpu": "3",
+      "at": "2026-12-05T19:21:45+0800",
+      "elapsed_seconds": 4105.330773735001,
+      "exit": 0
+    },
+    {
+      "job": "F1_PhysDC_S0_LowLR_s12345",
+      "gpu": "0",
+      "at": "2026-12-05T19:26:19+0800",
+      "elapsed_seconds": 272.22541406799974,
+      "exit": 0
+    },
+    {
+      "job": "F1_PhysDC_S0_LowLR_s23456",
+      "gpu": "1",
+      "at": "2026-12-05T19:26:19+0800",
+      "elapsed_seconds": 272.2247995839998,
+      "exit": 0
+    },
+    {
+      "job": "F3_CAS_PhysDC_LowLR_s12345",
+      "gpu": "2",
+      "at": "2026-12-05T19:27:19+0800",
+      "elapsed_seconds": 332.4882138010007,
+      "exit": 0
+    },
+    {
+      "job": "F3_CAS_PhysDC_LowLR_s23456",
+      "gpu": "3",
+      "at": "2026-12-05T19:27:19+0800",
+      "elapsed_seconds": 332.48739421200025,
+      "exit": 0
+    },
+    {
+      "job": "F4_Unified_GAN010_s23456",
+      "gpu": "1",
+      "at": "2026-12-05T19:33:25+0800",
+      "elapsed_seconds": 364.35466623499997,
+      "exit": 0
+    },
+    {
+      "job": "F4_Unified_GAN010_s12345",
+      "gpu": "0",
+      "at": "2026-12-05T19:33:29+0800",
+      "elapsed_seconds": 368.3564530429994,
+      "exit": 0
+    },
+    {
+      "job": "F4_Unified_GAN020_s23456",
+      "gpu": "3",
+      "at": "2026-12-05T19:33:29+0800",
+      "elapsed_seconds": 368.35391706099927,
+      "exit": 0
+    },
+    {
+      "job": "F4_Unified_GAN020_s12345",
+      "gpu": "2",
+      "at": "2026-12-05T19:33:41+0800",
+      "elapsed_seconds": 380.35961037999914,
+      "exit": 0
+    },
+    {
+      "job": "valid_and_select",
+      "gpu": "",
+      "at": "2026-12-05T19:35:15+0800",
+      "elapsed_seconds": 92.1629248399995,
+      "exit": 0
+    },
+    {
+      "job": "freeze_selected",
+      "gpu": "",
+      "at": "2026-12-05T19:35:27+0800",
+      "elapsed_seconds": 12.004241093000019,
+      "exit": 0
+    },
+    {
+      "job": "blind_ingest",
+      "gpu": "",
+      "at": "2026-12-05T19:35:39+0800",
+      "elapsed_seconds": 12.00429873200028,
+      "exit": 0
+    },
+    {
+      "job": "blind_shard_3",
+      "gpu": "3",
+      "at": "2026-12-05T19:36:31+0800",
+      "elapsed_seconds": 52.097832741000275,
+      "exit": 0
+    },
+    {
+      "job": "blind_shard_0",
+      "gpu": "0",
+      "at": "2026-12-05T19:36:35+0800",
+      "elapsed_seconds": 56.102729449000435,
+      "exit": 0
+    },
+    {
+      "job": "blind_shard_1",
+      "gpu": "1",
+      "at": "2026-12-05T19:36:35+0800",
+      "elapsed_seconds": 56.10168907700063,
+      "exit": 0
+    },
+    {
+      "job": "blind_shard_2",
+      "gpu": "2",
+      "at": "2026-12-05T19:36:35+0800",
+      "elapsed_seconds": 56.100231814000836,
+      "exit": 0
+    },
+    {
+      "job": "latency_gpu0",
+      "gpu": "0",
+      "at": "2026-12-05T19:36:51+0800",
+      "elapsed_seconds": 16.276566272999844,
+      "exit": 0
+    },
+    {
+      "job": "blind_scoring",
+      "gpu": "",
+      "at": "2026-12-05T19:38:15+0800",
+      "elapsed_seconds": 100.46395377800036,
+      "exit": 0
+    },
+    {
+      "job": "publish",
+      "gpu": "",
+      "at": "2026-12-05T19:40:20+0800",
+      "elapsed_seconds": 124.04611887900046,
+      "exit": 0
+    }
+  ],
+  "test_pixels_read": true
+}

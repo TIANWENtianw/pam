@@ -11,13 +11,17 @@
 *.zip
 *.7z
 
-# Images / figures (keep docs repo lightweight; add exceptions explicitly if needed)
+# Images / figures (ignore loose images by default, but explicitly track synced figures/ directory)
 *.png
 *.jpg
 *.jpeg
 *.tif
 *.tiff
 *.pdf
+!figures/
+!figures/**
+!figures/**/*.png
+!figures/**/*.pdf
 
 # Secrets and local environment files
 .env

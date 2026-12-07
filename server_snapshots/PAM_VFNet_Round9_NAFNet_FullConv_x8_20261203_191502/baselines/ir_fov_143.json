@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "at": "2026-12-03T19:36:17+0800",
+  "actual_measured": 15375,
+  "patches": 49,
+  "archive_sha256": "0ececde24956de0182e09e9181a189c4ba239b18877775c27944b05e5d8e5535",
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

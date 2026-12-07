@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-05T18:58:55+0800",
+  "status": "complete",
+  "F0_development_ema_reload_max_abs": 0.0,
+  "CAS_fixture_checks": [
+    {
+      "group": "F4_Unified_GAN010",
+      "seed": 12345,
+      "kd_lambda": 0.0037039518086119947,
+      "adversarial_gradient_ratio": 0.01
+    },
+    {
+      "group": "F4_Unified_GAN020",
+      "seed": 23456,
+      "kd_lambda": 0.005714645641572907,
+      "adversarial_gradient_ratio": 0.02
+    }
+  ],
+  "fixture_is_not_actual_fit_calibration": true,
+  "optimizer_updates": 0,
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

@@ -1,0 +1,67 @@
+% Requires \usepackage{booktabs,graphicx}.
+\begin{table*}[t]
+\centering
+\caption{Stride-8 sealed-test comparisons reproduced from Round 12}
+\label{tab:table4-2-x8-blindtest-sota}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & n & PSNR (dB) & SSIM & Thin retained (\%) & Pair sep. (\%) & Direction hit (\%) & Latency median (ms) & Latency P95 (ms) \\
+\midrule
+\multicolumn{9}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x8 & 1 & 25.27 & 0.6951 & 9.80 & 0.25 & 14.29 & \textbf{2.61} & \textbf{2.62} \\
+2020 FD-UNet x8 & 2 & \underline{26.22 $\pm$ 0.17} & \underline{0.7348 $\pm$ 0.0130} & 26.18 $\pm$ 0.55 & 15.07 $\pm$ 0.80 & 38.10 $\pm$ 2.74 & \underline{29.55 $\pm$ 0.08} & \underline{30.14 $\pm$ 0.38} \\
+IR-SDE 722k x8 + DC & 2 & 24.55 $\pm$ 0.00 & 0.6707 $\pm$ 0.0005 & 17.63 $\pm$ 0.63 & \textbf{35.25 $\pm$ 0.44} & 35.75 $\pm$ 0.36 & 4183.08 & 4222.25 \\
+IR-SDE 722k x8 raw & 2 & 24.55 $\pm$ 0.00 & 0.6706 $\pm$ 0.0005 & 17.80 $\pm$ 0.88 & \underline{35.04 $\pm$ 0.15} & 35.85 $\pm$ 0.51 & 4182.28 & 4221.38 \\
+V12 S0 & 2 & 25.08 $\pm$ 0.06 & 0.7126 $\pm$ 0.0001 & 32.65 $\pm$ 0.55 & 33.68 $\pm$ 3.31 & \underline{49.06 $\pm$ 0.12} & 53.82 $\pm$ 0.09 & 55.65 $\pm$ 1.35 \\
+R9 S2 (2\% GAN) & 2 & \textbf{26.44 $\pm$ 0.07} & \textbf{0.7579 $\pm$ 0.0013} & 30.72 $\pm$ 1.84 & 18.09 $\pm$ 0.77 & 41.89 $\pm$ 0.21 & 46.90 $\pm$ 0.00 & 47.65 $\pm$ 0.13 \\
+V11 S2 BgQuiet & 2 & 25.21 $\pm$ 0.11 & 0.7134 $\pm$ 0.0009 & \underline{34.73 $\pm$ 1.39} & 26.79 $\pm$ 3.01 & \textbf{49.25 $\pm$ 0.37} & 53.54 $\pm$ 0.08 & 53.90 $\pm$ 0.39 \\
+V7.1 CAS & 2 & 26.03 $\pm$ 0.02 & 0.7341 $\pm$ 0.0003 & \textbf{35.04 $\pm$ 1.30} & 24.10 $\pm$ 2.18 & 39.37 $\pm$ 1.84 & 50.35 $\pm$ 0.01 & 51.36 $\pm$ 0.59 \\
+\midrule
+\multicolumn{9}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x8 & 1 & 24.51 & 0.6298 & 12.30 & 0.00 & 17.03 & \textbf{2.61} & \textbf{2.62} \\
+2020 FD-UNet x8 & 2 & 24.56 $\pm$ 0.82 & 0.5608 $\pm$ 0.1472 & 22.76 $\pm$ 1.07 & 19.37 $\pm$ 3.26 & 33.90 $\pm$ 1.04 & \underline{29.55 $\pm$ 0.08} & \underline{30.14 $\pm$ 0.38} \\
+IR-SDE 722k x8 + DC & 2 & 23.58 $\pm$ 0.00 & 0.6151 $\pm$ 0.0001 & 25.14 $\pm$ 0.02 & 37.13 $\pm$ 0.66 & 42.24 $\pm$ 0.22 & 4183.08 & 4222.25 \\
+IR-SDE 722k x8 raw & 2 & 23.58 $\pm$ 0.00 & 0.6150 $\pm$ 0.0001 & 25.12 $\pm$ 0.00 & 37.13 $\pm$ 0.71 & 42.24 $\pm$ 0.22 & 4182.28 & 4221.38 \\
+V12 S0 & 2 & 24.11 $\pm$ 0.00\textsuperscript{F$-\star\star$}\textsuperscript{I$+\star\star\star$} & 0.6581 $\pm$ 0.0020\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 37.28 $\pm$ 0.31\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \underline{41.48 $\pm$ 1.82}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star$} & \underline{54.53 $\pm$ 0.74}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 53.82 $\pm$ 0.09 & 55.65 $\pm$ 1.35 \\
+R9 S2 (2\% GAN) & 2 & \underline{25.53 $\pm$ 0.00}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \textbf{0.7170 $\pm$ 0.0003}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 41.21 $\pm$ 0.00\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 38.24 $\pm$ 0.18\textsuperscript{F$+\star\star\star$} & 52.84 $\pm$ 0.30\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 46.90 $\pm$ 0.00 & 47.65 $\pm$ 0.13 \\
+V11 S2 BgQuiet & 2 & 24.57 $\pm$ 0.03\textsuperscript{I$+\star\star\star$} & 0.6835 $\pm$ 0.0008\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \textbf{45.06 $\pm$ 0.07}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \textbf{49.35 $\pm$ 1.61}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \textbf{60.06 $\pm$ 0.33}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 53.54 $\pm$ 0.08 & 53.90 $\pm$ 0.39 \\
+V7.1 CAS & 2 & \textbf{26.04 $\pm$ 0.00}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \underline{0.6938 $\pm$ 0.0001}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \underline{44.69 $\pm$ 0.23}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 36.63 $\pm$ 0.44\textsuperscript{F$+\star\star\star$} & 49.38 $\pm$ 0.32\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 50.35 $\pm$ 0.01 & 51.36 $\pm$ 0.59 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Method & n & Interior MAE & Pair merge (\%) & 2-px contrast (\% HQ) & Unsupported / 1k & Background HF & Needle candidates & Obs. max error & Params (M) \\
+\midrule
+\multicolumn{10}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x8 & 1 & 0.03516 & 74.10 & 9.38 & \textbf{5.23} & \textbf{0.00031} & \textbf{9} & \textbf{0.000000} & \textbf{0.00} \\
+2020 FD-UNet x8 & 2 & \underline{0.03183 $\pm$ 0.00232} & 57.63 $\pm$ 2.48 & 18.98 $\pm$ 0.29 & \underline{5.83 $\pm$ 0.09} & \underline{0.00064 $\pm$ 0.00017} & \underline{19} & 0.053066 & \underline{7.37} \\
+IR-SDE 722k x8 + DC & 2 & 0.03643 $\pm$ 0.00002 & 37.99 $\pm$ 0.80 & 23.59 $\pm$ 0.80 & 9.96 $\pm$ 0.01 & 0.00218 $\pm$ 0.00001 & 264 & \textbf{0.000000} & 76.60 \\
+IR-SDE 722k x8 raw & 2 & 0.03648 $\pm$ 0.00002 & 38.20 $\pm$ 0.51 & 23.60 $\pm$ 0.79 & 9.96 $\pm$ 0.02 & 0.00218 $\pm$ 0.00001 & 264 & \underline{0.013557} & 76.60 \\
+V12 S0 & 2 & 0.03407 $\pm$ 0.00021 & \textbf{29.30 $\pm$ 2.46} & \underline{35.95 $\pm$ 0.59} & 10.26 $\pm$ 0.10 & 0.00163 $\pm$ 0.00005 & 147 & \textbf{0.000000} & 17.99 \\
+R9 S2 (2\% GAN) & 2 & \textbf{0.02911 $\pm$ 0.00018} & 48.99 $\pm$ 6.64 & 28.15 $\pm$ 0.40 & 5.90 $\pm$ 0.06 & 0.00068 $\pm$ 0.00005 & 49 & \textbf{0.000000} & 17.11 \\
+V11 S2 BgQuiet & 2 & 0.03391 $\pm$ 0.00009 & \underline{29.39 $\pm$ 4.70} & \textbf{39.67 $\pm$ 0.15} & 10.07 $\pm$ 0.19 & 0.00172 $\pm$ 0.00011 & 118 & \textbf{0.000000} & 17.99 \\
+V7.1 CAS & 2 & 0.03208 $\pm$ 0.00002 & 38.45 $\pm$ 2.18 & 26.16 $\pm$ 0.25 & 6.15 $\pm$ 0.17 & 0.00070 $\pm$ 0.00003 & 45 & \textbf{0.000000} & 18.15 \\
+\midrule
+\multicolumn{10}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x8 & 1 & 0.03974 & 56.08 & 8.02 & \underline{3.76} & \textbf{0.00031} & \textbf{1697} & \textbf{0.000000} & \textbf{0.00} \\
+2020 FD-UNet x8 & 2 & 0.04120 $\pm$ 0.00701 & 45.86 $\pm$ 0.34 & 15.01 $\pm$ 0.51 & 4.50 $\pm$ 0.18 & 0.00065 $\pm$ 0.00022 & \underline{3279} & 0.055324 & \underline{7.37} \\
+IR-SDE 722k x8 + DC & 2 & 0.04181 $\pm$ 0.00001 & \underline{21.74 $\pm$ 0.13} & 23.28 $\pm$ 0.07 & 9.05 $\pm$ 0.01 & 0.00270 $\pm$ 0.00000 & 14125 & \textbf{0.000000} & 76.60 \\
+IR-SDE 722k x8 raw & 2 & 0.04186 $\pm$ 0.00001 & 21.75 $\pm$ 0.13 & 23.28 $\pm$ 0.07 & 9.05 $\pm$ 0.01 & 0.00270 $\pm$ 0.00000 & 14125 & \underline{0.014124} & 76.60 \\
+V12 S0 & 2 & 0.03944 $\pm$ 0.00002 & \textbf{21.08 $\pm$ 1.25} & \underline{36.69 $\pm$ 0.66}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 10.00 $\pm$ 0.58\textsuperscript{F$-\star\star\star$}\textsuperscript{I$-\star$} & 0.00211 $\pm$ 0.00015 & 11290 & \textbf{0.000000} & 17.99 \\
+R9 S2 (2\% GAN) & 2 & \underline{0.03250 $\pm$ 0.00001} & 32.76 $\pm$ 0.29 & 30.77 $\pm$ 0.62\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 4.91 $\pm$ 0.03\textsuperscript{F$-\star\star$}\textsuperscript{I$+\star\star\star$} & 0.00084 $\pm$ 0.00003 & 7475 & \textbf{0.000000} & 17.11 \\
+V11 S2 BgQuiet & 2 & 0.03727 $\pm$ 0.00024 & 21.97 $\pm$ 1.18 & \textbf{42.06 $\pm$ 0.73}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & 9.13 $\pm$ 0.17\textsuperscript{F$-\star\star\star$} & 0.00203 $\pm$ 0.00003 & 11392 & \textbf{0.000000} & 17.99 \\
+V7.1 CAS & 2 & \textbf{0.03209 $\pm$ 0.00004} & 28.62 $\pm$ 0.30 & 30.76 $\pm$ 0.18\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \textbf{3.35 $\pm$ 0.02}\textsuperscript{F$+\star\star\star$}\textsuperscript{I$+\star\star\star$} & \underline{0.00061 $\pm$ 0.00001} & 5843 & \textbf{0.000000} & 18.15 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Bold and underline mark the first and second distinct values where defined. Values with multiple comparable checkpoints or streams show mean $\pm$ sample SD. Stars denote the table-specific source-level Holm results. Blank support is shown with a dash.
+F and I denote FD-UNet and IR-SDE. G and C denote G0 and Composite. V1 and V2 denote the matching Vanilla controls in Round 13.
+\end{minipage}
+\end{table*}

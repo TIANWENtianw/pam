@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "phase": "phase2_delivery",
+  "started": "2026-12-04T14:23:31+0800",
+  "updated": "2026-12-04T15:03:00+0800",
+  "pid": 181584,
+  "gpu_hours": 1.308366903852309,
+  "completed": [
+    {
+      "job": "preflight_s12345",
+      "gpu": "0",
+      "seconds": 15.817933613434434,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:25:44+0800"
+    },
+    {
+      "job": "preflight_s23456",
+      "gpu": "1",
+      "seconds": 15.817426545545459,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:25:44+0800"
+    },
+    {
+      "job": "V12_PAM_VFNet_S0_BgQuiet_GAN005_s12345",
+      "gpu": "0",
+      "seconds": 803.494719080627,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:39:08+0800"
+    },
+    {
+      "job": "V12_PAM_VFNet_S0_BgQuiet_GAN005_s23456",
+      "gpu": "1",
+      "seconds": 803.4938138388097,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:39:08+0800"
+    },
+    {
+      "job": "blind_shard_2",
+      "gpu": "2",
+      "seconds": 677.6547154812142,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:53:24+0800"
+    },
+    {
+      "job": "blind_shard_0",
+      "gpu": "0",
+      "seconds": 683.660121534951,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:53:30+0800"
+    },
+    {
+      "job": "blind_shard_1",
+      "gpu": "1",
+      "seconds": 683.659215840511,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:53:30+0800"
+    },
+    {
+      "job": "blind_shard_3",
+      "gpu": "3",
+      "seconds": 686.6586320130154,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:53:33+0800"
+    },
+    {
+      "job": "blind_latency",
+      "gpu": "0",
+      "seconds": 339.8642759202048,
+      "exit": 0,
+      "verified": true,
+      "at": "2026-12-04T14:59:13+0800"
+    }
+  ],
+  "queued": [],
+  "running": {},
+  "test_pixels_read": true,
+  "blind_test_run": true
+}

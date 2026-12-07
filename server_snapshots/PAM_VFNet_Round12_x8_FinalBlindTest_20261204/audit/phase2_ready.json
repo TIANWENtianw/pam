@@ -1,0 +1,19 @@
+{
+  "status": "smoke_pass",
+  "at": "2026-12-04T14:36:09+0800",
+  "source_sha256": {
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/source/infer_r12.py": "0d82f55208130f3b9946c3491ae50372042a068b66e5a8a740ff54ff5501c9e8",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/source/test_data_r12.py": "9d0391ed1d4bc0da0d71d8d3484507dc7921ccab99532ca7a69333169f7a15ea",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/source/stats_r12.py": "777e90fa934f2804b1a75885d2c7ac8fb4c8921c8bbb74ed5af882b6771728d3",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/source/score_r12.py": "6877935b7577ec2255f732b647b742dc8b3e3e86f40071de4dc13138bb0ac081",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/source/figures_r12.py": "f266cd369703d45106af81a46e7c4fa2247ff343560243d9d35d7ee146e2a9e7",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/source/report_r12.py": "26860ac7caa42f4f74851cffad058983da249d2211452bd0f4d8765438ee5807"
+  },
+  "development_qa_sha256": {
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/audit/phase2_model_smoke.json": "98ae8a8a24eb53c1a7375ddb9cf4d9b483106972ff2aa3beb55b9d2609ffe290",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/figure_cache/phase2_fixture/verified.json": "1aa49094b9f086308fe3f0c2a16844950a61dd6c5ac9c3ef8f85685d07e95f37",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round12_x8_FinalBlindTest_20261204/figure_cache/phase2_fixture/scoring_and_metadata.json": "2900237c0dc295c79f0a630a7d45f87b80540483118500c39851825faa2295a9"
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

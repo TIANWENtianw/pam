@@ -1,0 +1,194 @@
+{
+  "status": "frozen_before_test",
+  "at": "2026-12-05T19:35:24+0800",
+  "test_pixels_read": false,
+  "blind_test_run": false,
+  "gamma_selection": "F4_Unified_GAN010",
+  "logical_models": {
+    "F0_RawNAFNet_S0_1ch": [
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F0_RawNAFNet_S0_1ch_s12345/stage2/final.pt",
+        "sha256": "919f619bf7d45e881bbf9459921f7242ed7da873c6d942fd8f435aabb5f43ddb",
+        "seed": 12345,
+        "trained_group": "F0_RawNAFNet_S0_1ch",
+        "state": "ema"
+      },
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F0_RawNAFNet_S0_1ch_s23456/stage2/final.pt",
+        "sha256": "4322e97aa5a6aa5c4f57037dd2d35e9410b18aa08314a89e2be2d7e5b5a87b76",
+        "seed": 23456,
+        "trained_group": "F0_RawNAFNet_S0_1ch",
+        "state": "ema"
+      }
+    ],
+    "F1_PhysDC_S0_LowLR": [
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F1_PhysDC_S0_LowLR_s12345/stage2/final.pt",
+        "sha256": "44a5efe378551e0f4bad7f35a074151954a933ba4366a134b98c4f8891cb3d2c",
+        "seed": 12345,
+        "trained_group": "F1_PhysDC_S0_LowLR",
+        "state": "ema"
+      },
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F1_PhysDC_S0_LowLR_s23456/stage2/final.pt",
+        "sha256": "4fa61dd2822881142f3595588ac7628d22a5e8d74aee3742ccafa09408c2d880",
+        "seed": 23456,
+        "trained_group": "F1_PhysDC_S0_LowLR",
+        "state": "ema"
+      }
+    ],
+    "F2_CAS_Raw1ch": [
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F2_CAS_Raw1ch_s12345/stage2/final.pt",
+        "sha256": "156696a2c89eab6d8cf1614917b6a652a335effb0890835e705d52979d181046",
+        "seed": 12345,
+        "trained_group": "F2_CAS_Raw1ch",
+        "state": "ema"
+      },
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F2_CAS_Raw1ch_s23456/stage2/final.pt",
+        "sha256": "7b36068e21e22c53182f03b83eb8c9cc34aa4b02e844ad490eddebf605b7774a",
+        "seed": 23456,
+        "trained_group": "F2_CAS_Raw1ch",
+        "state": "ema"
+      }
+    ],
+    "F3_CAS_PhysDC_LowLR": [
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F3_CAS_PhysDC_LowLR_s12345/stage2/final.pt",
+        "sha256": "6c366b224f115e25c28a7a95ad945099ab79d34d09801f7a2c4f28b9a9f9b5ce",
+        "seed": 12345,
+        "trained_group": "F3_CAS_PhysDC_LowLR",
+        "state": "ema"
+      },
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F3_CAS_PhysDC_LowLR_s23456/stage2/final.pt",
+        "sha256": "01704bb3601c3728e93319365e5cc82ee270e8ce9f59025ae5cee416adae0256",
+        "seed": 23456,
+        "trained_group": "F3_CAS_PhysDC_LowLR",
+        "state": "ema"
+      }
+    ],
+    "F4_Selected": [
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F4_Unified_GAN010_s12345/stage2/final.pt",
+        "sha256": "7fe95d5559cf2c9a9e4f9e3b511c3e1cf38a125160964e4a2d18aac375bad905",
+        "seed": 12345,
+        "trained_group": "F4_Unified_GAN010",
+        "state": "ema"
+      },
+      {
+        "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F4_Unified_GAN010_s23456/stage2/final.pt",
+        "sha256": "3295dd13e72b0fe282a3843f05114151c66b4808d9f8c8a1836b29491febd92f",
+        "seed": 23456,
+        "trained_group": "F4_Unified_GAN010",
+        "state": "ema"
+      }
+    ]
+  },
+  "selection_sha256": "1886bda26bbaab612aba253caccdedfcdb4b379e27b5b1c791e395116a0e2dd9",
+  "protocol_sha256": "ad68bada0d5d4b80a27311e2d67be0cde89d060654067955312c64d7b7160d9a",
+  "development_report_sha256": "17c6b0651ff23a78017c9e379845cf39a541f70d5f03a4525a654cf0463c6d2d",
+  "weights": [
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F0_RawNAFNet_S0_1ch_s12345/stage2/final.pt",
+      "sha256": "919f619bf7d45e881bbf9459921f7242ed7da873c6d942fd8f435aabb5f43ddb",
+      "seed": 12345,
+      "trained_group": "F0_RawNAFNet_S0_1ch",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F0_RawNAFNet_S0_1ch_s23456/stage2/final.pt",
+      "sha256": "4322e97aa5a6aa5c4f57037dd2d35e9410b18aa08314a89e2be2d7e5b5a87b76",
+      "seed": 23456,
+      "trained_group": "F0_RawNAFNet_S0_1ch",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F1_PhysDC_S0_LowLR_s12345/stage2/final.pt",
+      "sha256": "44a5efe378551e0f4bad7f35a074151954a933ba4366a134b98c4f8891cb3d2c",
+      "seed": 12345,
+      "trained_group": "F1_PhysDC_S0_LowLR",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F1_PhysDC_S0_LowLR_s23456/stage2/final.pt",
+      "sha256": "4fa61dd2822881142f3595588ac7628d22a5e8d74aee3742ccafa09408c2d880",
+      "seed": 23456,
+      "trained_group": "F1_PhysDC_S0_LowLR",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F2_CAS_Raw1ch_s12345/stage2/final.pt",
+      "sha256": "156696a2c89eab6d8cf1614917b6a652a335effb0890835e705d52979d181046",
+      "seed": 12345,
+      "trained_group": "F2_CAS_Raw1ch",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F2_CAS_Raw1ch_s23456/stage2/final.pt",
+      "sha256": "7b36068e21e22c53182f03b83eb8c9cc34aa4b02e844ad490eddebf605b7774a",
+      "seed": 23456,
+      "trained_group": "F2_CAS_Raw1ch",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F3_CAS_PhysDC_LowLR_s12345/stage2/final.pt",
+      "sha256": "6c366b224f115e25c28a7a95ad945099ab79d34d09801f7a2c4f28b9a9f9b5ce",
+      "seed": 12345,
+      "trained_group": "F3_CAS_PhysDC_LowLR",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F3_CAS_PhysDC_LowLR_s23456/stage2/final.pt",
+      "sha256": "01704bb3601c3728e93319365e5cc82ee270e8ce9f59025ae5cee416adae0256",
+      "seed": 23456,
+      "trained_group": "F3_CAS_PhysDC_LowLR",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F4_Unified_GAN010_s12345/stage2/final.pt",
+      "sha256": "7fe95d5559cf2c9a9e4f9e3b511c3e1cf38a125160964e4a2d18aac375bad905",
+      "seed": 12345,
+      "trained_group": "F4_Unified_GAN010",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F4_Unified_GAN010_s23456/stage2/final.pt",
+      "sha256": "3295dd13e72b0fe282a3843f05114151c66b4808d9f8c8a1836b29491febd92f",
+      "seed": 23456,
+      "trained_group": "F4_Unified_GAN010",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F4_Unified_GAN020_s12345/stage2/final.pt",
+      "sha256": "2076708bea2e7fe990d132a58a180e989ef63268d3c4b2bbd5c9aef30379df0e",
+      "seed": 12345,
+      "trained_group": "F4_Unified_GAN020",
+      "state": "ema"
+    },
+    {
+      "path": "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round15_UnifiedFactorial_x8_20261205/runs/F4_Unified_GAN020_s23456/stage2/final.pt",
+      "sha256": "34af59c189effb0fe367be75e318ec6742dad2faebde79ec8c34d830689ff89b",
+      "seed": 23456,
+      "trained_group": "F4_Unified_GAN020",
+      "state": "ema"
+    }
+  ],
+  "dependencies_sha256": {
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round5_x8Sampling_20261201/runs/S0_Regular_8x8_s12345/stage1/final.pt": "a5168f68fb576fa9aefb78467acce79a4043b9d425700e8595bd8fcf5fa7d613",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_1_Final_20261203/runs/V7_CAS_FineScout_Distill_s12345/stage1/final.pt": "28ff7e1be9511fa19f35d721cb6792ad3ceb3eb67d564cf455ab1fdb4e430661",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_FineSup_20261202/runs/FineScoutNet_512_s12345/stage2/final.pt": "845cb77debfd84cadff4b8718f911329a044c646ff9a655e39dbca8a4823642d",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round3_20261201/R2_x4_sharp/runs/R2_GAN_005_s12345/stage2/final.pt": "8e6eaeb38738101ed885e9e2047d3c904bfc64f3ecad22fd8e7992ddc0098521",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round5_x8Sampling_20261201/runs/S0_Regular_8x8_s23456/stage1/final.pt": "a7357c67185df79de8ada1ba75e409a296ba70be02645c3eef471c4a40655e91",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_1_Final_20261203/runs/V7_CAS_FineScout_Distill_s23456/stage1/final.pt": "e3980d034a310c33f2357ec0c32b5063265452756f2da462fd41a3d8a3fd0691",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round7_FineSup_20261202/runs/FineScoutNet_512_s23456/stage2/final.pt": "d7a691424bb32d09c37fd89916f165fda4ae9f131b4909301756cda5816289b4",
+    "/data1/tw/xishu/PAM_Training/experiments/PAM_VFNet_Round3_20261201/R2_x4_sharp/runs/R2_GAN_005_s23456/stage2/final.pt": "9fc7264591dd688c150d4ac31d321779d2d397974c5439848fbfa10d0336c0f4"
+  },
+  "phase2_source_sha256": {
+    "blind15.py": "309c354364b5eda536f190e294cd038c90b0f6c4ccb830223206c387c9e5ac4e",
+    "publish15.py": "72fc0952e0cd0a02fa2422c7be4f96643c48dd0486943c7c2535714e90c59691",
+    "figures15.py": "7fde2177d24d5040e04a4624113c469f979127205176c7f5046348bd424f8ee7"
+  },
+  "test_optimizer_updates": 0
+}

@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "records": [
+    {
+      "group": "V11_FDUNet_Orig2020_x8",
+      "seed": 12345,
+      "point_count": 1024,
+      "observed_error": 0.8408203125,
+      "optimizer_updates": 0,
+      "parameters": 7373569,
+      "added_parameters": 0,
+      "test_pixels_read": false,
+      "blind_test_run": false
+    },
+    {
+      "group": "V11_FDUNet_Orig2020_x8",
+      "seed": 23456,
+      "point_count": 1024,
+      "observed_error": 0.7368106842041016,
+      "optimizer_updates": 0,
+      "parameters": 7373569,
+      "added_parameters": 0,
+      "test_pixels_read": false,
+      "blind_test_run": false
+    }
+  ],
+  "test_pixels_read": false,
+  "blind_test_run": false
+}

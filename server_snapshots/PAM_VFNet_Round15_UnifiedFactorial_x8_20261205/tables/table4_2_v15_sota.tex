@@ -1,0 +1,50 @@
+% Include booktabs and graphicx.
+\begin{table*}[t]
+\centering
+\caption{Stride-8 frozen external comparison with the selected V15 model}
+\label{tab:table4-2-v15-sota}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Replicates & PSNR (dB) & SSIM & Thin retained (\%) & Pair sep. (\%) & 2 px (\% HQ) \\
+\midrule
+\multicolumn{7}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x8 & 1 & 25.27 & 0.6951 & 9.80 & 0.25 & 9.38 \\
+2020 FD-UNet x8 & 2 & \underline{26.22 $\pm$ 0.17} & \underline{0.7348 $\pm$ 0.0130} & \underline{26.18 $\pm$ 0.55} & 15.07 $\pm$ 0.80 & 18.98 $\pm$ 0.29 \\
+IR-SDE 722k x8 + DC & 2 & 24.55 $\pm$ 0.00 & 0.6707 $\pm$ 0.0005 & 17.63 $\pm$ 0.63 & \textbf{35.25 $\pm$ 0.44} & \underline{23.59 $\pm$ 0.80} \\
+Ours-Unified / A+B+C+D & 2 & \textbf{26.56 $\pm$ 0.02} & \textbf{0.7477 $\pm$ 0.0003} & \textbf{37.16 $\pm$ 1.64} & \underline{26.36 $\pm$ 3.59} & \textbf{27.49 $\pm$ 0.33} \\
+\midrule
+\multicolumn{7}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x8 & 1 & 24.51 & \underline{0.6298} & 12.30 & 0.00 & 8.02 \\
+2020 FD-UNet x8 & 2 & \underline{24.56 $\pm$ 0.82} & 0.5608 $\pm$ 0.1472 & 22.76 $\pm$ 1.07 & 19.37 $\pm$ 3.26 & 15.01 $\pm$ 0.51 \\
+IR-SDE 722k x8 + DC & 2 & 23.58 $\pm$ 0.00 & 0.6151 $\pm$ 0.0001 & \underline{25.14 $\pm$ 0.02} & \underline{37.13 $\pm$ 0.66} & \underline{23.28 $\pm$ 0.07} \\
+Ours-Unified / A+B+C+D & 2 & \textbf{26.03 $\pm$ 0.01}\textsuperscript{FD$+\star\star\star$}\textsuperscript{IR$+\star\star\star$} & \textbf{0.6929 $\pm$ 0.0006}\textsuperscript{FD$+\star\star\star$}\textsuperscript{IR$+\star\star\star$} & \textbf{47.81 $\pm$ 0.29}\textsuperscript{FD$+\star\star\star$}\textsuperscript{IR$+\star\star\star$} & \textbf{37.58 $\pm$ 0.30}\textsuperscript{FD$+\star\star\star$} & \textbf{34.16 $\pm$ 0.10}\textsuperscript{FD$+\star\star\star$}\textsuperscript{IR$+\star\star\star$} \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Direction hit (\%) & Unsupported / 1k & Max. obs. error & Median (ms) & P95 (ms) \\
+\midrule
+\multicolumn{6}{l}{\textit{Lab (24 patches, 3 fields)}} \\
+Bilinear x8 & 14.29 & \textbf{5.23} & \textbf{0.000000} & \textbf{2.61} & \textbf{2.62} \\
+2020 FD-UNet x8 & \underline{38.10 $\pm$ 2.74} & 5.83 $\pm$ 0.09 & \underline{0.134911} & \underline{29.55} & \underline{30.14} \\
+IR-SDE 722k x8 + DC & 35.75 $\pm$ 0.36 & 9.96 $\pm$ 0.01 & \textbf{0.000000} & 4183.08 & 4222.25 \\
+Ours-Unified / A+B+C+D & \textbf{42.91 $\pm$ 1.28} & \underline{5.74 $\pm$ 0.14} & \textbf{0.000000} & 53.64 & 54.70 \\
+\midrule
+\multicolumn{6}{l}{\textit{Duke (500 patches, 35 sources)}} \\
+Bilinear x8 & 17.03 & \textbf{3.76} & \textbf{0.000000} & \textbf{2.61} & \textbf{2.62} \\
+2020 FD-UNet x8 & 33.90 $\pm$ 1.04 & 4.50 $\pm$ 0.18 & \underline{0.371385} & \underline{29.55} & \underline{30.14} \\
+IR-SDE 722k x8 + DC & \underline{42.24 $\pm$ 0.22} & 9.05 $\pm$ 0.01 & \textbf{0.000000} & 4183.08 & 4222.25 \\
+Ours-Unified / A+B+C+D & \textbf{53.99 $\pm$ 0.39}\textsuperscript{FD$+\star\star\star$}\textsuperscript{IR$+\star\star\star$} & \underline{4.50 $\pm$ 0.07}\textsuperscript{IR$+\star\star\star$} & \textbf{0.000000} & 53.64 & 54.70 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+Mean $\pm$ sample SD across two seeds (or diffusion streams) after equal-source averaging. Duke stars denote two-sided source-level Wilcoxon tests in the 56-test Holm family. Superscripts give the planned reference and effect direction. Delta columns use the preceding displayed row. Differences of percentages are in percentage points.
+\end{minipage}
+\end{table*}

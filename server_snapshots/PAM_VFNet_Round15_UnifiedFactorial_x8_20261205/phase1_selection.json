@@ -1,0 +1,88 @@
+{
+  "status": "selected",
+  "at": "2026-12-05T19:35:13+0800",
+  "selected": "F4_Unified_GAN010",
+  "fallback_to_F3": false,
+  "protocol_sha256": "ad68bada0d5d4b80a27311e2d67be0cde89d060654067955312c64d7b7160d9a",
+  "valid_summary_sha256": "bddac5137def7cbb5ce678746d90d48dba40f3698eee2f158614666d632f01d9",
+  "candidates": [
+    {
+      "group": "F4_Unified_GAN010",
+      "pass": true,
+      "score": 1.000069173212719,
+      "domains": [
+        {
+          "domain": "lab",
+          "psnr": 26.742365446193972,
+          "psnr_margins": {
+            "V11_FDUNet_Orig2020_x8": 0.488262769648351,
+            "IR_SDE_722k_x8_DC": 2.0894471901925513,
+            "F0_RawNAFNet_S0_1ch": 0.9548320164058879,
+            "F1_PhysDC_S0_LowLR": 0.18929306283391156
+          },
+          "skeleton": 5.289232001972387,
+          "skeleton_limit": 10.0,
+          "pass": true
+        },
+        {
+          "domain": "duke",
+          "psnr": 22.75946906027138,
+          "psnr_margins": {
+            "V11_FDUNet_Orig2020_x8": 0.5906672356656664,
+            "IR_SDE_722k_x8_DC": 1.992004660858715,
+            "F0_RawNAFNet_S0_1ch": 0.3955936618863518,
+            "F1_PhysDC_S0_LowLR": 0.31825794793815376
+          },
+          "skeleton": 9.499955334419507,
+          "skeleton_limit": 11.0,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "group": "F4_Unified_GAN020",
+      "pass": false,
+      "score": 1.0358357479801428,
+      "domains": [
+        {
+          "domain": "lab",
+          "psnr": 26.490556326034596,
+          "psnr_margins": {
+            "V11_FDUNet_Orig2020_x8": 0.23645364948897551,
+            "IR_SDE_722k_x8_DC": 1.8376380700331758,
+            "F0_RawNAFNet_S0_1ch": 0.7030228962465124,
+            "F1_PhysDC_S0_LowLR": -0.06251605732546395
+          },
+          "skeleton": 6.235939040927022,
+          "skeleton_limit": 10.0,
+          "pass": false
+        },
+        {
+          "domain": "duke",
+          "psnr": 22.545505125519142,
+          "psnr_margins": {
+            "V11_FDUNet_Orig2020_x8": 0.3767033009134302,
+            "IR_SDE_722k_x8_DC": 1.7780407261064788,
+            "F0_RawNAFNet_S0_1ch": 0.18162972713411563,
+            "F1_PhysDC_S0_LowLR": 0.10429401318591758
+          },
+          "skeleton": 10.52003482069006,
+          "skeleton_limit": 11.0,
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "historical_valid_baselines": {
+    "lab": {
+      "V11_FDUNet_Orig2020_x8": 26.25410267654562,
+      "IR_SDE_722k_x8_DC": 24.65291825600142
+    },
+    "duke": {
+      "V11_FDUNet_Orig2020_x8": 22.168801824605712,
+      "IR_SDE_722k_x8_DC": 20.767464399412663
+    }
+  },
+  "test_pixels_read": false,
+  "blind_test_run": false
+}
